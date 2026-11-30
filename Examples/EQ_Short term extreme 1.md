@@ -21,7 +21,7 @@ Such a probability function suits well for extremes.
 
 Important characteristics:
 - Expected value: $\mathbb{E}[Y] = \alpha + 0.5722\thinspace\beta$
-- Standard deviation: $\operatorname{STD}[Y] = 1.28255\thinspace\beta$
+- Standard deviation: $\mathop{\mathrm{STD}}\nolimits[Y] = 1.28255\thinspace\beta$
 
 **How is the Gumbel probability paper constructed?**
 

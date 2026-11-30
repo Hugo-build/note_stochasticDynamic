@@ -219,7 +219,7 @@ $$
 The posterior variance of the latent function is
 
 $$
-\operatorname{Var}[f(\mathbf x_\ast)\mid\mathcal D]
+\mathop{\mathrm{Var}}\nolimits[f(\mathbf x_\ast)\mid\mathcal D]
 =k(\mathbf x_\ast,\mathbf x_\ast)-
 \mathbf k_\ast^\mathsf T K_y^{-1}\mathbf k_\ast.
 $$

@@ -29,7 +29,7 @@ $$
 
 $$
 E[X] = \mu_X, \qquad
-\operatorname{Var}[X] = \sigma_X^2 = E[(X-\mu_X)^2]
+\mathop{\mathrm{Var}}\nolimits[X] = \sigma_X^2 = E[(X-\mu_X)^2]
 $$
 
 $$
@@ -92,7 +92,7 @@ For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 >
 > All cumulants of a Poisson variable are equal to $\lambda$. The first four moment summaries are therefore
 >
-> $$E[X] = \lambda, \qquad \operatorname{Var}[X] = \lambda$$
+> $$E[X] = \lambda, \qquad \mathop{\mathrm{Var}}\nolimits[X] = \lambda$$
 >
 > $$\gamma_1 = \lambda^{-1/2}, \qquad \gamma_2 = 3 + \frac{1}{\lambda}$$
 >
@@ -180,7 +180,7 @@ This model is the distribution of a probability $U = F_X(X)$ when $F_X$ is the t
 > Derive the following quantities before reading the properties box.
 > - Cumulative distribution function $F_X(x)$
 > - Expected value $E[X]$
-> - Variance $\operatorname{Var}[X]$
+> - Variance $\mathop{\mathrm{Var}}\nolimits[X]$
 
 > [!NOTE]
 > **Properties**
@@ -200,7 +200,7 @@ This model is the distribution of a probability $U = F_X(X)$ when $F_X$ is the t
 >
 > $$E[X] = \frac{a+b}{2}$$
 >
-> $$\operatorname{Var}[X] = \frac{(b-a)^2}{12}, \qquad \sigma_X = \frac{b-a}{\sqrt{12}}$$
+> $$\mathop{\mathrm{Var}}\nolimits[X] = \frac{(b-a)^2}{12}, \qquad \sigma_X = \frac{b-a}{\sqrt{12}}$$
 >
 > $$\gamma_1 = 0, \qquad \gamma_2 = \frac{9}{5} = 1.8$$
 >
@@ -245,7 +245,7 @@ The time already waited gives no information about the remaining wait.
 >
 > $$E[X^n] = n!\thinspace\lambda^n, \qquad n = 1, 2, 3, \ldots$$
 >
-> $$E[X] = \lambda, \qquad \operatorname{Var}[X] = \lambda^2$$
+> $$E[X] = \lambda, \qquad \mathop{\mathrm{Var}}\nolimits[X] = \lambda^2$$
 >
 > The coefficient of variation is $\sigma_X / \mu_X = 1$, for every $\lambda$.
 >
@@ -288,7 +288,7 @@ Numerical values of $\Phi$ are read from a standard normal table or from a softw
 >
 > For $X \sim N(\mu, \sigma^2)$,
 >
-> $$E[X] = \mu, \qquad \operatorname{Var}[X] = \sigma^2$$
+> $$E[X] = \mu, \qquad \mathop{\mathrm{Var}}\nolimits[X] = \sigma^2$$
 >
 > $$\gamma_1 = 0, \qquad \gamma_2 = 3$$
 >
@@ -300,7 +300,7 @@ Numerical values of $\Phi$ are read from a standard normal table or from a softw
 The standardized variable
 
 $$
-Z = \frac{X - E[X]}{\sqrt{\operatorname{Var}[X]}} = \frac{X - \mu}{\sigma}
+Z = \frac{X - E[X]}{\sqrt{\mathop{\mathrm{Var}}\nolimits[X]}} = \frac{X - \mu}{\sigma}
 $$
 
 satisfies $Z \sim N(0, 1)$. Standardization removes the units. Probabilities are then read from one table, and the same transformation is the first step when a normal model is plotted on probability paper.
@@ -352,7 +352,7 @@ $$
 >
 > $$E[Y] = \exp\left(\mu_Z + \tfrac{1}{2}\sigma_Z^2\right)$$
 >
-> $$\operatorname{Var}[Y] = \left(e^{\sigma_Z^2} - 1\right) \exp\left(2\mu_Z + \sigma_Z^2\right)$$
+> $$\mathop{\mathrm{Var}}\nolimits[Y] = \left(e^{\sigma_Z^2} - 1\right) \exp\left(2\mu_Z + \sigma_Z^2\right)$$
 >
 > The coefficient of variation depends only on $\sigma_Z$:
 >
@@ -416,13 +416,13 @@ The two parameterizations describe the same family. Matching the exponents gives
 >
 > $$E[C] = \sigma_Z \sqrt{\frac{\pi}{2}} \approx 1.253\thinspace\sigma_Z$$
 >
-> $$\operatorname{Var}[C] = \sigma_Z^2 \frac{4-\pi}{2} \approx 0.429\thinspace\sigma_Z^2$$
+> $$\mathop{\mathrm{Var}}\nolimits[C] = \sigma_Z^2 \frac{4-\pi}{2} \approx 0.429\thinspace\sigma_Z^2$$
 >
 > With the scale $s$,
 >
 > $$
 > E[H] = s\thinspace\frac{\sqrt{\pi}}{2} \approx 0.886\thinspace s, \qquad
-> \operatorname{Var}[H] = s^2\left(1 - \frac{\pi}{4}\right) \approx 0.215\thinspace s^2
+> \mathop{\mathrm{Var}}\nolimits[H] = s^2\left(1 - \frac{\pi}{4}\right) \approx 0.215\thinspace s^2
 > $$
 >
 > The shape coefficients are the same in both parameterizations:
@@ -482,7 +482,7 @@ For an annual-maximum model, the $T$-year return level is this quantile at $p = 
 > $$E[X] = \mu + \gamma_E\thinspace\beta \approx \mu + 0.57722\thinspace\beta$$
 >
 > $$
-> \operatorname{Var}[X] = \frac{\pi^2}{6}\beta^2, \qquad
+> \mathop{\mathrm{Var}}\nolimits[X] = \frac{\pi^2}{6}\beta^2, \qquad
 > \sigma_X = \frac{\pi}{\sqrt{6}}\thinspace\beta \approx 1.28255\thinspace\beta
 > $$
 >
@@ -558,7 +558,7 @@ $$
 >
 > $$E[X] = \lambda\thinspace\Gamma_1$$
 >
-> $$\operatorname{Var}[X] = \lambda^2\left(\Gamma_2 - \Gamma_1^2\right)$$
+> $$\mathop{\mathrm{Var}}\nolimits[X] = \lambda^2\left(\Gamma_2 - \Gamma_1^2\right)$$
 >
 > The coefficient of variation, the skewness and the kurtosis depend only on $k$:
 >
@@ -637,13 +637,13 @@ $$
 >
 > $$E[X] = \varepsilon + \lambda\thinspace\Gamma\negthinspace\left(1 + \frac{1}{k}\right)$$
 >
-> $$\operatorname{Var}[X] = \lambda^2\left[\Gamma\negthinspace\left(1+\frac{2}{k}\right) - \Gamma\negthinspace\left(1+\frac{1}{k}\right)^2\right]$$
+> $$\mathop{\mathrm{Var}}\nolimits[X] = \lambda^2\left[\Gamma\negthinspace\left(1+\frac{2}{k}\right) - \Gamma\negthinspace\left(1+\frac{1}{k}\right)^2\right]$$
 >
 > and $\gamma_1(k)$, $\gamma_2(k)$ are the formulas in the two-parameter section.
 >
 > Method of moments now has three equations and uses the third moment.
 > 1. Match the sample skewness to $\gamma_1(k)$ and solve for the shape. Skewness does not depend on $\lambda$ or $\varepsilon$.
-> 2. Match the sample variance to $\operatorname{Var}[X]$ and solve for the scale $\lambda$.
+> 2. Match the sample variance to $\mathop{\mathrm{Var}}\nolimits[X]$ and solve for the scale $\lambda$.
 > 3. Match the sample mean and solve for the location,
 >
 > $$\varepsilon = E[X] - \lambda\thinspace\Gamma\negthinspace\left(1+\frac{1}{k}\right)$$
@@ -724,10 +724,10 @@ As $\xi \to 0$, the power form converges to the Gumbel form. A $T$-year return l
 >
 > $$E[X] = \mu + \beta\thinspace\frac{g_1 - 1}{\xi}$$
 >
-> $$\operatorname{Var}[X] = \beta^2\thinspace\frac{g_2 - g_1^2}{\xi^2}$$
+> $$\mathop{\mathrm{Var}}\nolimits[X] = \beta^2\thinspace\frac{g_2 - g_1^2}{\xi^2}$$
 >
 > $$
-> \gamma_1 = \operatorname{sgn}(\xi)\thinspace
+> \gamma_1 = \mathop{\mathrm{sgn}}\nolimits(\xi)\thinspace
 > \frac{g_3 - 3g_1 g_2 + 2g_1^3}{\left(g_2 - g_1^2\right)^{3/2}}
 > $$
 >
@@ -736,11 +736,11 @@ As $\xi \to 0$, the power form converges to the Gumbel form. A $T$-year return l
 > \frac{g_4 - 4g_1 g_3 + 6g_1^2 g_2 - 3g_1^4}{\left(g_2 - g_1^2\right)^{2}}
 > $$
 >
-> $\operatorname{sgn}(\xi)$ is $+1$ when $\xi > 0$ and $-1$ when $\xi < 0$. The $\xi \to 0$ limits are the Gumbel moments
+> $\mathop{\mathrm{sgn}}\nolimits(\xi)$ is $+1$ when $\xi > 0$ and $-1$ when $\xi < 0$. The $\xi \to 0$ limits are the Gumbel moments
 >
 > $$
 > E[X] \to \mu + \gamma_E\beta, \qquad
-> \operatorname{Var}[X] \to \frac{\pi^2}{6}\beta^2, \qquad
+> \mathop{\mathrm{Var}}\nolimits[X] \to \frac{\pi^2}{6}\beta^2, \qquad
 > \gamma_1 \to 1.13955, \qquad
 > \gamma_2 \to 5.4
 > $$
@@ -824,7 +824,7 @@ A symmetric GLD with $\lambda_3 = \lambda_4 \approx 0.1349$ is very close to a n
 >
 > $$
 > \begin{aligned}
-> \operatorname{Var}[X] = \frac{1}{\lambda_2^2}\Bigg(&
+> \mathop{\mathrm{Var}}\nolimits[X] = \frac{1}{\lambda_2^2}\Bigg(&
 > \frac{2}{(\lambda_3+1)(2\lambda_3+1)} + \frac{2}{(\lambda_4+1)(2\lambda_4+1)} \\
 > &- \frac{2}{\lambda_3\lambda_4}
 > \left[B(\lambda_3+1,\lambda_4+1) - \frac{1}{\lambda_3+1} - \frac{1}{\lambda_4+1} + 1\right] - \alpha_1^2
