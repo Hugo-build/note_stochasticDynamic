@@ -102,8 +102,6 @@ The theoretical return period between occurrences is the inverse of the average 
 > **Question**
 >
 >Why do we need statistical methods?
-![](Figs/offshore_field.png)
- (Source: [Subsea7](https://www.subsea7.com/en/index.html))
  In the design of offshore structures due to the inherent uncertainties and random nature of environmental loads acting on these structures. Offshore structures are subjected to complex loading conditions, such as waves, winds, and currents, which exhibit significant variability in both time and space. Statistical methods are essential for having a good overview to those uncertainties or randomness. 
 
 The application of statistical methods allows us to:
