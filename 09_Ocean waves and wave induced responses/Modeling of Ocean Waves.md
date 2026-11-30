@@ -14,21 +14,34 @@
 > [!TIP]
 > **Hint**
 >
->We use bold highlighting to denote variable as a vector, such as $\mathbf{V}$, or alternatively we can use a  "$\;\vec{}\;$"  mark to decorate a letter to note a vector, such as $\vec{V}$
+>We use bold highlighting to denote variable as a vector, such as $\mathbf{V}$, or alternatively we can use a  $\hspace{0.28em}\vec{}\hspace{0.28em}$  mark to decorate a letter to note a vector, such as $\vec{V}$
 >
 >The Laplace operator $\nabla$, which is in a vector form. In a 3 dimensional vector space  $\mathbb{R}^3$(with an $Oxyz$ cardinal coordinate). 
->$$\nabla = \left[\begin{array} \\ \frac{\partial}{\partial x}\\ 
->                                  \frac{\partial}{\partial y}\\ 
->                                  \frac{\partial}{\partial z}   \end{array}\right]$$ 
+>
+>$$
+>\nabla = \left[\begin{array} \\
+>\frac{\partial}{\partial x}\\
+>\frac{\partial}{\partial y}\\
+>\frac{\partial}{\partial z}   \end{array}\right]
+>$$
+>
 >If $\mathbf{i},\mathbf{j},\mathbf{k}\in \mathbb{R}^3$ calibrate a group of base vectors in the directions of $x,y,z$ axis, and $\phi$ is a scalar, we can write                                  
->$$\nabla \phi = \left[\begin{array} \\ \frac{\partial \phi}{\partial x}\\ 
->                                  \frac{\partial \phi}{\partial y}\\ 
->                                  \frac{\partial \phi}{\partial z}   \end{array}\right] = \frac{\partial \phi}{\partial x}\mathbf{i}+\frac{\partial \phi}{\partial y}\mathbf{j} + \frac{\partial \phi}{\partial z}\mathbf{j}$$ 
+>
+>$$
+>\nabla \phi = \left[\begin{array} \\
+>\frac{\partial \phi}{\partial x}\\
+>\frac{\partial \phi}{\partial y}\\
+>\frac{\partial \phi}{\partial z}   \end{array}\right] = \frac{\partial \phi}{\partial x}\mathbf{i}+\frac{\partial \phi}{\partial y}\mathbf{j} + \frac{\partial \phi}{\partial z}\mathbf{j}
+>$$
+>
 > If   $\mathbf{V}$ is a vector, and $\mathbf{V}\in \mathbb{R}^3$.
 > 
->$$\nabla \cdot \mathbf{V} =  \frac{\partial V_x}{\partial x} + \frac{\partial V_y}{\partial y} +   \frac{\partial V_z}{\partial z}$$ 
+>$$\nabla \cdot \mathbf{V} =  \frac{\partial V_x}{\partial x} + \frac{\partial V_y}{\partial y} +   \frac{\partial V_z}{\partial z}$$
+>
 >And 
+>
 >$$\nabla^2=\nabla \cdot \nabla = \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} +   \frac{\partial^2}{\partial z^2}$$
+>
 >$$\nabla^2 \mathbf{V} = \nabla(\nabla \cdot \mathbf{V}) - \nabla \times (\nabla \times \mathbf{V})$$
 
 
@@ -36,26 +49,36 @@ Potential flow **assumption**:
 
 
 - <span style="color:rgb(112, 48, 160)">Assumption 1</span>: Fluid is Incompressible
+
 $$\nabla \cdot V = 0$$
+
 - <span style="color:rgb(112, 48, 160)">Assumption 2</span>: Fluid is irrotational
+
 $$\nabla \times V = 0$$
 
-$$\begin{aligned}
-\mathbf{V}= \nabla \phi = \left[\begin{array} \\ \frac{\partial \phi}{\partial x}\\ 
-                                \frac{\partial \phi}{\partial y}\\ 
-                                 \frac{\partial \phi}{\partial z}   \end{array}\right] =&  \frac{\partial \phi}{\partial x}\mathbf{i}+\frac{\partial \phi}{\partial y}\mathbf{j} + \frac{\partial \phi}{\partial z}\mathbf{k}\\
-                                =\left[\begin{array} \\ 
-                                u\\ 
-                                v\\ 
-                                 z  \end{array}\right] =& =u\mathbf{i}+v\mathbf{j}+w\mathbf{k}
-                                 \end{aligned}$$
+$$
+\begin{aligned}
+\mathbf{V}= \nabla \phi = \left[\begin{array} \\
+\frac{\partial \phi}{\partial x}\\
+\frac{\partial \phi}{\partial y}\\
+\frac{\partial \phi}{\partial z}   \end{array}\right] =&  \frac{\partial \phi}{\partial x}\mathbf{i}+\frac{\partial \phi}{\partial y}\mathbf{j} + \frac{\partial \phi}{\partial z}\mathbf{k}\\
+=\left[\begin{array} \\
+u\\
+v\\
+z  \end{array}\right] =& =u\mathbf{i}+v\mathbf{j}+w\mathbf{k}
+\end{aligned}
+$$
 
 - <span style="color:rgb(112, 48, 160)">Assumption 3</span>: Fluid is inviscid
+
 $$\mu = 0$$
 
 With the incompressible and irrotational assumption, we can get a ==Laplace's equation== as 
+
 $$\nabla^2 \phi = 0$$
+
 And the pressure field follows a ==Bernoulli's equation== with the assumption of being inviscid:
+
 $$\frac{\partial \phi}{\partial t} + \frac{P}{\rho} + gz = 0$$
 
 
@@ -65,16 +88,30 @@ We have the **boundary conditions** with linear assumptions as:
 
 - **Free surface condition ($z = \eta$)**:
 1) *Kinematic*
+
   $$\frac{\partial \phi}{\partial z} = \frac{\partial \eta}{\partial t}$$
   
   2) *Dynamic*
-  $$\frac{\partial \phi}{\partial t} + g\eta = 0; \; z=0$$
+
+  $$\frac{\partial \phi}{\partial t} + g\eta = 0; \hspace{0.28em} z=0$$
+
 - **Sea bottom condition**:
-$$\frac{\partial \phi}{\partial z} = 0; \; z=-d$$
+
+$$\frac{\partial \phi}{\partial z} = 0; \hspace{0.28em} z=-d$$
 
 - **Far field condition: Waves are out-going**:
-$$\lim_{r \to \infty} \phi = u_{\infty}x + v_{\infty}y + w_{\infty}z $$$$\lim_{r \to \infty} \nabla\phi = u_{\infty}\mathbf{i} + v_{\infty}\mathbf{j} + w_{\infty}\mathbf{k}$$
-$$\lim_{r \to \infty} \begin{pmatrix} u \\ v \\ w \end{pmatrix} = \begin{pmatrix} u_{\infty} \\ v_{\infty} \\ w_{\infty} \end{pmatrix}$$
+
+$$\lim_{r \to \infty} \phi = u_{\infty}x + v_{\infty}y + w_{\infty}z $$
+
+$$\lim_{r \to \infty} \nabla\phi = u_{\infty}\mathbf{i} + v_{\infty}\mathbf{j} + w_{\infty}\mathbf{k}$$
+
+$$
+\lim_{r \to \infty} \begin{pmatrix} u \\
+v \\
+w \end{pmatrix} = \begin{pmatrix} u_{\infty} \\
+v_{\infty} \\
+w_{\infty} \end{pmatrix}
+$$
 
 
 
@@ -86,7 +123,9 @@ $$\lim_{r \to \infty} \begin{pmatrix} u \\ v \\ w \end{pmatrix} = \begin{pmatrix
 >Can also check https://en.wikipedia.org/wiki/Dispersion_(water_waves)
 
 With an $Oxyz$ cardinal coordinate, a linear surface wave function in 1D can be noted as
+
 $$\zeta(x,t) = \zeta_a sin(\omega t -kx+\epsilon)$$
+
 This is the production after solving Laplace's equation analytically.
 An illustration of such a sine wave is 
 ![|400](Figs/SinWaveDraw.png)
@@ -108,12 +147,17 @@ we also have that
 The free surface of ocean wave is regarded as a dispersive media, where the water particles are propagating on the wave surface. The gravity and surface tension act as the restoring forces. The wave at different wave lengths travels at different phase speeds. This frequency dispersion follows the **dispersion relationship**.
 
 A so-called **dispersion relationship** for linear waves can be found as
-$$\omega^2 = gk\; \tanh(\frac{2\pi h}{\lambda})$$
-$$\omega^2 = gk\; \tanh(kh)$$
+
+$$\omega^2 = gk\hspace{0.28em} \tanh(\frac{2\pi h}{\lambda})$$
+
+$$\omega^2 = gk\hspace{0.28em} \tanh(kh)$$
 
 When $h\geq \frac{1}{2}\lambda$, the waved area can be deemed as a deep-water location. The dispersion relationship for a deep water scenario can be found as 
+
 $$\omega^2 = gk$$
+
 when $h\leq \frac{1}{20}\lambda$, the waved area can be considered as shallow-water area. The dispersion relationship for a shallow water case can be simplified to
+
 $$\omega^2 = ghk^2$$
 
 
@@ -122,12 +166,16 @@ $$\omega^2 = ghk^2$$
 
 We monitor at a fixed position, which is defined as $(0,0,0)$ in  an $Oxyz$ cardinal coordinate.
 
-1. A regular wave can be represented as $$\zeta(t) = \zeta_0 sin(\omega t +\epsilon)$$
+1. A regular wave can be represented as
+
+$$\zeta(t) = \zeta_0 sin(\omega t +\epsilon)$$
+
 ![](Figs/Ex_lregWave2IrregWave.png)
 
 .
 2. An irregular wave is a ==sum of multiple== regular waves: 
-$$\zeta(t) = \sum_{i=1}^{\infty} \zeta_{ai} \;sin(\omega_i t +\epsilon_i)$$
+
+$$\zeta(t) = \sum_{i=1}^{\infty} \zeta_{ai} \hspace{0.28em}sin(\omega_i t +\epsilon_i)$$
 
 Each regular wave component can be found from the wave spectrum. And We superpose them linearly to produce the irregular waves. 
 
@@ -144,11 +192,13 @@ Each regular wave component can be found from the wave spectrum. And We superpos
 The linear wave assumption holds wide practices in marine and offshore designs. 
 
 We learned the relationship between power spectrum and auto-correlation in [[Spectral Density]] as 
+
 $$S_{XX}(\omega) = \frac{1}{2\pi} \int_{-\infty}^{\infty} R_{XX}(\tau)e^{-i\omega \tau} d\tau$$
 
 The zeroth order spectral moment is found to be equal to the variance of a stationary process.
 
-$$\begin{aligned}m_{XX}^{(0)} =& \int_{-\infty}^{\infty} \omega^0 S_{XX}(\omega)d\omega \\
+$$
+\begin{aligned}m_{XX}^{(0)} =& \int_{-\infty}^{\infty} \omega^0 S_{XX}(\omega)d\omega \\
 =& \int_{-\infty}^{\infty} \omega^0 S_{XX}(\omega)e^{i\omega 0}d\omega\\
 =& \int_{-\infty}^{\infty} S_{XX}(\omega)e^{i\omega 0}d\omega\\
 =& R_{XX}(0)\\
@@ -158,13 +208,21 @@ $$\begin{aligned}m_{XX}^{(0)} =& \int_{-\infty}^{\infty} \omega^0 S_{XX}(\omega)
 & \text{for a zero mean stationary process } X(t)\\
 \\
 =&Var[X(t)] = \sigma_X^2
-\end{aligned}$$
+\end{aligned}
+$$
+
 If we differentiate $m_{XX}^{(0)}$ over $\omega$,
+
 $$\frac{d m_{XX}^{(0)}}{d \omega} = \frac{d \sigma_X^2}{d \omega} =  S_{XX}(\omega)$$
+
 We can further have
+
 $$ d \sigma_X^2  = S_{XX}(\omega) d\omega$$
+
 This means that each frequency-corresponded component  in the spectrum equals to the standard deviation of that component. For a cosine wave component of that frequency, the variance is found to be relavant to the wave's amplitude.
+
 $$d\sigma_X^2  = \frac{1}{2}d \zeta_a^2$$
+
 $$2S_{XX}(\omega) d\omega = d \zeta_a^2$$
 
 > [!NOTE]
@@ -310,7 +368,9 @@ $$S_{TMA}(ω) = S_J(ω)Φ(ω,h)$$
 
 where:
 - $Φ(ω,h)$ is the depth function:
+
 $$Φ(ω,h) = \frac{\tanh^2(kh)}{1 + \frac{2kh}{\sinh(2kh)}}$$
+
 - $k$ is the wave number
 - $h$ is the water depth
 
@@ -341,16 +401,20 @@ $$S_i(ω) = \frac{E_i}{ω_i}G_i(ω)γ_i^{\exp\left(-\frac{(ω-ω_i)^2}{2σ_i^2ω
 where:
 - $i$ denotes either wind-sea $(w)$ or swell $(s)$
 - $G_i(ω)$ is the basic shape function:
+
 $$G_i(ω) = A_iω^{-4}\exp\left(-B_i\left(\frac{ω_i}{ω}\right)^4\right)$$
 
 The energy distribution between primary and secondary peaks is determined by:
 
-$$E_p = \begin{cases}
+$$
+E_p = \begin{cases}
 E_{total} & \text{if } T_p ≥ T_f \\
 E_{total}(T_p/T_f)^2 & \text{if } T_p < T_f
-\end{cases}$$
+\end{cases}
+$$
 
 $$E_s = E_{total} - E_p$$
+
 where:
 - $T_f$ is a reference period: $T_f = 6.6\sqrt{H_s/g}$
 - $E_{total}$ is the total energy: $E_{total} = H_s^2/16$
@@ -361,11 +425,15 @@ where:
 The peak periods for wind-sea and swell components are:
 
 For $T_p ≥ T_f$ (swell-dominated):
+
 $$T_w = T_f\left(0.6 + 0.4\sqrt{1 - T_f/T_p}\right)$$
+
 $$T_s = T_p$$
 
 For $T_p < T_f$ (wind-dominated):
+
 $$T_w = T_p$$
+
 $$T_s = T_f\left(1.2 + 0.2\sqrt{T_p/T_f}\right)$$
 
 The spectral parameters ($A_i, B_i, γ_i, σ_i$) are determined through empirical relationships based on the significant wave height $H_s$ and peak period $T_p$.
@@ -392,12 +460,19 @@ The spectral parameters ($A_i, B_i, γ_i, σ_i$) are determined through empirica
 we can form the wave elevation of the irregular wave as a superposition of regular waves in different frequencies. Each component corresponds to a regular wave realization. And we divide the spectrum into  $N$ components from a very small frequency $\omega_1$ (close to 0) until $\omega_N$ which approaches $\infty$.
 
 If we have a wave spectrum, for example Jonswap spectrum $S(\omega)$.  And we define a vector $\vec{\omega} \in \mathbb{R}^{1\times N}$.
-$$\vec{\omega} = [\omega_1, \omega_2,\; ..., \omega_N]$$
+
+$$\vec{\omega} = [\omega_1, \omega_2,\hspace{0.28em} ..., \omega_N]$$
+
  And we can have a vector $\vec{S(\omega)}$, 
-$$\vec{S(\omega)} = [S(\omega_1),S(\omega_2),\;...,S(\omega_N)]$$
+
+$$\vec{S(\omega)} = [S(\omega_1),S(\omega_2),\hspace{0.28em}...,S(\omega_N)]$$
+
 The variance of a wave time series equals to the differentiation zero-order spectra moment, 
+
 $$\vec{\sigma_{\zeta}^2} = \vec{S(\omega)}d\omega $$
+
 And we have the wave amplitude $\vec{\zeta_a}\in \mathbb{R}^{1\times N}$.  
+
 $$\vec{\zeta_a} = \sqrt{2\vec{S(\omega)}d\omega}$$
 
 
@@ -406,40 +481,51 @@ $$\vec{\zeta_a} = \sqrt{2\vec{S(\omega)}d\omega}$$
 we can form the wave elevation of the irregular wave as a superposition of regular waves in different frequencies.
 
 For 2D wave profile, we focus on an $Oxz$ coordinate. We have
+
 $$
-\zeta(t; \;x,z) = \sum_{i=1}^{N}\zeta_{ai} e^{k_iz} \sin(k_i x +\omega_i t +\epsilon_i)
+\zeta(t; \hspace{0.28em}x,z) = \sum_{i=1}^{N}\zeta_{ai} e^{k_iz} \sin(k_i x +\omega_i t +\epsilon_i)
 $$
 
 For 3D wave profile, we focus on an $Oxyz$ coordinate. We have
+
 $$
-\zeta(t; \;x,y,z) = \sum_{i=1}^{N}\zeta_{ai} e^{k_iz} \sin(k_{xi} x + k_{yi} y +\omega_i t +\epsilon_i)
+\zeta(t; \hspace{0.28em}x,y,z) = \sum_{i=1}^{N}\zeta_{ai} e^{k_iz} \sin(k_{xi} x + k_{yi} y +\omega_i t +\epsilon_i)
 $$
-$$\begin{aligned}k_{xi} = k_i \cos\beta_i\\
-k_{yi} = k_i \sin\beta_i\end{aligned}$$
+
+$$
+\begin{aligned}k_{xi} = k_i \cos\beta_i\\
+k_{yi} = k_i \sin\beta_i\end{aligned}
+$$
 
 ### Step 2 Generate phase angle for each component
 
 Since we have $\vec{\omega} \in \mathbb{R}^{1\times m}$ and $\vec{\zeta_a}\in \mathbb{R}^{1\times m}$, we can correspondingly have  $\vec{k} \in \mathbb{R}^{1\times m}$, $\vec{k_x} \in \mathbb{R} ^{1 \times m}$ and  $\vec{k_y} \in \mathbb{R}^{1\times m}$. We also have $\vec{\epsilon} \in \mathbb{R}^{1\times m}$ which contains uniformly random numbers in $[0,2\pi]$. 
-The random phase angle is generated using Pseudo random numbers mentioned in the chapter of [[Monte Carlo Simulations]] . For example, we use "rand()" function to generate random number in $[0,1]$, and the number should multiply a "$2\pi$". 
+The random phase angle is generated using Pseudo random numbers mentioned in the chapter of [[Monte Carlo Simulations]] . For example, we use "rand()" function to generate random number in $[0,1]$, and the number should multiply a $2\pi$. 
 
 **2D irregular wave**
 The wave has random phase angles in each component. 
+
 $$
-\zeta(t; \;x,z) = \sum_{i=1}^{N}\zeta_{ai} e^{k_iz} \sin(k_i x +\omega_i t +\epsilon_i)
+\zeta(t; \hspace{0.28em}x,z) = \sum_{i=1}^{N}\zeta_{ai} e^{k_iz} \sin(k_i x +\omega_i t +\epsilon_i)
 $$
+
 $$
-\zeta(t; \;x,z) = \vec{\zeta_{a}}\odot \vec{e^{k_iz}} \cdot \sin(\vec{k} x + \vec{\omega} t +\vec{\epsilon})^T
+\zeta(t; \hspace{0.28em}x,z) = \vec{\zeta_{a}}\odot \vec{e^{k_iz}} \cdot \sin(\vec{k} x + \vec{\omega} t +\vec{\epsilon})^T
 $$
+
 **3D irregular wave**
 
 $$
-\zeta(t; \;x,y,z) = \sum_{i=1}^{m}\zeta_{ai} e^{k_iz} \sin(k_{xi} x + k_{yi} y +\omega_i t +\epsilon_i)
+\zeta(t; \hspace{0.28em}x,y,z) = \sum_{i=1}^{m}\zeta_{ai} e^{k_iz} \sin(k_{xi} x + k_{yi} y +\omega_i t +\epsilon_i)
 $$
+
 Or we note as
+
 $$
-\zeta(t; \;x,y,z) = \vec{\zeta_{a}}\odot \vec{e^{k z}} \cdot \sin(\vec{k_{x}} x + \vec{k_{y}} y +\vec{\omega} t +\vec{\epsilon})^T
+\zeta(t; \hspace{0.28em}x,y,z) = \vec{\zeta_{a}}\odot \vec{e^{k z}} \cdot \sin(\vec{k_{x}} x + \vec{k_{y}} y +\vec{\omega} t +\vec{\epsilon})^T
 $$
-The mark "$\odot$" denotes the operation of element-wise multiplication.  
+
+The mark $\odot$ denotes the operation of element-wise multiplication.  
 
 
 ### Step 3 Simulated process

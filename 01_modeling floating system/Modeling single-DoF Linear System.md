@@ -34,13 +34,13 @@ The study will start from a simple case with a single DoF system to illustrate h
 
 The Laplace Transform $F(s)$ of a function $f(t)$ is defined as:
 
-$$F(s) = \mathcal{L}\left\{ f(t)\right\}= \int_{-\infty}^{\infty} f(t) e^{-st} dt$$
+$$F(s) = \mathcal{L}\left\lbrace f(t)\right\rbrace= \int_{-\infty}^{\infty} f(t) e^{-st} dt$$
 
 Where $s = \sigma + i\omega$ is a complex number.
 
 The inverse Laplace Transform is:
 
-$$f(t) =\mathcal{L^{-1}}\left\{ F(s)\right\}= \frac{1}{2\pi i} \int_{\sigma-i\infty}^{\sigma+i\infty} F(s) e^{st} ds$$
+$$f(t) =\mathcal{L^{-1}}\left\lbrace F(s)\right\rbrace= \frac{1}{2\pi i} \int_{\sigma-i\infty}^{\sigma+i\infty} F(s) e^{st} ds$$
 
 
 
@@ -48,11 +48,11 @@ $$f(t) =\mathcal{L^{-1}}\left\{ F(s)\right\}= \frac{1}{2\pi i} \int_{\sigma-i\in
 
 If we substitute $s= \sigma + i\omega$ , and treat $\sigma$ as zero, we can obtain the Fourier Transform $F(\omega)$ of a function $f(t)$ is defined as:
 
-$$F(i\omega) =  \mathcal{F}\left\{ f(t)\right\} =\int_{-\infty}^{\infty} f(t) e^{-i\omega t} dt$$
+$$F(i\omega) =  \mathcal{F}\left\lbrace f(t)\right\rbrace =\int_{-\infty}^{\infty} f(t) e^{-i\omega t} dt$$
 
 The inverse Fourier Transform is:
 
-$$f(t) = \mathcal{F^{-1}}\left\{ F(i\omega)\right\}=\frac{1}{2\pi} \int_{-\infty}^{\infty} F(i\omega) e^{i\omega t} d\omega$$
+$$f(t) = \mathcal{F^{-1}}\left\lbrace F(i\omega)\right\rbrace=\frac{1}{2\pi} \int_{-\infty}^{\infty} F(i\omega) e^{i\omega t} d\omega$$
 
 
 
@@ -85,7 +85,7 @@ $c_{cr} = 2\sqrt{mk}$ is so-called critical damping.
 > **Summary**
 >
 > A Linear System can be described by an operator $H$, which maps the input $x$ as a function to the output $y$.
-> A Linear System can map a scaled input "$a\;x$" to an output"$a\;y$" likewise scaled by the same factor $a$. 
+> A Linear System can map a scaled input $a\hspace{0.28em}x$ to an output $a\hspace{0.28em}y$ likewise scaled by the same factor $a$. 
 > For linear dynamic systems, the principle of linear superposition is valid. 
 
 
@@ -131,7 +131,9 @@ The amplitude decreases exponentially in the underdamped case, which will be dis
 
 **General Solution Form**
 The complete solution to the inhomogeneous equation consists of two parts:
+
 $$x(t) = x_h(t) + x_p(t)$$
+
 where:
 - $x_h(t)$ is the homogeneous solution 
 - $x_p(t)$ is the particular solution
@@ -140,17 +142,23 @@ The general solution 2nd order linear inhomogeneous equation equals to the gener
 
 ##### <span style="color:rgb(0, 176, 240)">Homogeneous Solution</span>
 Starting with the homogeneous equation:
+
 $$m\ddot{x} + c\dot{x} + kx = 0$$
 
 For free vibration $(F(t) = 0)$, we assume a solution of the form:
 
 $$x(t) = Ae^{st}$$
+
 This gives:
+
 $$\dot{x}(t) = sAe^{st}$$
+
 $$\ddot{x}(t) = s^2Ae^{st}$$
+
 Substituting into the homogeneous equation:
 
 $$ms^2 + cs + k = 0$$
+
 In this way, we have ==one equation with one unknown==, instead of ==one with three== unknowns.
 Substituting into the original equation:
 
@@ -173,18 +181,26 @@ We can rewrite this in terms of damping ratio $\zeta$ and natural frequency $\om
 $$s_{1,2} = -\zeta\omega_n \pm \omega_n\sqrt{\zeta^2 - 1}$$
 
 where:
+
 $$\omega_n = \sqrt{\frac{k}{m}}$$
+
 $$\zeta = \frac{c}{2\sqrt{mk}} = \frac{c}{2m\omega_n}$$
 
 > [!NOTE]
 > **Underdamped Case ($\zeta < 1$)**
 >
 > When $\zeta < 1$, the roots are complex conjugates:
+>
 > $$s_{1,2} = -\zeta\omega_n \pm i\omega_n\sqrt{1-\zeta^2}$$
+>
 > The general solution is:
+>
 > $$x(t) = e^{-\zeta\omega_n t}(A\cos(\omega_d t) + B\sin(\omega_d t))$$
+>
 > or alternatively:
+>
 > $$x(t) = Ce^{-\zeta\omega_n t}\cos(\omega_d t - \phi)$$
+>
 > where:
 >- $\omega_d = \omega_n\sqrt{1-\zeta^2}$ is the damped natural frequency
 >- $C = \sqrt{A^2 + B^2}$ is the amplitude
@@ -192,10 +208,15 @@ $$\zeta = \frac{c}{2\sqrt{mk}} = \frac{c}{2m\omega_n}$$
 >- $A, B$ are determined from initial conditions
 >
 To find the specific constants $(A, B, C, φ)$, we use initial conditions:
+
 $$x(0) = x_0$$
+
 $$\dot{x}(0) = v_0$$
+
 We get:
+
 $$A = x_0$$
+
 $$B = \frac{v_0 + \zeta\omega_n x_0}{\omega_d}$$
 
 
@@ -203,11 +224,17 @@ $$B = \frac{v_0 + \zeta\omega_n x_0}{\omega_d}$$
 > **Critically Damped Case ($\zeta$ = 1)**
 >
 > When $\zeta = 1$, there is a repeated root:
+>
 > $$s_1 = s_2 = -\omega_n$$
+>
 > The general solution is:
+>
 > $$x(t) = (A + Bt)e^{-\omega_n t}$$
+>
 > where A and B are determined from initial conditions.
+>
 > $$A = x_0$$
+>
 > $$B = v_0 + \omega_n x_0$$
 
 
@@ -215,12 +242,19 @@ $$B = \frac{v_0 + \zeta\omega_n x_0}{\omega_d}$$
 > **Overdamped Case ($\zeta$> 1)**
 >
 > When $\zeta > 1$, there are two distinct real roots:
+>
 > $$s_1 = -\omega_n(\zeta + \sqrt{\zeta^2-1})$$
+>
 > $$s_2 = -\omega_n(\zeta - \sqrt{\zeta^2-1})$$
+>
 > The general solution is:
+>
 > $$x(t) = A_1e^{s_1t} + A_2e^{s_2t}$$
+>
 > Where
+>
 > $$A_1 = \frac{v_0 - x_0s_2}{s_1 - s_2}$$
+>
 > $$A_2 = \frac{v_0 - x_0s_1}{s_2 - s_1}$$
 
 
@@ -251,8 +285,11 @@ For a harmonic input $F(t) = F_0\cos(\omega t)$, the steady-state solution is:
 $$x_p(t) = X\cos(\omega t - \phi)$$
 
 where:
+
 $$X = \frac{F_0/k}{\sqrt{(1-\beta^2)^2 + (2\zeta \beta)^2}}$$
+
 $$\phi = \tan^{-1}\left(\frac{2\zeta \beta}{1-\beta^2}\right)$$
+
 $$\beta = \frac{\omega}{\omega_n}$$
 
 <span style="color:rgb(112, 48, 160)">c) Impulse Input</span>
@@ -283,23 +320,32 @@ The transfer function is widely used in signal-processings and LTI system modeli
 ##### <span style="color:rgb(0, 176, 240)">Time Domain to s-Domain (frequency domain)</span>
 
 Taking the Laplace transform of the governing equation:
-$$\mathcal{L}\{ m\ddot{x} + c\dot{x} + kx \} = \mathcal{L}\{ f(t)\}$$
-$$\mathcal{L}\{ m\ddot{x}\} + \mathcal{L}\{c\dot{x}\} + \mathcal{L}\{kx \} = \mathcal{L}\{ f(t)\}$$
+
+$$\mathcal{L}\lbrace m\ddot{x} + c\dot{x} + kx \rbrace = \mathcal{L}\lbrace f(t)\rbrace$$
+
+$$\mathcal{L}\lbrace m\ddot{x}\rbrace + \mathcal{L}\lbrace c\dot{x}\rbrace + \mathcal{L}\lbrace kx \rbrace = \mathcal{L}\lbrace f(t)\rbrace$$
 
 And we have the Laplace's transformations as
 
-$$\mathcal{L}\{ {x}\} =  X(s)$$
-$$\mathcal{L}\{ \dot{x}\} = s X(s)$$
-$$\mathcal{L}\{ \ddot{x}\} = s^2 X(s)$$
-$$\mathcal{L}\{ f(t)\} = F(s)$$
+$$\mathcal{L}\lbrace {x}\rbrace =  X(s)$$
+
+$$\mathcal{L}\lbrace \dot{x}\rbrace = s X(s)$$
+
+$$\mathcal{L}\lbrace \ddot{x}\rbrace = s^2 X(s)$$
+
+$$\mathcal{L}\lbrace f(t)\rbrace = F(s)$$
 
 And we have
+
 $$m s^2 X(s) + c s X(s) + k X(s) = F(s)$$
+
 $$[m s^2  + c s  + k] X(s) = F(s)$$
 
 $s$ is the complex number in Lapace's  s-domain.
 If substituting $s=i\omega$, we shall have 
+
 $$- \omega^2 m  X(i\omega)  + i\omega c X(i\omega) + k X(i\omega) = F(i\omega)$$
+
 $$[- \omega^2 m    + i\omega c  + k ] X(i\omega) = F(i\omega)$$
 
 as the Fourier transformation's production.
@@ -309,7 +355,9 @@ as the Fourier transformation's production.
 The transfer function $H(s)$ is:
 
 $$H(s) = \frac{X(s)}{F(s)} = \frac{1}{ms^2 + cs + k}$$
+
 This can be rewritten in standard form:
+
 $$H(s) = \frac{1/m}{s^2 + 2\zeta\omega_n s + \omega_n^2}$$
 
 If we substitute the $s=i\omega$
@@ -318,6 +366,7 @@ The transfer function $H(i\omega)$ is:
 $$H(i\omega) = \frac{X(i\omega)}{F(i\omega)} = \frac{1}{-\omega^2m + i\omega c + k}$$
 
 This can be rewritten in standard form:
+
 $$H(i \omega) = \frac{1/m}{-\omega^2 + 2i\zeta\omega\omega_n  + \omega_n^2}$$
 
 If we introduce  $\beta = \frac{\omega}{\omega_n}$ as the frequency ratio, we can get
@@ -350,19 +399,29 @@ $$|H(i\omega_r)| = \frac{1}{2k\zeta\sqrt{1-\zeta^2}}$$
 If the system is a static system, there is only a spring working for constraining the position change. Given a static load $f_0$, we have the static equilibrium as
 
 $$k x = f_0$$
+
 The static position can be found as 
+
 $$x_0 = \frac{f_0}{k}$$
+
 If we add a harmonic load as
+
 $$f=f_0cos(\omega t)$$
+
 The dynamic equilibrium goes as
+
 $$m\ddot x + c \dot x +k x = f_0 cos(\omega t)$$
+
 The particular solution goes as 
+
 $$x_p = \frac{f_0/k}{\sqrt{(1-\beta^2)^2 + (2\zeta \beta)^2}} \cos(\omega t -\phi) $$
+
 The amplitude of the harmonic solution can be noted as
 
 $$x_a = \frac{f_0/k}{\sqrt{(1-\beta^2)^2 + (2\zeta \beta)^2}} = \frac{f_0}{k} \cdot DAF$$
 
 Then, we have the **Dynamic Amplification factor** as 
+
 $$DAF = \frac{1}{\sqrt{(1-\beta^2)^2 + (2\zeta \beta)^2}}$$
 
 How the DAF changes with different damping ratios and frequency ratios are shown in the following graph. 
@@ -370,6 +429,7 @@ How the DAF changes with different damping ratios and frequency ratios are shown
 ![|300](Figs/amp_daf.png)
 
 The phase shift of the harmonic solution can be noted as
+
 $$\phi = \arctan{\frac{2\zeta\beta}{1-\beta^2}}$$
 
 ![|350](Figs/phase_daf.png)

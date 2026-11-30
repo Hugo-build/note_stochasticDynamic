@@ -24,7 +24,7 @@ Distribution of one variable, in the order used below:
 The definitions are those in [[Random Variables#3. Characteristics of random variables]]. For a continuous variable with density $f_X(x)$,
 
 $$
-\mu_X^{(n)} = E[X^n] = \int_{-\infty}^{+\infty} x^n f_X(x)\,dx
+\mu_X^{(n)} = E[X^n] = \int_{-\infty}^{+\infty} x^n f_X(x)\thinspace dx
 $$
 
 $$
@@ -44,10 +44,10 @@ A shift of the variable, $Y = X + c$, leaves $\sigma$, $\gamma_1$ and $\gamma_2$
 Several moment formulas use the gamma function
 
 $$
-\Gamma(z) = \int_0^{\infty} t^{z-1} e^{-t}\,dt, \quad z > 0
+\Gamma(z) = \int_0^{\infty} t^{z-1} e^{-t}\thinspace dt, \quad z > 0
 $$
 
-with $\Gamma(1) = 1$, $\Gamma(1/2) = \sqrt{\pi}$ and $\Gamma(z+1) = z\,\Gamma(z)$. For a positive integer, $\Gamma(n+1) = n!$.
+with $\Gamma(1) = 1$, $\Gamma(1/2) = \sqrt{\pi}$ and $\Gamma(z+1) = z\thinspace\Gamma(z)$. For a positive integer, $\Gamma(n+1) = n!$.
 
 
 ---
@@ -65,7 +65,7 @@ $$
 
 The waiting time between successive events is then exponential with mean $1/\nu$. That link is the reason the exponential distribution is introduced next.
 
-A discrete random variable $X \in \{0, 1, 2, \ldots\}$ follows a Poisson distribution with parameter $\lambda > 0$ when its probability mass function is
+A discrete random variable $X \in \lbrace0, 1, 2, \ldots\rbrace$ follows a Poisson distribution with parameter $\lambda > 0$ when its probability mass function is
 
 $$
 P(X = k) = \frac{\lambda^k e^{-\lambda}}{k!}, \qquad k = 0, 1, 2, \ldots
@@ -106,13 +106,21 @@ For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 > On a particular river, overflow floods occur once every 100 years on average. Calculate the probability of $k = 0, 1, 2, 3, 4, 5$ or $6$ overflow floods in a 100-year interval, assuming the Poisson model is appropriate.
 >
 > The interval is 100 years, and one overflow flood per 100 years on average means $\lambda = 1$.
-> $$P(k \;\textrm{overflow floods in 100 years}) = \frac{\lambda^k e^{-\lambda}}{k!} = \frac{e^{-1}}{k!}$$
+>
+> $$P(k \hspace{0.28em}\textrm{overflow floods in 100 years}) = \frac{\lambda^k e^{-\lambda}}{k!} = \frac{e^{-1}}{k!}$$
+>
 > $$P(k=0) = e^{-1} \approx 0.3679$$
+>
 > $$P(k=1) = e^{-1} \approx 0.3679$$
+>
 > $$P(k=2) = e^{-1}/2 \approx 0.1839$$
+>
 > $$P(k=3) = e^{-1}/6 \approx 0.0613$$
+>
 > $$P(k=4) = e^{-1}/24 \approx 0.0153$$
+>
 > $$P(k=5) = e^{-1}/120 \approx 0.0031$$
+>
 > $$P(k=6) = e^{-1}/720 \approx 0.0005$$
 >
 > Most 100-year intervals contain no flood or one flood. The probability of three or more is about $0.080$.
@@ -121,14 +129,19 @@ For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 > **Example**
 >
 > $H_{1y}$ represents the wave height that occurs once every year on average.
-> $$P(0 \;\textrm{events of}\; H_{1y} \;\textrm{in 1 year}) = e^{-1} \approx 0.3679; \;\; (\lambda = 1,\; k=0)$$
+>
+> $$P(0 \hspace{0.28em}\textrm{events of}\hspace{0.28em} H_{1y} \hspace{0.28em}\textrm{in 1 year}) = e^{-1} \approx 0.3679; \hspace{0.28em}\hspace{0.28em} (\lambda = 1,\hspace{0.28em} k=0)$$
 >
 > If an event occurs on average once per interval, and the count follows a Poisson distribution, then
-> $$P(0 \;\textrm{events in the interval}) = e^{-1} \approx 0.3679$$
+>
+> $$P(0 \hspace{0.28em}\textrm{events in the interval}) = e^{-1} \approx 0.3679$$
+>
 > $$P(\textrm{at least one event in the interval}) = 1 - e^{-1} \approx 0.6321$$
 >
 > $H_{100y}$ represents the wave height that occurs once every 100 years on average.
-> $$P(0 \;\textrm{events of}\; H_{100y} \;\textrm{in 1 year}) = e^{-0.01} \approx 0.9900; \;\; \left(\lambda = \frac{1}{100},\; k=0\right)$$
+>
+> $$P(0 \hspace{0.28em}\textrm{events of}\hspace{0.28em} H_{100y} \hspace{0.28em}\textrm{in 1 year}) = e^{-0.01} \approx 0.9900; \hspace{0.28em}\hspace{0.28em} \left(\lambda = \frac{1}{100},\hspace{0.28em} k=0\right)$$
+>
 > $$P(\textrm{at least one } H_{100y} \textrm{ in 1 year}) = 1 - e^{-0.01} \approx 0.00995 \approx 0.01$$
 
 > [!IMPORTANT]
@@ -151,8 +164,9 @@ The density is
 $$
 f_X(x) =
 \begin{cases}
-\dfrac{1}{b-a}, & a \le x \le b \\[6pt]
-0, & x < a \;\textrm{ or }\; x > b
+\dfrac{1}{b-a}, & a \le x \le b \\
+[6pt]
+0, & x < a \hspace{0.28em}\textrm{ or }\hspace{0.28em} x > b
 \end{cases}
 $$
 
@@ -172,6 +186,7 @@ This model is the distribution of a probability $U = F_X(X)$ when $F_X$ is the t
 > **Properties**
 >
 > Integrating the density from the left endpoint gives
+>
 > $$
 > F_X(x) =
 > \begin{cases}
@@ -182,8 +197,11 @@ This model is the distribution of a probability $U = F_X(X)$ when $F_X$ is the t
 > $$
 >
 > The raw moments about zero follow by direct integration. The mean, variance and shape coefficients are
+>
 > $$E[X] = \frac{a+b}{2}$$
+>
 > $$\operatorname{Var}[X] = \frac{(b-a)^2}{12}, \qquad \sigma_X = \frac{b-a}{\sqrt{12}}$$
+>
 > $$\gamma_1 = 0, \qquad \gamma_2 = \frac{9}{5} = 1.8$$
 >
 > The distribution is symmetric about $(a+b)/2$, so every odd central moment is zero. Its kurtosis $1.8$ is smaller than the normal value $3$: the uniform density stops abruptly at $a$ and $b$ and has no tails.
@@ -201,11 +219,11 @@ The exponential distribution is the distribution of a waiting time: the time fro
 In the parameterization used in the assignments,
 
 $$
-F_X(x) = 1 - \exp\left\{-\frac{x}{\lambda}\right\}, \qquad x \ge 0
+F_X(x) = 1 - \exp\left\lbrace-\frac{x}{\lambda}\right\rbrace, \qquad x \ge 0
 $$
 
 $$
-f_X(x) = \frac{1}{\lambda}\exp\left\{-\frac{x}{\lambda}\right\}, \qquad x \ge 0
+f_X(x) = \frac{1}{\lambda}\exp\left\lbrace-\frac{x}{\lambda}\right\rbrace, \qquad x \ge 0
 $$
 
 with scale $\lambda > 0$. The support starts at $0$. The density is highest at the origin and decreases at a constant relative rate.
@@ -224,7 +242,8 @@ The time already waited gives no information about the remaining wait.
 > **Properties**
 >
 > The raw moments are
-> $$E[X^n] = n!\,\lambda^n, \qquad n = 1, 2, 3, \ldots$$
+>
+> $$E[X^n] = n!\thinspace\lambda^n, \qquad n = 1, 2, 3, \ldots$$
 >
 > $$E[X] = \lambda, \qquad \operatorname{Var}[X] = \lambda^2$$
 >
@@ -250,7 +269,7 @@ Examples of the density and the cumulative distribution function:
 The density on $-\infty < x < \infty$ is
 
 $$
-f_X(x) = \frac{1}{\sigma\sqrt{2\pi}} \exp\left\{-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2\right\}
+f_X(x) = \frac{1}{\sigma\sqrt{2\pi}} \exp\left\lbrace-\frac{1}{2}\left(\frac{x-\mu}{\sigma}\right)^2\right\rbrace
 $$
 
 $\mu$ is the mean and $\sigma > 0$ is the standard deviation. The density is symmetric about $\mu$, unimodal, and the points of inflection lie at $\mu \pm \sigma$.
@@ -259,7 +278,7 @@ The cumulative distribution function has no elementary expression. It is written
 
 $$
 F_X(x) = \Phi\left(\frac{x-\mu}{\sigma}\right), \qquad
-\Phi(z) = \int_{-\infty}^{z} \frac{1}{\sqrt{2\pi}} \exp\left\{-\frac{t^2}{2}\right\} dt
+\Phi(z) = \int_{-\infty}^{z} \frac{1}{\sqrt{2\pi}} \exp\left\lbrace-\frac{t^2}{2}\right\rbrace dt
 $$
 
 Numerical values of $\Phi$ are read from a standard normal table or from a software function.
@@ -268,12 +287,14 @@ Numerical values of $\Phi$ are read from a standard normal table or from a softw
 > **Properties**
 >
 > For $X \sim N(\mu, \sigma^2)$,
+>
 > $$E[X] = \mu, \qquad \operatorname{Var}[X] = \sigma^2$$
+>
 > $$\gamma_1 = 0, \qquad \gamma_2 = 3$$
 >
 > Every odd central moment is zero. The first two even central moments are $\sigma^2$ and $3\sigma^4$.
 >
-> A linear function of a normal variable is normal. If $X \sim N(\mu, \sigma^2)$ and $a, b$ are constants with $a \ne 0$, then $aX + b \sim N(a\mu + b,\, a^2\sigma^2)$. Independent normal variables add to a normal variable, with means added and variances added.
+> A linear function of a normal variable is normal. If $X \sim N(\mu, \sigma^2)$ and $a, b$ are constants with $a \ne 0$, then $aX + b \sim N(a\mu + b,\thinspace a^2\sigma^2)$. Independent normal variables add to a normal variable, with means added and variances added.
 
 *Standard normal distribution.*
 The standardized variable
@@ -284,7 +305,7 @@ $$
 
 satisfies $Z \sim N(0, 1)$. Standardization removes the units. Probabilities are then read from one table, and the same transformation is the first step when a normal model is plotted on probability paper.
 
-About $0.683$ of the probability lies in $[\mu-\sigma,\, \mu+\sigma]$, about $0.954$ lies in $[\mu-2\sigma,\, \mu+2\sigma]$, and about $0.997$ lies in $[\mu-3\sigma,\, \mu+3\sigma]$. A Gaussian model for wave elevation therefore places a very small probability many standard deviations out in the tail. Short-term crest statistics later replace that tail by a Rayleigh model for the peaks, because the peak of a narrow-banded Gaussian process is a different variable from the process itself.
+About $0.683$ of the probability lies in $[\mu-\sigma,\thinspace \mu+\sigma]$, about $0.954$ lies in $[\mu-2\sigma,\thinspace \mu+2\sigma]$, and about $0.997$ lies in $[\mu-3\sigma,\thinspace \mu+3\sigma]$. A Gaussian model for wave elevation therefore places a very small probability many standard deviations out in the tail. Short-term crest statistics later replace that tail by a Rayleigh model for the peaks, because the peak of a narrow-banded Gaussian process is a different variable from the process itself.
 
 
 ---
@@ -297,13 +318,13 @@ A variable $Y$ is lognormal when its natural logarithm is normal. Set $Z = \ln Y
 The density of $Z$ is
 
 $$
-f_Z(z) = \frac{1}{\sigma_Z\sqrt{2\pi}} \exp\left\{-\frac{1}{2}\left(\frac{z-\mu_Z}{\sigma_Z}\right)^2\right\}
+f_Z(z) = \frac{1}{\sigma_Z\sqrt{2\pi}} \exp\left\lbrace-\frac{1}{2}\left(\frac{z-\mu_Z}{\sigma_Z}\right)^2\right\rbrace
 $$
 
 Changing variables with $z = \ln y$ and $dz/dy = 1/y$ gives the density of $Y$, for $y > 0$,
 
 $$
-f_Y(y) = \frac{1}{y\,\sigma_Z\sqrt{2\pi}} \exp\left\{-\frac{1}{2}\left(\frac{\ln y - \mu_Z}{\sigma_Z}\right)^2\right\}
+f_Y(y) = \frac{1}{y\thinspace\sigma_Z\sqrt{2\pi}} \exp\left\lbrace-\frac{1}{2}\left(\frac{\ln y - \mu_Z}{\sigma_Z}\right)^2\right\rbrace
 $$
 
 The factor $1/y$ is required by the change of variables. The cumulative distribution function is
@@ -326,15 +347,19 @@ $$
 > **Properties**
 >
 > The raw moments have the closed form
+>
 > $$E[Y^n] = \exp\left(n\mu_Z + \tfrac{1}{2} n^2 \sigma_Z^2\right)$$
 >
 > $$E[Y] = \exp\left(\mu_Z + \tfrac{1}{2}\sigma_Z^2\right)$$
+>
 > $$\operatorname{Var}[Y] = \left(e^{\sigma_Z^2} - 1\right) \exp\left(2\mu_Z + \sigma_Z^2\right)$$
 >
 > The coefficient of variation depends only on $\sigma_Z$:
+>
 > $$\delta_Y = \frac{\sigma_Y}{\mu_Y} = \sqrt{e^{\sigma_Z^2} - 1}$$
 >
 > $$\gamma_1 = \left(e^{\sigma_Z^2} + 2\right)\sqrt{e^{\sigma_Z^2} - 1}$$
+>
 > $$\gamma_2 = e^{4\sigma_Z^2} + 2e^{3\sigma_Z^2} + 3e^{2\sigma_Z^2} - 3$$
 >
 > Both $\gamma_1$ and $\gamma_2$ are functions of $\sigma_Z$ alone, and both are larger than the normal values $0$ and $3$. As $\sigma_Z \to 0$ the distribution approaches a normal distribution and $(\gamma_1, \gamma_2) \to (0, 3)$.
@@ -367,11 +392,11 @@ For a narrow-banded Gaussian wave process, the crest height from one zero-up-cro
 Let $\sigma_Z$ be the standard deviation of the wave elevation. The crest height $C$ has
 
 $$
-f_C(c) = \frac{c}{\sigma_Z^2} \exp\left\{-\frac{c^2}{2\sigma_Z^2}\right\}, \qquad c \ge 0
+f_C(c) = \frac{c}{\sigma_Z^2} \exp\left\lbrace-\frac{c^2}{2\sigma_Z^2}\right\rbrace, \qquad c \ge 0
 $$
 
 $$
-F_C(c) = 1 - \exp\left\{-\frac{c^2}{2\sigma_Z^2}\right\}
+F_C(c) = 1 - \exp\left\lbrace-\frac{c^2}{2\sigma_Z^2}\right\rbrace
 $$
 
 The single parameter $\sigma_Z > 0$ is the scale of the sea state. For a sea state with significant wave height $H_s$, the linear Gaussian model uses $\sigma_Z = H_s/4$.
@@ -379,7 +404,7 @@ The single parameter $\sigma_Z > 0$ is the scale of the sea state. For a sea sta
 An equivalent writing, used for the wave height $H$ in the transformation exercises, is
 
 $$
-F_H(h) = 1 - \exp\left\{-\left(\frac{h}{s}\right)^2\right\}, \qquad h \ge 0
+F_H(h) = 1 - \exp\left\lbrace-\left(\frac{h}{s}\right)^2\right\rbrace, \qquad h \ge 0
 $$
 
 The two parameterizations describe the same family. Matching the exponents gives $s = \sigma_Z\sqrt{2}$.
@@ -388,18 +413,26 @@ The two parameterizations describe the same family. Matching the exponents gives
 > **Properties**
 >
 > With the crest parameterization,
-> $$E[C] = \sigma_Z \sqrt{\frac{\pi}{2}} \approx 1.253\,\sigma_Z$$
-> $$\operatorname{Var}[C] = \sigma_Z^2 \frac{4-\pi}{2} \approx 0.429\,\sigma_Z^2$$
+>
+> $$E[C] = \sigma_Z \sqrt{\frac{\pi}{2}} \approx 1.253\thinspace\sigma_Z$$
+>
+> $$\operatorname{Var}[C] = \sigma_Z^2 \frac{4-\pi}{2} \approx 0.429\thinspace\sigma_Z^2$$
 >
 > With the scale $s$,
-> $$E[H] = s\,\frac{\sqrt{\pi}}{2} \approx 0.886\,s, \qquad
-> \operatorname{Var}[H] = s^2\left(1 - \frac{\pi}{4}\right) \approx 0.215\,s^2$$
+>
+> $$
+> E[H] = s\thinspace\frac{\sqrt{\pi}}{2} \approx 0.886\thinspace s, \qquad
+> \operatorname{Var}[H] = s^2\left(1 - \frac{\pi}{4}\right) \approx 0.215\thinspace s^2
+> $$
 >
 > The shape coefficients are the same in both parameterizations:
-> $$\gamma_1 = \frac{2\sqrt{\pi}\,(\pi - 3)}{(4-\pi)^{3/2}} \approx 0.631$$
+>
+> $$\gamma_1 = \frac{2\sqrt{\pi}\thinspace(\pi - 3)}{(4-\pi)^{3/2}} \approx 0.631$$
+>
 > $$\gamma_2 = \frac{32 - 3\pi^2}{(4-\pi)^2} \approx 3.245$$
 >
 > The coefficient of variation is $\sqrt{(4-\pi)/\pi} \approx 0.523$. The quantile of crest height at non-exceedance probability $p$ is
+>
 > $$c_p = \sigma_Z \sqrt{-2\ln(1-p)}$$
 
 > [!IMPORTANT]
@@ -422,13 +455,13 @@ The Gumbel distribution is the distribution of the largest value in a large samp
 For the maximum, the cumulative distribution function and the density on $-\infty < x < \infty$ are
 
 $$
-F_X(x) = \exp\left\{ -\exp\left\{-\frac{x-\mu}{\beta}\right\} \right\}
+F_X(x) = \exp\left\lbrace -\exp\left\lbrace-\frac{x-\mu}{\beta}\right\rbrace \right\rbrace
 $$
 
 $$
 f_X(x) = \frac{1}{\beta}
-\exp\left\{-\frac{x-\mu}{\beta}\right\}
-\exp\left\{ -\exp\left\{-\frac{x-\mu}{\beta}\right\} \right\}
+\exp\left\lbrace-\frac{x-\mu}{\beta}\right\rbrace
+\exp\left\lbrace -\exp\left\lbrace-\frac{x-\mu}{\beta}\right\rbrace \right\rbrace
 $$
 
 $\mu$ is a location parameter and $\beta > 0$ is a scale parameter. $\mu$ is the mode of the density. It is also the $e^{-1} \approx 0.3679$ quantile, because $F_X(\mu) = e^{-1}$. The scale $\beta$ is proportional to the standard deviation and is a different quantity from $\sigma_X$.
@@ -446,23 +479,29 @@ For an annual-maximum model, the $T$-year return level is this quantile at $p = 
 >
 > Let $\gamma_E \approx 0.57721566$ be the Euler–Mascheroni constant, and let $\zeta(3) \approx 1.2020569$ be the Riemann zeta value at $3$. Then
 >
-> $$E[X] = \mu + \gamma_E\,\beta \approx \mu + 0.57722\,\beta$$
-> $$\operatorname{Var}[X] = \frac{\pi^2}{6}\beta^2, \qquad
-> \sigma_X = \frac{\pi}{\sqrt{6}}\,\beta \approx 1.28255\,\beta$$
+> $$E[X] = \mu + \gamma_E\thinspace\beta \approx \mu + 0.57722\thinspace\beta$$
 >
-> $$\gamma_1 = \frac{12\sqrt{6}\,\zeta(3)}{\pi^3} \approx 1.13955$$
+> $$
+> \operatorname{Var}[X] = \frac{\pi^2}{6}\beta^2, \qquad
+> \sigma_X = \frac{\pi}{\sqrt{6}}\thinspace\beta \approx 1.28255\thinspace\beta
+> $$
+>
+> $$\gamma_1 = \frac{12\sqrt{6}\thinspace\zeta(3)}{\pi^3} \approx 1.13955$$
+>
 > $$\gamma_2 = \frac{27}{5} = 5.4$$
 >
-> Skewness and kurtosis are constants. A Gumbel fit cannot adapt to a sample whose skewness is far from $1.14$. The median is $\mu - \beta\ln(\ln 2) \approx \mu + 0.36651\,\beta$, which lies between the mode $\mu$ and the mean.
+> Skewness and kurtosis are constants. A Gumbel fit cannot adapt to a sample whose skewness is far from $1.14$. The median is $\mu - \beta\ln(\ln 2) \approx \mu + 0.36651\thinspace\beta$, which lies between the mode $\mu$ and the mean.
 >
 > Method of moments therefore uses the two equations
-> $$\beta = \frac{\sigma_X}{1.28255}, \qquad \mu = E[X] - 0.57722\,\beta$$
+>
+> $$\beta = \frac{\sigma_X}{1.28255}, \qquad \mu = E[X] - 0.57722\thinspace\beta$$
+>
 > with the sample standard deviation and the sample mean in place of $\sigma_X$ and $E[X]$.
 
 The distribution of a minimum has the reflected tail. If $X$ is a Gumbel variable for minima, with location $\mu$ and scale $\beta > 0$,
 
 $$
-F_X(x) = 1 - \exp\left\{ -\exp\left\{\frac{x-\mu}{\beta}\right\} \right\}
+F_X(x) = 1 - \exp\left\lbrace -\exp\left\lbrace\frac{x-\mu}{\beta}\right\rbrace \right\rbrace
 $$
 
 The variance and the kurtosis are unchanged. The mean becomes $\mu - \gamma_E\beta$, and the skewness changes sign to $\gamma_1 \approx -1.13955$. The transformation exercises in the assignments ask for the relation between the maximum form and the minimum form.
@@ -483,11 +522,11 @@ The two-parameter Weibull distribution is a model for a non-negative variable. I
 The density and the cumulative distribution function, for $x \ge 0$, are
 
 $$
-f_X(x;\, k, \lambda) = \frac{k}{\lambda}\left(\frac{x}{\lambda}\right)^{k-1} \exp\left\{-\left(\frac{x}{\lambda}\right)^k\right\}
+f_X(x;\thinspace k, \lambda) = \frac{k}{\lambda}\left(\frac{x}{\lambda}\right)^{k-1} \exp\left\lbrace-\left(\frac{x}{\lambda}\right)^k\right\rbrace
 $$
 
 $$
-F_X(x;\, k, \lambda) = 1 - \exp\left\{-\left(\frac{x}{\lambda}\right)^k\right\}
+F_X(x;\thinspace k, \lambda) = 1 - \exp\left\lbrace-\left(\frac{x}{\lambda}\right)^k\right\rbrace
 $$
 
 ![](Figs/PDFex_weibull2.png)
@@ -512,15 +551,21 @@ $$
 > **Properties**
 >
 > The raw moments are
-> $$E[X^n] = \lambda^n \,\Gamma\!\left(1 + \frac{n}{k}\right), \qquad n > -k$$
+>
+> $$E[X^n] = \lambda^n \thinspace\Gamma\negthinspace\left(1 + \frac{n}{k}\right), \qquad n > -k$$
 >
 > Write $\Gamma_n = \Gamma(1 + n/k)$. Then
-> $$E[X] = \lambda\,\Gamma_1$$
+>
+> $$E[X] = \lambda\thinspace\Gamma_1$$
+>
 > $$\operatorname{Var}[X] = \lambda^2\left(\Gamma_2 - \Gamma_1^2\right)$$
 >
 > The coefficient of variation, the skewness and the kurtosis depend only on $k$:
+>
 > $$\delta_X = \frac{\sigma_X}{\mu_X} = \sqrt{\frac{\Gamma_2}{\Gamma_1^2} - 1}$$
+>
 > $$\gamma_1 = \frac{\Gamma_3 - 3\Gamma_1\Gamma_2 + 2\Gamma_1^3}{\left(\Gamma_2 - \Gamma_1^2\right)^{3/2}}$$
+>
 > $$\gamma_2 = \frac{\Gamma_4 - 4\Gamma_1\Gamma_3 + 6\Gamma_1^2\Gamma_2 - 3\Gamma_1^4}{\left(\Gamma_2 - \Gamma_1^2\right)^{2}}$$
 >
 > Method of moments uses this fact in two steps. The sample coefficient of variation determines $k$, because $\delta_X$ is a function of $k$ alone. The sample mean then determines the scale through $\lambda = E[X] / \Gamma(1 + 1/k)$.
@@ -529,10 +574,16 @@ $$
 > **Important**
 >
 > The inference notes and the assignments write the same cumulative distribution function as
-> $$F_X(x) = 1 - \exp\left\{-\left(\frac{x}{\alpha}\right)^{\beta}\right\}, \qquad x \ge 0$$
+>
+> $$F_X(x) = 1 - \exp\left\lbrace-\left(\frac{x}{\alpha}\right)^{\beta}\right\rbrace, \qquad x \ge 0$$
+>
 > with scale $\alpha$ and shape $\beta$. That is this model with $\lambda = \alpha$ and $k = \beta$. The moment equations used to fit $H_s$,
-> $$\bar{h} = \alpha\,\Gamma\!\left(1+\frac{1}{\beta}\right), \qquad
-> s_H^2 = \alpha^2\left\{\Gamma\!\left(1+\frac{2}{\beta}\right) - \left[\Gamma\!\left(1+\frac{1}{\beta}\right)\right]^2\right\}$$
+>
+> $$
+> \bar{h} = \alpha\thinspace\Gamma\negthinspace\left(1+\frac{1}{\beta}\right), \qquad
+> s_H^2 = \alpha^2\left\lbrace\Gamma\negthinspace\left(1+\frac{2}{\beta}\right) - \left[\Gamma\negthinspace\left(1+\frac{1}{\beta}\right)\right]^2\right\rbrace
+> $$
+>
 > are the mean and variance above.
 >
 > In the joint wind–wave model, the symbols are swapped relative to that writing: $\alpha_u$ is the shape and $\beta_u$ is the scale of $U_w$. Read the exponent to see which symbol is the shape. The shape is the power on $(x/\mathrm{scale})$.
@@ -540,10 +591,14 @@ $$
 > [!NOTE]
 > **Example**
 >
-> A two-parameter Weibull fit of sector $H_s$ with scale $\alpha = 3.23\,\mathrm{m}$ and shape $\beta = 1.75$ has
+> A two-parameter Weibull fit of sector $H_s$ with scale $\alpha = 3.23\thinspace\mathrm{m}$ and shape $\beta = 1.75$ has
+>
 > $$\Gamma(1 + 1/1.75) = \Gamma(1.5714) \approx 0.8906$$
-> $$E[H_s] = 3.23 \times 0.8906 \approx 2.88\,\mathrm{m}$$
-> $$\sigma_{H_s} \approx 1.70\,\mathrm{m}, \qquad \delta_{H_s} \approx 0.59$$
+>
+> $$E[H_s] = 3.23 \times 0.8906 \approx 2.88\thinspace\mathrm{m}$$
+>
+> $$\sigma_{H_s} \approx 1.70\thinspace\mathrm{m}, \qquad \delta_{H_s} \approx 0.59$$
+>
 > The shape $1.75$ is below $2$, so this $H_s$ model is slightly more right-skewed than a Rayleigh distribution. A wind-speed shape near $2.2$, as in the joint model $\alpha_u = 2.209$, $\beta_u = 9.409$, sits between the Rayleigh and the symmetric cases.
 
 
@@ -555,12 +610,12 @@ The three-parameter Weibull distribution adds a location, or threshold, $\vareps
 For $x \ge \varepsilon$,
 
 $$
-F_X(x) = 1 - \exp\left\{-\left(\frac{x-\varepsilon}{\lambda}\right)^k\right\}
+F_X(x) = 1 - \exp\left\lbrace-\left(\frac{x-\varepsilon}{\lambda}\right)^k\right\rbrace
 $$
 
 $$
 f_X(x) = \frac{k}{\lambda}\left(\frac{x-\varepsilon}{\lambda}\right)^{k-1}
-\exp\left\{-\left(\frac{x-\varepsilon}{\lambda}\right)^k\right\}
+\exp\left\lbrace-\left(\frac{x-\varepsilon}{\lambda}\right)^k\right\rbrace
 $$
 
 $k > 0$ is the shape, $\lambda > 0$ is the scale, and $\varepsilon$ is the location. The support is $[\varepsilon, \infty)$. Setting $\varepsilon = 0$ returns the two-parameter Weibull distribution. Setting $k = 1$ returns a shifted exponential distribution with mean $\varepsilon + \lambda$.
@@ -575,18 +630,23 @@ $$
 > **Properties**
 >
 > $X - \varepsilon$ is a two-parameter Weibull variable with the same $k$ and $\lambda$. The raw moments about the threshold are therefore
-> $$E[(X-\varepsilon)^n] = \lambda^n \,\Gamma\!\left(1 + \frac{n}{k}\right)$$
+>
+> $$E[(X-\varepsilon)^n] = \lambda^n \thinspace\Gamma\negthinspace\left(1 + \frac{n}{k}\right)$$
 >
 > A shift does not change central moments, so the variance, skewness and kurtosis are exactly the two-parameter expressions:
-> $$E[X] = \varepsilon + \lambda\,\Gamma\!\left(1 + \frac{1}{k}\right)$$
-> $$\operatorname{Var}[X] = \lambda^2\left[\Gamma\!\left(1+\frac{2}{k}\right) - \Gamma\!\left(1+\frac{1}{k}\right)^2\right]$$
+>
+> $$E[X] = \varepsilon + \lambda\thinspace\Gamma\negthinspace\left(1 + \frac{1}{k}\right)$$
+>
+> $$\operatorname{Var}[X] = \lambda^2\left[\Gamma\negthinspace\left(1+\frac{2}{k}\right) - \Gamma\negthinspace\left(1+\frac{1}{k}\right)^2\right]$$
+>
 > and $\gamma_1(k)$, $\gamma_2(k)$ are the formulas in the two-parameter section.
 >
 > Method of moments now has three equations and uses the third moment.
 > 1. Match the sample skewness to $\gamma_1(k)$ and solve for the shape. Skewness does not depend on $\lambda$ or $\varepsilon$.
 > 2. Match the sample variance to $\operatorname{Var}[X]$ and solve for the scale $\lambda$.
 > 3. Match the sample mean and solve for the location,
-> $$\varepsilon = E[X] - \lambda\,\Gamma\!\left(1+\frac{1}{k}\right)$$
+>
+> $$\varepsilon = E[X] - \lambda\thinspace\Gamma\negthinspace\left(1+\frac{1}{k}\right)$$
 
 > [!IMPORTANT]
 > **Important**
@@ -598,7 +658,7 @@ $$
 In the notation of many offshore references the same function is written
 
 $$
-F_X(x) = 1 - \exp\left\{-\left(\frac{x-\varepsilon}{\alpha}\right)^{\beta}\right\}, \qquad x \ge \varepsilon
+F_X(x) = 1 - \exp\left\lbrace-\left(\frac{x-\varepsilon}{\alpha}\right)^{\beta}\right\rbrace, \qquad x \ge \varepsilon
 $$
 
 with scale $\alpha = \lambda$ and shape $\beta = k$. That is the form referred to as the three-parameter Weibull model in the assignments.
@@ -620,8 +680,9 @@ With location $\mu$, scale $\beta > 0$ and shape $\xi$, the cumulative distribut
 $$
 F_X(x) =
 \begin{cases}
-\exp\left\{-\left[1 + \xi\dfrac{x-\mu}{\beta}\right]^{-1/\xi}\right\}, & \xi \ne 0 \\[10pt]
-\exp\left\{-\exp\left\{-\dfrac{x-\mu}{\beta}\right\}\right\}, & \xi = 0
+\exp\left\lbrace-\left[1 + \xi\dfrac{x-\mu}{\beta}\right]^{-1/\xi}\right\rbrace, & \xi \ne 0 \\
+[10pt]
+\exp\left\lbrace-\exp\left\lbrace-\dfrac{x-\mu}{\beta}\right\rbrace\right\rbrace, & \xi = 0
 \end{cases}
 $$
 
@@ -648,7 +709,8 @@ The quantile at non-exceedance probability $p \in (0,1)$ is
 $$
 x_p =
 \begin{cases}
-\mu + \dfrac{\beta}{\xi}\left[(-\ln p)^{-\xi} - 1\right], & \xi \ne 0 \\[8pt]
+\mu + \dfrac{\beta}{\xi}\left[(-\ln p)^{-\xi} - 1\right], & \xi \ne 0 \\
+[8pt]
 \mu - \beta\ln(-\ln p), & \xi = 0
 \end{cases}
 $$
@@ -660,20 +722,28 @@ As $\xi \to 0$, the power form converges to the Gumbel form. A $T$-year return l
 >
 > Write $g_k = \Gamma(1 - k\xi)$. The mean exists for $\xi < 1$, the variance for $\xi < 1/2$, the skewness for $\xi < 1/3$ and the kurtosis for $\xi < 1/4$. For $\xi \ne 0$,
 >
-> $$E[X] = \mu + \beta\,\frac{g_1 - 1}{\xi}$$
-> $$\operatorname{Var}[X] = \beta^2\,\frac{g_2 - g_1^2}{\xi^2}$$
+> $$E[X] = \mu + \beta\thinspace\frac{g_1 - 1}{\xi}$$
 >
-> $$\gamma_1 = \operatorname{sgn}(\xi)\,
-> \frac{g_3 - 3g_1 g_2 + 2g_1^3}{\left(g_2 - g_1^2\right)^{3/2}}$$
+> $$\operatorname{Var}[X] = \beta^2\thinspace\frac{g_2 - g_1^2}{\xi^2}$$
 >
-> $$\gamma_2 =
-> \frac{g_4 - 4g_1 g_3 + 6g_1^2 g_2 - 3g_1^4}{\left(g_2 - g_1^2\right)^{2}}$$
+> $$
+> \gamma_1 = \operatorname{sgn}(\xi)\thinspace
+> \frac{g_3 - 3g_1 g_2 + 2g_1^3}{\left(g_2 - g_1^2\right)^{3/2}}
+> $$
+>
+> $$
+> \gamma_2 =
+> \frac{g_4 - 4g_1 g_3 + 6g_1^2 g_2 - 3g_1^4}{\left(g_2 - g_1^2\right)^{2}}
+> $$
 >
 > $\operatorname{sgn}(\xi)$ is $+1$ when $\xi > 0$ and $-1$ when $\xi < 0$. The $\xi \to 0$ limits are the Gumbel moments
-> $$E[X] \to \mu + \gamma_E\beta, \qquad
+>
+> $$
+> E[X] \to \mu + \gamma_E\beta, \qquad
 > \operatorname{Var}[X] \to \frac{\pi^2}{6}\beta^2, \qquad
 > \gamma_1 \to 1.13955, \qquad
-> \gamma_2 \to 5.4$$
+> \gamma_2 \to 5.4
+> $$
 >
 > A positive $\xi$ increases the right-tail weight, the skewness and the kurtosis. Past $\xi = 1/4$ the kurtosis is infinite, past $\xi = 1/3$ the skewness is infinite, past $\xi = 1/2$ the variance is infinite, and past $\xi = 1$ the mean is infinite. A negative $\xi$ pulls the upper endpoint $\mu - \beta/\xi$ toward the body of the data. Sufficiently negative $\xi$ produces a negative skewness, because the upper tail has been cut off.
 
@@ -692,8 +762,7 @@ The parameterization below is the FKML form (Freimer, Kollia, Mudholkar and Lin,
 $$
 Q(u) = \lambda_1 + \frac{1}{\lambda_2}
 \left[
-\frac{u^{\lambda_3} - 1}{\lambda_3}
--
+\frac{u^{\lambda_3} - 1}{\lambda_3} -
 \frac{(1-u)^{\lambda_4} - 1}{\lambda_4}
 \right]
 $$
@@ -733,7 +802,7 @@ $\lambda_3$ governs the left tail and $\lambda_4$ governs the right tail. A more
 
 Two classical distributions are exact members.
 
-- $\lambda_3 = \lambda_4 = 1$ gives a uniform distribution on $[\lambda_1 - 1/\lambda_2,\; \lambda_1 + 1/\lambda_2]$.
+- $\lambda_3 = \lambda_4 = 1$ gives a uniform distribution on $[\lambda_1 - 1/\lambda_2,\hspace{0.28em} \lambda_1 + 1/\lambda_2]$.
 - $\lambda_3 = \lambda_4 = 0$ gives a logistic distribution with mean $\lambda_1$ and variance $\pi^2/(3\lambda_2^2)$. Its skewness is $0$ and its kurtosis is $4.2$.
 
 A symmetric GLD with $\lambda_3 = \lambda_4 \approx 0.1349$ is very close to a normal distribution. Other choices of $(\lambda_3, \lambda_4)$ approximate exponential, lognormal, Weibull and Gumbel shapes closely enough for fitting, which is the practical use of the family.
@@ -744,19 +813,21 @@ A symmetric GLD with $\lambda_3 = \lambda_4 \approx 0.1349$ is very close to a n
 > The moment of order $r$ is finite when $\lambda_3 > -1/r$ and $\lambda_4 > -1/r$. In particular the mean requires both shape parameters to exceed $-1$, the variance requires them to exceed $-1/2$, the skewness requires them to exceed $-1/3$, and the kurtosis requires them to exceed $-1/4$. A tail can be heavy enough that the variance is finite and the kurtosis is infinite. Four-moment fitting is then unavailable, and that itself is information about the tail.
 >
 > For $\lambda_3 > -1$, $\lambda_4 > -1$ and both shapes nonzero,
+>
 > $$E[X] = \lambda_1 + \frac{1}{\lambda_2}\left(\frac{1}{\lambda_4 + 1} - \frac{1}{\lambda_3 + 1}\right)$$
 >
 > For $\lambda_3 > -1/2$, $\lambda_4 > -1/2$ and both shapes nonzero, write
+>
 > $$\alpha_1 = \frac{1}{\lambda_4+1} - \frac{1}{\lambda_3+1}$$
+>
 > and write $B(a,b) = \Gamma(a)\Gamma(b)/\Gamma(a+b)$ for the beta function. Then
+>
 > $$
 > \begin{aligned}
 > \operatorname{Var}[X] = \frac{1}{\lambda_2^2}\Bigg(&
-> \frac{2}{(\lambda_3+1)(2\lambda_3+1)}
-> + \frac{2}{(\lambda_4+1)(2\lambda_4+1)} \\
+> \frac{2}{(\lambda_3+1)(2\lambda_3+1)} + \frac{2}{(\lambda_4+1)(2\lambda_4+1)} \\
 > &- \frac{2}{\lambda_3\lambda_4}
-> \left[B(\lambda_3+1,\lambda_4+1) - \frac{1}{\lambda_3+1} - \frac{1}{\lambda_4+1} + 1\right]
-> - \alpha_1^2
+> \left[B(\lambda_3+1,\lambda_4+1) - \frac{1}{\lambda_3+1} - \frac{1}{\lambda_4+1} + 1\right] - \alpha_1^2
 > \Bigg)
 > \end{aligned}
 > $$
@@ -793,7 +864,7 @@ A compact record of the supports and the first two moments:
 | Normal($\mu, \sigma^2$) | $(-\infty, \infty)$ | $\mu$ | $\sigma^2$ |
 | Lognormal($\mu_Z, \sigma_Z$) | $(0, \infty)$ | $\exp(\mu_Z + \sigma_Z^2/2)$ | $(e^{\sigma_Z^2}-1)\exp(2\mu_Z+\sigma_Z^2)$ |
 | Rayleigh crest ($\sigma_Z$) | $[0, \infty)$ | $\sigma_Z\sqrt{\pi/2}$ | $\sigma_Z^2(4-\pi)/2$ |
-| Gumbel max ($\mu, \beta$) | $(-\infty, \infty)$ | $\mu + 0.57722\,\beta$ | $\pi^2\beta^2/6$ |
+| Gumbel max ($\mu, \beta$) | $(-\infty, \infty)$ | $\mu + 0.57722\thinspace\beta$ | $\pi^2\beta^2/6$ |
 | Weibull 2p $(k, \lambda)$ | $[0, \infty)$ | $\lambda\Gamma(1+1/k)$ | $\lambda^2[\Gamma(1+2/k)-\Gamma(1+1/k)^2]$ |
 | Weibull 3p $(k, \lambda, \varepsilon)$ | $[\varepsilon, \infty)$ | $\varepsilon + \lambda\Gamma(1+1/k)$ | same as Weibull 2p |
 | GEV $(\mu, \beta, \xi)$ | depends on $\xi$ | $\mu + \beta(\Gamma(1-\xi)-1)/\xi$ | $\beta^2[\Gamma(1-2\xi)-\Gamma(1-\xi)^2]/\xi^2$ |

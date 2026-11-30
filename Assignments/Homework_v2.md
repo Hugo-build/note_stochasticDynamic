@@ -44,9 +44,9 @@ $$
 
 $$
 \begin{aligned}
-\mathbf{k}_e
-&= \int_{V_e} \mathbf{B}^{T}\mathbf{C}\mathbf{B}\,dV \\
-&= \int_0^{l_e} A_e\mathbf{B}^{T}\mathbf{C}\mathbf{B}\,dx \\
+\mathbf k_e
+&= \int_{V_e} \mathbf{B}^{T}\mathbf{C}\mathbf{B}\thinspace dV \\
+&= \int_0^{l_e} A_e\mathbf{B}^{T}\mathbf{C}\mathbf{B}\thinspace dx \\
 &= \int_0^{l_e} (0.02x+0.01)
 \begin{bmatrix}
 -1/l_e \\
@@ -61,7 +61,7 @@ E
 1 & -1 \\
 -1 & 1
 \end{bmatrix}
-(0.02x+0.01)\,dx \\
+(0.02x+0.01)\thinspace dx \\
 &= \frac{E}{l_e^2}
 \begin{bmatrix}
 1 & -1 \\
@@ -98,7 +98,7 @@ Notice that the displacements are linear along the element even though the cross
 
 $$
 \begin{aligned}
-\mathbf{k}_{e1}
+\mathbf k_{e1}
 &= \frac{(69\times10^9)(0.01)}{0.5}
 \begin{bmatrix}
 1 & -1 \\
@@ -114,7 +114,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbf{k}_{e2}=\mathbf{k}_{e3}
+\mathbf k_{e2}=\mathbf k_{e3}
 &= \frac{(69\times10^9)(0.01)}{1.18}
 \begin{bmatrix}
 1 & -1 \\
@@ -131,7 +131,7 @@ $$
 <!-- PDF page 6 -->
 
 $$
-\mathbf{T}_1=
+\mathbf T_1=
 \begin{bmatrix}
 0 & 1 & 0 & 0 \\
 0 & 0 & 0 & 1
@@ -139,7 +139,7 @@ $$
 $$
 
 $$
-\mathbf{T}_2=
+\mathbf T_2=
 \begin{bmatrix}
 -0.670 & 0.894 & 0 & 0 \\
 0 & 0 & -0.670 & 0.894
@@ -147,7 +147,7 @@ $$
 $$
 
 $$
-\mathbf{T}_3=
+\mathbf T_3=
 \begin{bmatrix}
 0.670 & 0.894 & 0 & 0 \\
 0 & 0 & -0.670 & 0.894
@@ -157,7 +157,7 @@ $$
 $$
 \begin{aligned}
 \bar{\mathbf{K}}_{e1}
-&= \mathbf{T}_1^T\mathbf{k}_{e1}\mathbf{T}_1 \\
+&= \mathbf T_1^T\mathbf k_{e1}\mathbf T_1 \\
 &=10^9
 \begin{bmatrix}
 0 & 0 & 0 & 0 \\
@@ -171,7 +171,7 @@ $$
 $$
 \begin{aligned}
 \bar{\mathbf{K}}_{e2}
-&= \mathbf{T}_2^T\mathbf{k}_{e2}\mathbf{T}_2 \\
+&= \mathbf T_2^T\mathbf k_{e2}\mathbf T_2 \\
 &=10^9
 \begin{bmatrix}
 0.260 & -0.347 & -0.260 & 0.347 \\
@@ -187,7 +187,7 @@ $$
 $$
 \begin{aligned}
 \bar{\mathbf{K}}_{e3}
-&= \mathbf{T}_3^T\mathbf{k}_{e3}\mathbf{T}_3 \\
+&= \mathbf T_3^T\mathbf k_{e3}\mathbf T_3 \\
 &=10^9
 \begin{bmatrix}
 0.260 & 0.347 & -0.260 & -0.347 \\
@@ -231,7 +231,14 @@ $$
 0 & 0 & -0.347 & -0.464 & 0 & 0 & 0.347 & 0.464
 \end{bmatrix}
 \begin{bmatrix}
-D_1\\D_2\\D_3\\D_4\\D_5\\D_6\\D_7\\D_8
+D_1\\
+D_2\\
+D_3\\
+D_4\\
+D_5\\
+D_6\\
+D_7\\
+D_8
 \end{bmatrix}
 =\mathbf{F}.
 $$
@@ -245,15 +252,16 @@ $$
 -1.38 & 2.308
 \end{bmatrix}
 \begin{bmatrix}
-D_2\\D_4
-\end{bmatrix}
-=
+D_2\\
+D_4
+\end{bmatrix} =
 \begin{bmatrix}
-F_2\\F_4
-\end{bmatrix}
-=
+F_2\\
+F_4
+\end{bmatrix} =
 \begin{bmatrix}
--1000\\0
+-1000\\
+0
 \end{bmatrix}.
 $$
 
@@ -290,7 +298,7 @@ $$
 For a truss element of length $l_e=2a$ connecting nodes 1 and 2:
 
 $$
-\mathbf{k}_e=\frac{EA}{l_e}
+\mathbf k_e=\frac{EA}{l_e}
 \begin{bmatrix}
 1 & -1 \\
 -1 & 1
@@ -303,7 +311,7 @@ $$
 $$
 
 $$
-\mathbf{m}_e=\frac{A\rho(2a)}{6}
+\mathbf m_e=\frac{A\rho(2a)}{6}
 \begin{bmatrix}
 2 & 1 \\
 1 & 2
@@ -318,7 +326,7 @@ $$
 For a beam element with degrees of freedom $v_1,\theta_1,v_2,\theta_2$:
 
 $$
-\mathbf{K}_e=\frac{EI_z}{2a^3}
+\mathbf K_e=\frac{EI_z}{2a^3}
 \begin{bmatrix}
 3 & 3a & -3 & 3a \\
 3a & 4a^2 & -3a & 2a^2 \\
@@ -328,7 +336,7 @@ $$
 $$
 
 $$
-\mathbf{m}_e=\frac{\rho Aa}{105}
+\mathbf m_e=\frac{\rho Aa}{105}
 \begin{bmatrix}
 78 & 22a & 27 & -13a \\
 22a & 8a^2 & 13a & -6a^2 \\
@@ -350,7 +358,7 @@ For static frames, this is correct. However, if there is acceleration—for exam
 With the DOF ordering $u_1,v_1,\theta_1,u_2,v_2,\theta_2$:
 
 $$
-\mathbf{K}_e=
+\mathbf K_e=
 \begin{bmatrix}
 \frac{EA}{2a} & 0 & 0 & -\frac{EA}{2a} & 0 & 0 \\
 0 & \frac{3EI_z}{2a^3} & \frac{3EI_z}{2a^2} & 0 & -\frac{3EI_z}{2a^3} & \frac{3EI_z}{2a^2} \\
@@ -362,7 +370,7 @@ $$
 $$
 
 $$
-\mathbf{m}_e=\frac{\rho Aa}{105}
+\mathbf m_e=\frac{\rho Aa}{105}
 \begin{bmatrix}
 70 & 0 & 0 & 35 & 0 & 0 \\
 0 & 78 & 22a & 0 & 27 & -13a \\
@@ -374,14 +382,26 @@ $$
 $$
 
 $$
-\mathbf{f}_e=
+\mathbf f_e=
 \begin{bmatrix}
-F_1\\Q_1\\M_1\\F_2\\Q_2\\M_2
+F_1\\
+Q_1\\
+M_1\\
+F_2\\
+Q_2\\
+M_2
 \end{bmatrix},
 \qquad
-\mathbf{d}_e=
+\mathbf d_e=
 \begin{bmatrix}
-u_1\\v_1\\\theta_1\\u_2\\v_2\\\theta_2
+u_1\\
+v_1\\
+\
+theta_1\\
+u_2\\
+v_2\\
+\
+theta_2
 \end{bmatrix}.
 $$
 
@@ -391,15 +411,18 @@ $$
 > Diagram: A beam of length $l$ carries a downward point load $P$ at its midpoint. Its end degrees of freedom are $v_1,\theta_1,v_2,\theta_2$.
 
 $$
-\mathbf{f}_e=\int_V\mathbf{N}^T\mathbf{f}_b\,dV+\int_{S_p}\mathbf{N}^T\mathbf{f}_s\,ds.
+\mathbf f_e=\int_V\mathbf{N}^T\mathbf f_b\thinspace dV+\int_{S_p}\mathbf{N}^T\mathbf f_s\thinspace ds.
 $$
 
 For the point load at $\xi=0$,
 
 $$
-\mathbf{f}_e=\left.\mathbf{N}^T\right|_{\xi=0}(-P)+
+\mathbf f_e=\left.\mathbf{N}^T\right|_{\xi=0}(-P)+
 \begin{bmatrix}
-Q_1\\0\\Q_2\\0
+Q_1\\
+0\\
+Q_2\\
+0
 \end{bmatrix}.
 $$
 
@@ -434,23 +457,31 @@ Therefore,
 
 $$
 \begin{aligned}
-\mathbf{f}_e
+\mathbf f_e
 &=-P
 \begin{bmatrix}
-\frac12\\[2pt]
-\frac{l}{8}\\[2pt]
-\frac12\\[2pt]
+\frac12\\
+[2pt]
+\frac{l}{8}\\
+[2pt]
+\frac12\\
+[2pt]
 -\frac{l}{8}
-\end{bmatrix}
-+
+\end{bmatrix} +
 \begin{bmatrix}
-Q_1\\0\\Q_2\\0
+Q_1\\
+0\\
+Q_2\\
+0
 \end{bmatrix} \\
 &=
 \begin{bmatrix}
--\frac{P}{2}+Q_1\\[2pt]
--\frac{Pl}{8}\\[2pt]
--\frac{P}{2}+Q_2\\[2pt]
+-\frac{P}{2}+Q_1\\
+[2pt]
+-\frac{Pl}{8}\\
+[2pt]
+-\frac{P}{2}+Q_2\\
+[2pt]
 \frac{Pl}{8}
 \end{bmatrix}.
 \end{aligned}
@@ -464,9 +495,14 @@ $$
 In the global coordinate system,
 
 $$
-\mathbf{F}_e=
+\mathbf F_e=
 \begin{bmatrix}
-Q_1\\0\\-P\\0\\Q_3\\0
+Q_1\\
+0\\
+-P\\
+0\\
+Q_3\\
+0
 \end{bmatrix}.
 $$
 

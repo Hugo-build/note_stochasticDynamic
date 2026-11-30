@@ -19,6 +19,7 @@ Short-Term and Long-term Conditions are classified as
 Rules for design of offshore structures require that response values to be used as characteristic values for design shall correspond to specified annual exceeding probabilities, noted as $q$
 
 $$\text{Annual exceeding probabilities for ULS design check}:q = 10^{-2}$$
+
 $$\text{Annual exceeding probabilities for ALS design check}:q=10^{-4}$$
 
 In order to deliver proper estimates for these quantities, we have to add up exceeding probabilities from all possible sea states. We need to establish the *long-term distribution of the responses*. 
@@ -53,23 +54,32 @@ Example scatter diagram:
 ![](Figs/ScatterDiagram.png)
 
 The **long-term distribution of the 3-hour maximum** responses for all sea states is given as:
-$$F_{X\;3hr\;max} = \int_h \int_t F_{X\;3hr\;max|Hs,Tp}(x|h,t) \;f_{Hs,Tp}(h,t) \;dtdh$$
+
+$$F_{X\hspace{0.28em}3hr\hspace{0.28em}max} = \int_h \int_t F_{X\hspace{0.28em}3hr\hspace{0.28em}max|Hs,Tp}(x|h,t) \hspace{0.28em}f_{Hs,Tp}(h,t) \hspace{0.28em}dtdh$$
+
 In this equation,
-$$F_{X\;3hr\;max|Hs,Tp}(x|h,t) \;\;\; \text{}$$
+
+$$F_{X\hspace{0.28em}3hr\hspace{0.28em}max|Hs,Tp}(x|h,t) \hspace{0.28em}\hspace{0.28em}\hspace{0.28em} \text{}$$
+
 is the short-term distribution of the 3-hour maximum for a given sea state.
-$$f_{Hs,Tp}(h,t) \;\;\;\text{}$$
+
+$$f_{Hs,Tp}(h,t) \hspace{0.28em}\hspace{0.28em}\hspace{0.28em}\text{}$$
+
 is the long-term distribution of the sea state parameters, Hs and Tp.
 
 ### Estimation of Long-term extremes
 Since **long-term distribution of the 3-hour maximum** responses for all sea states is given as:
-$$F_{X\;3hr\;max, Hs, Tp}(x,h,t) = F_{X\;3hr\;max}(x(h,t)) = \int_h \int_t F_{X\;3hr\;max|Hs,Tp}(x|h,t) \;f_{Hs,Tp}(h,t) \;dtdh$$
+
+$$F_{X\hspace{0.28em}3hr\hspace{0.28em}max, Hs, Tp}(x,h,t) = F_{X\hspace{0.28em}3hr\hspace{0.28em}max}(x(h,t)) = \int_h \int_t F_{X\hspace{0.28em}3hr\hspace{0.28em}max|Hs,Tp}(x|h,t) \hspace{0.28em}f_{Hs,Tp}(h,t) \hspace{0.28em}dtdh$$
 
 The long-term extremes can be found by solving
-$$1-F_{X\;3hr\;max}(\hat x_q(h,t)) = \frac{q}{2920}$$
+
+$$1-F_{X\hspace{0.28em}3hr\hspace{0.28em}max}(\hat x_q(h,t)) = \frac{q}{2920}$$
+
 > [!IMPORTANT]
 > **Important**
 >
->Since we need to develop the long-term distribution $F_{X\;3hr\;max}(x(h,t))$
+>Since we need to develop the long-term distribution $F_{X\hspace{0.28em}3hr\hspace{0.28em}max}(x(h,t))$
 >1) Short-term (3 hour) statistics for linear waves (linear responses) for given $Hs$ and $Tp$.
 >2) Long-term joint distribution of $Hs$ and $Tp$. 
 >3) Estimate the $q$ annual exceedance probability value of the 3-hour maxima.

@@ -57,10 +57,12 @@ Shell
 
 
 The strain can be noted as
+
 $$ \epsilon_x = \frac{\partial u}{\partial x} $$
 
 The constitutive equation:
-$$ \sigma = E \;\epsilon $$
+
+$$ \sigma = E \hspace{0.28em}\epsilon $$
 
 
 

@@ -5,18 +5,25 @@
 
 ### A)
 A sample of a variable X is assumed to follow an exponential distribution:
-$$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \;\; x\geq0$$
-The parameter, $\lambda$, can be estimated by $\bar{x}$, which is the sample mean of a sample with size $N = 20$. The customer has required that the standard deviation of the estimate for $\lambda$ should be less than $2.5\%$ of the mean. 
+
+$$F_X(x) = 1-exp\lbrace-\frac{x}{\lambda}\rbrace; \hspace{0.28em}\hspace{0.28em} x\geq0$$
+
+The parameter, $\lambda$, can be estimated by $\bar{x}$, which is the sample mean of a sample with size $N = 20$. The customer has required that the standard deviation of the estimate for $\lambda$ should be less than $2.5$% of the mean. 
 
 > [!TIP]
 > **Hint**
 >
 >For an exponential distribution
->$$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \;\; x\geq0$$
+>
+>$$F_X(x) = 1-exp\lbrace-\frac{x}{\lambda}\rbrace; \hspace{0.28em}\hspace{0.28em} x\geq0$$
+>
 > $$E[X] = \lambda$$
-> $$Var[X] = \lambda^2$$ 
+>
+> $$Var[X] = \lambda^2$$
+>
 > ---
 > For independent variables: 
+>
 > $$Var[aX+bY] = a^2Var[X] + b^2Var[Y]$$
 
 ###### *A1)*
@@ -58,8 +65,11 @@ Can you prove that
 > **Question**
 >
 >$$R_{X\dot{X}}(\tau) = \frac{d}{d\tau} R(\tau)$$
+>
 >$$R_{\dot X\dot{X}}(\tau) = -\frac{d^2}{d\tau^2} R(\tau)$$
+>
 >$$R_{X\ddot{X}}(\tau) = \frac{d^2}{d\tau^2} R(\tau)$$
+>
 >$$R_{\dot X \ddot{X}}(\tau) = -\frac{d^3}{d\tau} R(\tau^3)$$
 
 
@@ -85,6 +95,7 @@ And please comment on the results.
 $X(t)$ is a zero-mean stationary stochastic process with spectral density function:
 
 $$S_{XX} = \frac{A}{\Omega} \exp{(-\frac{\omega^2}{4\Omega^2})}$$
+
 ### (A1) 
 > [!NOTE]
 > **Question**
@@ -96,43 +107,68 @@ $$S_{XX} = \frac{A}{\Omega} \exp{(-\frac{\omega^2}{4\Omega^2})}$$
 > **Tip**
 >
 >$$S_{XX} = \frac{1}{2\pi}\int_{-\infty}^{\infty} R_{XX}(\tau)e^{-i\omega \tau} d\tau$$
+>
 >$$R_{XX} = \int_{-\infty}^{\infty} S_{XX}(\tau)e^{i\omega \tau} d\tau$$
+>
 >We take the 2nd order derivative of the auto-correlation function $R_{XX}(\tau)$, we shall have:
->$$\begin{aligned}\frac{d^2}{d\tau^2}R_{XX}(\tau) 
-=& \frac{d^2}{d\tau^2}\int_{-\infty}^{\infty} S_{XX}(\omega)e^{i\omega \tau}d\omega \\
-=& \int_{-\infty}^{\infty} S_{XX}(\omega) (\frac{d^2}{d\tau^2}e^{i\omega \tau}) d\omega \\
-=& \int_{-\infty}^{\infty} S_{XX}(\omega) (-\omega^2) e^{i\omega \tau} d\omega \\
-=& \int_{-\infty}^{\infty} -\omega^2 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega \\
-=& -\int_{-\infty}^{\infty} \omega^2 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega 
-\end{aligned}$$
+>
+>$$
+>\begin{aligned}\frac{d^2}{d\tau^2}R_{XX}(\tau)
+>=& \frac{d^2}{d\tau^2}\int_{-\infty}^{\infty} S_{XX}(\omega)e^{i\omega \tau}d\omega \\
+>=& \int_{-\infty}^{\infty} S_{XX}(\omega) (\frac{d^2}{d\tau^2}e^{i\omega \tau}) d\omega \\
+>=& \int_{-\infty}^{\infty} S_{XX}(\omega) (-\omega^2) e^{i\omega \tau} d\omega \\
+>=& \int_{-\infty}^{\infty} -\omega^2 \hspace{0.28em}S_{XX}(\omega)  e^{i\omega \tau} d\omega \\
+>=& -\int_{-\infty}^{\infty} \omega^2 \hspace{0.28em}S_{XX}(\omega)  e^{i\omega \tau} d\omega
+>\end{aligned}
+>$$
+>
 >Since 
->$$\begin{aligned}\frac{d^2}{d\tau^2}R_{XX}(\tau) 
-=& -R_{\dot X \dot X}(\tau)\\
-& \text{we take Fourier transformation to } R_{\dot X\dot{X}}(\tau)\\
-=& -\int_{-\infty}^{\infty} S_{\dot X\dot X}(\omega)e^{i\omega \tau}d\omega\\
-\end{aligned}$$
+>
+>$$
+>\begin{aligned}\frac{d^2}{d\tau^2}R_{XX}(\tau)
+>=& -R_{\dot X \dot X}(\tau)\\
+>& \text{we take Fourier transformation to } R_{\dot X\dot{X}}(\tau)\\
+>=& -\int_{-\infty}^{\infty} S_{\dot X\dot X}(\omega)e^{i\omega \tau}d\omega\\
+>\end{aligned}
+>$$
+>
 >We can further obtain:
->$$-\int_{-\infty}^{\infty} \omega^2 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega  = -\int_{-\infty}^{\infty} S_{\dot X\dot X}(\omega)e^{i\omega \tau}d\omega$$
+>
+>$$-\int_{-\infty}^{\infty} \omega^2 \hspace{0.28em}S_{XX}(\omega)  e^{i\omega \tau} d\omega  = -\int_{-\infty}^{\infty} S_{\dot X\dot X}(\omega)e^{i\omega \tau}d\omega$$
+>
 >And then, 
->$$\omega^2 \;S_{XX}(\omega) = S_{\dot X\dot X}(\omega)$$
+>
+>$$\omega^2 \hspace{0.28em}S_{XX}(\omega) = S_{\dot X\dot X}(\omega)$$
+>
 >---
 >We take the 4th order derivative of the auto-correlation function $R_{XX}(\tau)$, we shall have:
->$$\begin{aligned}\frac{d^4}{d\tau^4}R_{XX}(\tau) 
-=& \frac{d^4}{d\tau^4}\int_{-\infty}^{\infty} S_{XX}(\omega)e^{i\omega \tau}d\omega \\
-=& \int_{-\infty}^{\infty} S_{XX}(\omega) (\frac{d^4}{d\tau^4}e^{i\omega \tau}) d\omega \\
-=& \int_{-\infty}^{\infty} S_{XX}(\omega) (\omega^4) e^{i\omega \tau} d\omega \\
-=& \int_{-\infty}^{\infty} \omega^4 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega 
-\end{aligned}$$
-Since 
->$$\begin{aligned}\frac{d^4}{d\tau^4}R_{XX}(\tau) 
-=& R_{\ddot X \ddot X}(\tau)\\
-& \text{we take Fourier transformation to } R_{\ddot X\ddot{X}}(\tau)\\
-=& \int_{-\infty}^{\infty} S_{\ddot X\ddot X}(\omega)e^{i\omega \tau}d\omega\\
-\end{aligned}$$
-We can further obtain:
->$$\int_{-\infty}^{\infty} \omega^4 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega  = \int_{-\infty}^{\infty} S_{\ddot X\ddot X}(\omega)e^{i\omega \tau}d\omega$$
-And then, 
->$$\omega^4 \;S_{XX}(\omega) = S_{\ddot X\ddot X}(\omega)$$
+>
+>$$
+>\begin{aligned}\frac{d^4}{d\tau^4}R_{XX}(\tau)
+>=& \frac{d^4}{d\tau^4}\int_{-\infty}^{\infty} S_{XX}(\omega)e^{i\omega \tau}d\omega \\
+>=& \int_{-\infty}^{\infty} S_{XX}(\omega) (\frac{d^4}{d\tau^4}e^{i\omega \tau}) d\omega \\
+>=& \int_{-\infty}^{\infty} S_{XX}(\omega) (\omega^4) e^{i\omega \tau} d\omega \\
+>=& \int_{-\infty}^{\infty} \omega^4 \hspace{0.28em}S_{XX}(\omega)  e^{i\omega \tau} d\omega
+>\end{aligned}
+>$$
+>
+>Since 
+>
+>$$
+>\begin{aligned}\frac{d^4}{d\tau^4}R_{XX}(\tau)
+>=& R_{\ddot X \ddot X}(\tau)\\
+>& \text{we take Fourier transformation to } R_{\ddot X\ddot{X}}(\tau)\\
+>=& \int_{-\infty}^{\infty} S_{\ddot X\ddot X}(\omega)e^{i\omega \tau}d\omega\\
+>\end{aligned}
+>$$
+>
+>We can further obtain:
+>
+>$$\int_{-\infty}^{\infty} \omega^4 \hspace{0.28em}S_{XX}(\omega)  e^{i\omega \tau} d\omega  = \int_{-\infty}^{\infty} S_{\ddot X\ddot X}(\omega)e^{i\omega \tau}d\omega$$
+>
+>And then, 
+>
+>$$\omega^4 \hspace{0.28em}S_{XX}(\omega) = S_{\ddot X\ddot X}(\omega)$$
 
 
 
@@ -153,7 +189,9 @@ And then,
 A heave compensator is applied to compensate for the vertical motion of a platform because of the equipment. To control the system, it is important to predict the wave elevation after the present situation.
 
 It is required that the correlation coefficient between the wave elevation at 𝑡 + Δ𝑡 and the wave elevation at 𝑡 should be larger than $0.95$:  
+
 $$\rho_{X(t)X(t+\Delta t)} > 0.95$$
+
 This requirement is to ensure a good prediction of the elevation at time 𝑡 + Δ𝑡 from $X(t)$.  
 
 > [!NOTE]

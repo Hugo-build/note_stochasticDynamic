@@ -15,7 +15,7 @@ The recurring problem is to use input-output samples to construct a model that p
 Suppose there are $n$ observations and $p$ input variables:
 
 $$
-\mathcal D=\{(\mathbf x_i,y_i)\}_{i=1}^n.
+\mathcal D=\lbrace(\mathbf x_i,y_i)\rbrace_{i=1}^n.
 $$
 
 A regression model predicts $y$ from $\mathbf x$. A linear model in its coefficients is
@@ -48,7 +48,7 @@ OLS chooses coefficients to minimize the squared difference between observed out
 $$
 \hat{\boldsymbol\beta}_{\mathrm{OLS}}
 =\arg\min_{\boldsymbol\beta}
-\|\mathbf y-\mathbf X\boldsymbol\beta\|_2^2.
+\Vert\mathbf y-\mathbf X\boldsymbol\beta\Vert_2^2.
 $$
 
 When the columns of $\mathbf X$ are linearly independent, the solution can be written
@@ -68,7 +68,7 @@ $$
 \hat{\boldsymbol\beta}_{\mathrm{ridge}}
 =\arg\min_{\boldsymbol\beta}
 \left[
-\|\mathbf y-\mathbf X\boldsymbol\beta\|_2^2
+\Vert\mathbf y-\mathbf X\boldsymbol\beta\Vert_2^2
 +\lambda\sum_{j=1}^{p}\beta_j^2
 \right].
 $$
@@ -91,7 +91,7 @@ $$
 \hat{\boldsymbol\beta}_{\mathrm{lasso}}
 =\arg\min_{\boldsymbol\beta}
 \left[
-\|\mathbf y-\mathbf X\boldsymbol\beta\|_2^2
+\Vert\mathbf y-\mathbf X\boldsymbol\beta\Vert_2^2
 +\lambda\sum_{j=1}^{p}|\beta_j|
 \right].
 $$
@@ -125,7 +125,7 @@ A polynomial chaos expansion is a polynomial surrogate designed for **random inp
 
 $$
 Y \approx \sum_{\boldsymbol\alpha\in\mathcal A}
-c_{\boldsymbol\alpha}\,\Psi_{\boldsymbol\alpha}(\mathbf X).
+c_{\boldsymbol\alpha}\thinspace\Psi_{\boldsymbol\alpha}(\mathbf X).
 $$
 
 Here, $\boldsymbol\alpha$ indexes the polynomial terms, $\Psi_{\boldsymbol\alpha}$ are multivariate basis functions, and $c_{\boldsymbol\alpha}$ are coefficients fitted from simulator samples.
@@ -208,20 +208,20 @@ y_i=f(\mathbf x_i)+\varepsilon_i,\qquad
 \varepsilon_i\sim\mathcal N(0,\sigma_n^2).
 $$
 
-Let $K$ be the matrix with entries $K_{ij}=k(\mathbf x_i,\mathbf x_j)$, let $\mathbf m_X$ contain $m(\mathbf x_i)$, and let $\mathbf k_*$ contain $k(\mathbf x_i,\mathbf x_*)$ for a new input $\mathbf x_*$. Define $K_y=K+\sigma_n^2 I$. The posterior mean of the latent function is
+Let $K$ be the matrix with entries $K_{ij}=k(\mathbf x_i,\mathbf x_j)$, let $\mathbf m_X$ contain $m(\mathbf x_i)$, and let $\mathbf k_\ast$ contain $k(\mathbf x_i,\mathbf x_\ast)$ for a new input $\mathbf x_\ast$. Define $K_y=K+\sigma_n^2 I$. The posterior mean of the latent function is
 
 $$
-\mathbb E[f(\mathbf x_*)\mid\mathcal D]
-=m(\mathbf x_*)+
-\mathbf k_*^\mathsf T K_y^{-1}(\mathbf y-\mathbf m_X).
+\mathbb E[f(\mathbf x_\ast)\mid\mathcal D]
+=m(\mathbf x_\ast)+
+\mathbf k_\ast^\mathsf T K_y^{-1}(\mathbf y-\mathbf m_X).
 $$
 
 The posterior variance of the latent function is
 
 $$
-\operatorname{Var}[f(\mathbf x_*)\mid\mathcal D]
-=k(\mathbf x_*,\mathbf x_*)-
-\mathbf k_*^\mathsf T K_y^{-1}\mathbf k_*.
+\operatorname{Var}[f(\mathbf x_\ast)\mid\mathcal D]
+=k(\mathbf x_\ast,\mathbf x_\ast)-
+\mathbf k_\ast^\mathsf T K_y^{-1}\mathbf k_\ast.
 $$
 
 A prediction interval for a future noisy observation also includes observation noise. The equations show the role of the mean function: the data update the prior trend using the residuals $\mathbf y-\mathbf m_X$, while the kernel determines how those residuals influence predictions at nearby inputs.

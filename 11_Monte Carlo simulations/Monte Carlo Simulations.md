@@ -147,6 +147,7 @@ Randomness is deemed as one nature of the world. We use the random numbers with 
 
 **Linear congruential generator:**
 It is one of the earliest and fastest algorithm
+
 $$x_{n+1} = (ax_n + c)\mod m$$
 
 where $0\leq x_n \leq m$, m is the modulus, a is a multiplier, c is increment.  These are integers.

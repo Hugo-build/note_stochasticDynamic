@@ -22,13 +22,16 @@ Please calculate the probability that the wave elevation exceeds 3[m]. You can u
 > **Hint**
 >
 >Standard deviation of wave elevation can be found as
+>
 >$$\sigma = \frac{1}{4}H_s$$
 
 
 
 ### B)
 With a distribution of annual largest individual wave height $H_{1yr}$, is given  by:
-$$F_{H_{1yr}}(h) = exp\{-exp\{-(\frac{h-\alpha}{\beta})\}\}$$
+
+$$F_{H_{1yr}}(h) = exp\lbrace-exp\lbrace-(\frac{h-\alpha}{\beta})\rbrace\rbrace$$
+
 When we have this distribution fitted for the estimated extreme wave heights, both inherent uncertainties and epistemic uncertainties are included. 
 
 *B1)* This distribution is a Gumbel distribution, which is widely used for describing the distribution of maximums. Could you explain about how can we find the parameters based on a very sufficient batch or data.
@@ -67,7 +70,7 @@ The figure below shows a road intersection. Cars driving to the north can only t
 
 When we are having the design check to an offshore fish cage.
 ![|500](figs/example_cageInWater.png)
-We set $\{H_s, T_p, U_c, \Theta_{wc}\}$, as the important design parameters.
+We set $\lbrace H_s, T_p, U_c, \Theta_{wc}\rbrace$, as the important design parameters.
 - $H_s$ is the significant wave height.
 - $T_p$ is the peak period of wave.
 - $U_c$ is the speed of ocean current.
@@ -84,9 +87,12 @@ Now, we need to develop the joint distribution of the sea state.
 
 ### A)
 The exponential distribution of X is given below
-$$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \; x\geq0$$
+
+$$F_X(x) = 1-exp\lbrace-\frac{x}{\lambda}\rbrace; \hspace{0.28em} x\geq0$$
+
 Before you know the value of an observation, i.e. the observation is a random variable, the cumulative probability of this future observation is also a random variable. Denoting a priori value of $F_X(x)$ by $U$, we have:
-$$U = 1-exp\{-\frac{X}{\lambda}\}; \; X\geq 0$$
+
+$$U = 1-exp\lbrace-\frac{X}{\lambda}\rbrace; \hspace{0.28em} X\geq 0$$
 
 Determine the distribution function of U.
 > [!TIP]
@@ -99,14 +105,17 @@ Determine the distribution function of U.
 
 ### B)
 The over-turning moment $M$ on a jacket platform can be approximated as:
+
 $$M = \alpha H^{\beta}$$
+
 $H$ is the wave height, $\alpha$ and $\beta$ are known constraints.
 
 ![](../03_Random%20variables%20and%20probability/Figs/Example_jacket_fortransform.png)
 
 It is also known that the wave height H follows the Rayleigh distribution as below:
 
-$$F_H(h) = 1-exp\{-(\frac{h}{s})^2\}; \; h\geq0$$
+$$F_H(h) = 1-exp\lbrace-(\frac{h}{s})^2\rbrace; \hspace{0.28em} h\geq0$$
+
 $s$ is a known constant. Find the cumulative density function (CDF) and probability density function (PDF) of $M$, $F_M(m)$ and $f_M(m)$. 
 
 
@@ -117,7 +126,7 @@ In probability theory and statistics, the the Gumbel distribution can be used to
 $X$ is the minimum of a sample, and $X$ follows Gumbel distribution for minimum.
 The CDF function of X is given as below:
 
-$$F_X(x) = 1-\exp\{ -\exp\{\frac{x+\mu}{\beta} \}\}$$
+$$F_X(x) = 1-\exp\lbrace -\exp\lbrace\frac{x+\mu}{\beta} \rbrace\rbrace$$
 
 Now denote, $Y$ is the maximum of the sample and it follows Gumbel distribution for the maximum. Use transformation of variables, derive the CDF function of $Y$.
 

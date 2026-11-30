@@ -46,21 +46,30 @@
 
 > [!NOTE]
 > **Question**
-4.     Write down the expression for the element stiffness matrix, $\mathbf{k}_e$, with Young’s modulus, E, length, le, and cross-sectional area, A = 0.02x + 0.01. (Note: non-uniform cross-sectional area.) _(optional)_
+4.     Write down the expression for the element stiffness matrix, $\mathbf k_e$, with Young’s modulus, E, length, le, and cross-sectional area, A = 0.02x + 0.01. (Note: non-uniform cross-sectional area.) _(optional)_
 
 > [!TIP]
 > **Solution**
 
 $$A_e = 0.02 x + 0.01$$
-$$\mathbf{k}_e = \int_{V_e}  \mathbf{B}^T \mathbf{C}\mathbf{B} \;dV$$
+
+$$\mathbf k_e = \int_{V_e}  \mathbf{B}^T \mathbf{C}\mathbf{B} \hspace{0.28em}dV$$
+
 The differentiation of the volume $dV = A_e dx$
-$$\begin{aligned}
-\mathbf{k}_e &= \int_{l_e} \mathbf{A}_e \mathbf{B}^T \mathbf{C}\mathbf{B} \;dx \\
-&= \int_{l_e}  (0.02 x + 0.01) \begin{bmatrix} -1/l_e \\ 1/l_e\end{bmatrix}\mathbf{C}\begin{bmatrix} -1/l_e & 1/l_e\end{bmatrix}\;dx \\
-&= \frac{E}{l^2_e}\int_{l_e} \begin{bmatrix} 1 & -1 \\ -1 & 1\end{bmatrix} (0.02 x + 0.01) \;dx \\
-&= \frac{E}{l^2_e} \begin{bmatrix} 1 & -1 \\ -1 & 1\end{bmatrix} (0.01 x^2 + 0.01x)|_0^{l_e}  \\
-&= \frac{E}{l^2_e} \begin{bmatrix} 1 & -1 \\ -1 & 1\end{bmatrix} (0.01 l_e^2 + 0.01l_e)
-\end{aligned}$$
+
+$$
+\begin{aligned}
+\mathbf k_e &= \int_{l_e} \mathbf A_e \mathbf{B}^T \mathbf{C}\mathbf{B} \hspace{0.28em}dx \\
+&= \int_{l_e}  (0.02 x + 0.01) \begin{bmatrix} -1/l_e \\
+1/l_e\end{bmatrix}\mathbf{C}\begin{bmatrix} -1/l_e & 1/l_e\end{bmatrix}\hspace{0.28em}dx \\
+&= \frac{E}{l^2_e}\int_{l_e} \begin{bmatrix} 1 & -1 \\
+-1 & 1\end{bmatrix} (0.02 x + 0.01) \hspace{0.28em}dx \\
+&= \frac{E}{l^2_e} \begin{bmatrix} 1 & -1 \\
+-1 & 1\end{bmatrix} (0.01 x^2 + 0.01x)|_0^{l_e}  \\
+&= \frac{E}{l^2_e} \begin{bmatrix} 1 & -1 \\
+-1 & 1\end{bmatrix} (0.01 l_e^2 + 0.01l_e)
+\end{aligned}
+$$
 
 > [!NOTE]
 > **Question**
@@ -82,9 +91,10 @@ $$\begin{aligned}
 |           3 |             2 |             4 |      $(0,0.5)$       |     $(0.5,1.5)$      | $1.118$ |
 
 ==Step 2: Getting element stiffness matrix in local coordinates,==
+
 $$
 \begin{aligned}
-\mathbf{k}_{e1}
+\mathbf k_{e1}
 &= \frac{(69\times10^9)(0.01)}{0.5}
 \begin{bmatrix}
 1 & -1 \\
@@ -100,7 +110,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbf{k}_{e2}=\mathbf{k}_{e3}
+\mathbf k_{e2}=\mathbf k_{e3}
 &= \frac{(69\times10^9)(0.01)}{1.18}
 \begin{bmatrix}
 1 & -1 \\
@@ -117,7 +127,7 @@ $$
 ==Step 3: Finding rotating matrix,==
 
 $$
-\mathbf{T}_1=
+\mathbf T_1=
 \begin{bmatrix}
 0 & 1 & 0 & 0 \\
 0 & 0 & 0 & 1
@@ -125,14 +135,15 @@ $$
 $$
 
 $$
-\mathbf{T}_2=
+\mathbf T_2=
 \begin{bmatrix}
 -0.447 & 0.894 & 0 & 0 \\
 0 & 0 & -0.447 & 0.894
 \end{bmatrix}
 $$
+
 $$
-\mathbf{T}_3=
+\mathbf T_3=
 \begin{bmatrix}
 0.447 & 0.894 & 0 & 0 \\
 0 & 0 & 0.447 & 0.894
@@ -140,10 +151,11 @@ $$
 $$
 
 ==Step 4: Applying rotational matrix to the stiffness matrix at local coordinates,==
+
 $$
 \begin{aligned}
 \bar{\mathbf{K}}_{e1}
-&= \mathbf{T}_1^T\mathbf{k}_{e1}\mathbf{T}_1 \\
+&= \mathbf T_1^T\mathbf k_{e1}\mathbf T_1 \\
 &=10^9
 \begin{bmatrix}
 0 & 0 & 0 & 0 \\
@@ -153,13 +165,24 @@ $$
 \end{bmatrix}.
 \end{aligned}
 $$
+
 For element 2
 
-$$ \overline{\mathbf K}_{e2} = 6.17155\times10^8 \begin{bmatrix} 0.2&-0.4&-0.2&0.4\\ -0.4&0.8&0.4&-0.8\\ -0.2&0.4&0.2&-0.4\\ 0.4&-0.8&-0.4&0.8 \end{bmatrix}. $$
+$$
+\overline{\mathbf K}_{e2} = 6.17155\times10^8 \begin{bmatrix} 0.2&-0.4&-0.2&0.4\\
+-0.4&0.8&0.4&-0.8\\
+-0.2&0.4&0.2&-0.4\\
+0.4&-0.8&-0.4&0.8 \end{bmatrix}.
+$$
 
 For element 3
 
-$$ \overline{\mathbf K}_{e3} = 6.17155\times10^8 \begin{bmatrix} 0.2&0.4&-0.2&-0.4\\ 0.4&0.8&-0.4&-0.8\\ -0.2&-0.4&0.2&0.4\\ -0.4&-0.8&0.4&0.8 \end{bmatrix}. $$
+$$
+\overline{\mathbf K}_{e3} = 6.17155\times10^8 \begin{bmatrix} 0.2&0.4&-0.2&-0.4\\
+0.4&0.8&-0.4&-0.8\\
+-0.2&-0.4&0.2&0.4\\
+-0.4&-0.8&0.4&0.8 \end{bmatrix}.
+$$
 
 
 
@@ -169,19 +192,31 @@ $$ D_1=D_3=D_5=D_6=D_7=D_8=0, $$
 
 the active degrees of freedom are $D_2$ and $D_4$,
 
-$$ \begin{bmatrix} 1.38&-1.38\\ -1.38&2.367448 \end{bmatrix} 10^9 \begin{bmatrix} D_2\\D_4 \end{bmatrix} = \begin{bmatrix} -1000\\0 \end{bmatrix}. $$
+$$
+\begin{bmatrix} 1.38&-1.38\\
+-1.38&2.367448 \end{bmatrix} 10^9 \begin{bmatrix} D_2\\
+D_4 \end{bmatrix} = \begin{bmatrix} -1000\\
+0 \end{bmatrix}.
+$$
 
 ==Step  6: Solve the equation==
-$$ 1.38D_2-1.38D_4=-10^{-6}, $$$$ -1.38D_2+2.367448D_4=0. $$
+
+$$ 1.38D_2-1.38D_4=-10^{-6}, $$
+
+$$ -1.38D_2+2.367448D_4=0. $$
+
 From the second equation,
+
 $$ D_2 =\frac{2.367448}{1.38}D_4 =1.715542D_4. $$
 
 Substituting into the first equation gives
 
 $$ D_4=-1.012712\times10^{-6}\ \text{m}, $$
+
 and therefore
 
 $$ D_2=-1.737350\times10^{-6}\ \text{m}. $$
+
 In millimetres,
 
 $$ \boxed{D_2=-0.001737\ \text{mm}},\qquad \boxed{D_4=-0.001013\ \text{mm}}. $$
@@ -201,7 +236,7 @@ $$ \boxed{D_2=-0.001737\ \text{mm}},\qquad \boxed{D_4=-0.001013\ \text{mm}}. $$
 For a truss element of length $l_e=2a$ connecting nodes 1 and 2:
 
 $$
-\mathbf{k}_e=\frac{EA}{l_e}
+\mathbf k_e=\frac{EA}{l_e}
 \begin{bmatrix}
 1 & -1 \\
 -1 & 1
@@ -214,7 +249,7 @@ $$
 $$
 
 $$
-\mathbf{m}_e=\frac{A\rho(2a)}{6}
+\mathbf m_e=\frac{A\rho(2a)}{6}
 \begin{bmatrix}
 2 & 1 \\
 1 & 2
@@ -229,7 +264,7 @@ $$
 For a beam element with degrees of freedom $v_1,\theta_1,v_2,\theta_2$:
 
 $$
-\mathbf{K}_e=\frac{EI_z}{2a^3}
+\mathbf K_e=\frac{EI_z}{2a^3}
 \begin{bmatrix}
 3 & 3a & -3 & 3a \\
 3a & 4a^2 & -3a & 2a^2 \\
@@ -239,7 +274,7 @@ $$
 $$
 
 $$
-\mathbf{m}_e=\frac{\rho Aa}{105}
+\mathbf m_e=\frac{\rho Aa}{105}
 \begin{bmatrix}
 78 & 22a & 27 & -13a \\
 22a & 8a^2 & 13a & -6a^2 \\
@@ -252,7 +287,7 @@ $$
 With the DOF ordering $u_1,v_1,\theta_1,u_2,v_2,\theta_2$:
 
 $$
-\mathbf{K}_e=
+\mathbf K_e=
 \begin{bmatrix}
 \frac{EA}{2a} & 0 & 0 & -\frac{EA}{2a} & 0 & 0 \\
 0 & \frac{3EI_z}{2a^3} & \frac{3EI_z}{2a^2} & 0 & -\frac{3EI_z}{2a^3} & \frac{3EI_z}{2a^2} \\
@@ -264,7 +299,7 @@ $$
 $$
 
 $$
-\mathbf{m}_e=\frac{\rho Aa}{105}
+\mathbf m_e=\frac{\rho Aa}{105}
 \begin{bmatrix}
 70 & 0 & 0 & 35 & 0 & 0 \\
 0 & 78 & 22a & 0 & 27 & -13a \\
@@ -276,14 +311,26 @@ $$
 $$
 
 $$
-\mathbf{f}_e=
+\mathbf f_e=
 \begin{bmatrix}
-F_1\\Q_1\\M_1\\F_2\\Q_2\\M_2
+F_1\\
+Q_1\\
+M_1\\
+F_2\\
+Q_2\\
+M_2
 \end{bmatrix},
 \qquad
-\mathbf{d}_e=
+\mathbf d_e=
 \begin{bmatrix}
-u_1\\v_1\\\theta_1\\u_2\\v_2\\\theta_2
+u_1\\
+v_1\\
+\
+theta_1\\
+u_2\\
+v_2\\
+\
+theta_2
 \end{bmatrix}.
 $$
 
@@ -309,67 +356,85 @@ For static frames, this is correct. However, if there is acceleration—for exam
 
 
 $$
-\mathbf{f}_e=\int_V\mathbf{N}^T\mathbf{f}_b\,dV+\int_{S_p}\mathbf{N}^T\mathbf{f}_s\,ds.
+\mathbf f_e=\int_V\mathbf{N}^T\mathbf f_b\thinspace dV+\int_{S_p}\mathbf{N}^T\mathbf f_s\thinspace ds.
 $$
 
 For the point load at $\xi=0$,
 
 $$
-\mathbf{f}_e=\left.\mathbf{N}^T\right|_{\xi=0}(-P)+
+\mathbf f_e=\left.\mathbf{N}^T\right|_{\xi=0}(-P)+
 \begin{bmatrix}
-Q_1\\0\\Q_2\\0
+Q_1\\
+0\\
+Q_2\\
+0
 \end{bmatrix}.
 $$
 
 Recall the definitions:
+
 $$
 N_1(\xi)=\frac{1}{4}(2-3\xi+\xi^3)
 $$
+
 $$
 N_2(\xi)=\frac{a}{4}(1-\xi-\xi^2+\xi^3)
 $$
+
 $$
 N_3(\xi)=\frac{1}{4}(2+3\xi-\xi^3)
 $$
+
 $$
 N_4(\xi)=\frac{a}{4}(-1-\xi+\xi^2+\xi^3).
 $$
+
 At $\xi=0$,
+
 $$
 N_1=\frac{1}{2},\qquad
 N_2=\frac{l}{8},\qquad
 N_3=\frac{1}{2},\qquad
 N_4=-\frac{l}{8}.
 $$
-Therefore,
-$$
 
+Therefore,
+
+$$
 \begin{aligned}
-\mathbf{f}_e
+\mathbf f_e
 &=
 -P
 \begin{bmatrix}
-\dfrac{1}{2} \\[2pt]
-\dfrac{l}{8} \\[2pt]
-\dfrac{1}{2} \\[2pt]
+\dfrac{1}{2} \\
+[2pt]
+\dfrac{l}{8} \\
+[2pt]
+\dfrac{1}{2} \\
+[2pt]
 -\dfrac{l}{8}
-\end{bmatrix}
-+
+\end{bmatrix} +
 \begin{bmatrix}
-Q_1 \\[2pt]
-0 \\[2pt]
-Q_2 \\[2pt]
+Q_1 \\
+[2pt]
+0 \\
+[2pt]
+Q_2 \\
+[2pt]
 0
-\end{bmatrix} \\[6pt]
+\end{bmatrix} \\
+[6pt]
 &=
 \begin{bmatrix}
--\dfrac{P}{2}+Q_1 \\[2pt]
--\dfrac{Pl}{8} \\[2pt]
--\dfrac{P}{2}+Q_2 \\[2pt]
+-\dfrac{P}{2}+Q_1 \\
+[2pt]
+-\dfrac{Pl}{8} \\
+[2pt]
+-\dfrac{P}{2}+Q_2 \\
+[2pt]
 \dfrac{Pl}{8}
 \end{bmatrix}.
 \end{aligned}
-
 $$
 
 
@@ -383,10 +448,16 @@ $$
 > **Solution**
 >
 >In the global coordinate system,
+
 $$
-\mathbf{F}_e=
+\mathbf F_e=
 \begin{bmatrix}
-Q_1\\0\\-P\\0\\Q_3\\0
+Q_1\\
+0\\
+-P\\
+0\\
+Q_3\\
+0
 \end{bmatrix}.
 $$
 
@@ -400,14 +471,17 @@ $$
 >Only one element is needed.
 
 The assumed displacements are of order $\xi^3$, i.e., third order, and the governing equations are
+
 $$
 Q=-EI\frac{\partial^3w}{\partial x^3}
 $$
+
 and
 
 $$
 M=-EI\frac{\partial^2w}{\partial x^2}.
 $$
+
 These are also third order. Therefore, the assumed displacements have sufficient fidelity to represent the exact solution of the beam equation.
 
 
@@ -462,9 +536,10 @@ The frame element has $x$, $y$, and $\theta$.
 |           2 |             2 |             3 |      $(0,0.5)$       |     $(0.5,1.5)$      | $1.118$ |
 
 Step 2: Getting element stiffness matrix in local coordinates,
+
 $$
 \begin{aligned}
-\mathbf{k}_{e1}
+\mathbf k_{e1}
 &= \frac{(69\times10^9)(0.01/2)}{0.5}
 \begin{bmatrix}
 1 & -1 \\
@@ -480,7 +555,7 @@ $$
 
 $$
 \begin{aligned}
-\mathbf{k}_{e2}
+\mathbf k_{e2}
 &= \frac{(69\times10^9)(0.01)}{1.18}
 \begin{bmatrix}
 1 & -1 \\
@@ -495,15 +570,17 @@ $$
 $$
 
 Step 3: Finding rotational matrix,
+
 $$
-\mathbf{T}_1=
+\mathbf T_1=
 \begin{bmatrix}
 0 & 1 & 0 & 0 \\
 0 & 0 & 0 & 1
 \end{bmatrix}
 $$
+
 $$
-\mathbf{T}_2=
+\mathbf T_2=
 \begin{bmatrix}
 0.447 & 0.894 & 0 & 0 \\
 0 & 0 & 0.447 & 0.894
@@ -511,10 +588,11 @@ $$
 $$
 
 Step 4: Applying rotational matrix to the stiffness matrix at local coordinates,
+
 $$
 \begin{aligned}
 \bar{\mathbf{K}}_{e1}
-&= \mathbf{T}_1^T\mathbf{k}_{e1}\mathbf{T}_1 \\
+&= \mathbf T_1^T\mathbf k_{e1}\mathbf T_1 \\
 &=4.9\times 10^8
 \begin{bmatrix}
 0 & 0 & 0 & 0 \\
@@ -524,10 +602,11 @@ $$
 \end{bmatrix}.
 \end{aligned}
 $$
+
 $$
 \begin{aligned}
 \bar{\mathbf{K}}_{e2}
-&= \mathbf{T}_2^T\mathbf{k}_{e2}\mathbf{T}_2 \\
+&= \mathbf T_2^T\mathbf k_{e2}\mathbf T_2 \\
 &=6.17\times 10^8
 \begin{bmatrix}
 0.2 & -0.4 & -0.2 & -0.4 \\
@@ -537,34 +616,44 @@ $$
 \end{bmatrix}.
 \end{aligned}
 $$
+
 Assembling:
+
 $$
 \mathbf{K}\mathbf{D}=\mathbf{F}.
 $$
+
 and applying boundary conditions:
 
 $$
 D_1=D_3=D_5=D_6=0
 $$
+
 We get
+
 $$
- 10^8
+10^8
 \begin{bmatrix}
 6.9 & -6.9 \\
--6.9 & 6.9+0.8*6.17
+-6.9 & 6.9+0.8\ast6.17
 \end{bmatrix}
 \begin{bmatrix}
-D_2\\D_4
-\end{bmatrix}
-=
+D_2\\
+D_4
+\end{bmatrix} =
 \begin{bmatrix}
-F_2\\F_4
-\end{bmatrix}
-=
+F_2\\
+F_4
+\end{bmatrix} =
 \begin{bmatrix}
--1000/2\\0
+-1000/2\\
+0
 \end{bmatrix}.
 $$
-$$\mathbf{D} = \begin{bmatrix}
--0.1737 \\ -0.1012
-\end{bmatrix} \times 10^{-5}$$
+
+$$
+\mathbf{D} = \begin{bmatrix}
+-0.1737 \\
+-0.1012
+\end{bmatrix} \times 10^{-5}
+$$

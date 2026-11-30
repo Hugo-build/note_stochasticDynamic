@@ -16,7 +16,7 @@ Linear Algebra is a branch of mathematics that deals with vectors, vector spaces
 
 **Properties of Vector Spaces**:
 - **Zero Vector**: Exists in every vector space and satisfies $\mathbf{v} + \mathbf{0} = \mathbf{v}$ for any vector $\mathbf{v}$.
-- **Linear Combination**: A vector $\mathbf{v}$ can be expressed as a combination of other vectors $\mathbf{v} = c_1\mathbf{v}_1 + c_2\mathbf{v}_2 + \dots + c_n\mathbf{v}_n$.
+- **Linear Combination**: A vector $\mathbf{v}$ can be expressed as a combination of other vectors $\mathbf{v} = c_1\mathbf v_1 + c_2\mathbf v_2 + \dots + c_n\mathbf v_n$.
 
 ---
 
@@ -80,7 +80,7 @@ where $\lambda$ is the corresponding **eigenvalue**.
 
 $$
 \text{det}(A - \lambda I) = 0
-$$ 
+$$
 
 to find eigenvalues.
 - Substitute each eigenvalue $\lambda$ into $A\mathbf{v} = \lambda \mathbf{v}$ to find the corresponding eigenvectors.

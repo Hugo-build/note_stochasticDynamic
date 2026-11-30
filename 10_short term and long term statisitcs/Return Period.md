@@ -7,8 +7,11 @@ Binomial distributions:
 > **Note**
 >
 >The number of combinations when choosing k numbers from a set of n numbers can be calculated using the combination function:
+>
 > $$^kC_n = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$
+>
 > The number of sets of 7 numbers out of 34 is:
+>
 > $$M = \frac{34!}{7!(34-7)!} = 5379616$$
 
 
@@ -21,22 +24,36 @@ The theoretical return period between occurrences is the inverse of the average 
 >
 >We use the example of playing lottory, and we assume an ideal case
 >The number of combinations when choosing k numbers from a set of n numbers can be calculated using the combination function:
+>
 > $$^kC_n = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$
+>
 > The number of sets of 7 numbers out of 34 is:
+>
 > $$M = \frac{34!}{7!(34-7)!} = 5379616$$
+>
 > We use combination instead of permutation, because order is not important for this case.
 > If we buy 1 set per week.
 > The probability for winning per week is
+>
 > $$P = \frac{1}{5379616} = 1.8589\times10^{-7}$$
+>
 > How about winning probability per year if we continue to do this for a year?
-> $$\begin{aligned} P(\text{winning per year}) =& 1 - P(\text{no winning any week in a year})\\
-> =& 1 - ^{52}C_{52}(1-P)^{52}\approx 1\times10^{-5}\end{aligned} $$
+>
+> $$
+> \begin{aligned} P(\text{winning per year}) =& 1 - P(\text{no winning any week in a year})\\
+> =& 1 - ^{52}C_{52}(1-P)^{52}\approx 1\times10^{-5}\end{aligned}
+> $$
+>
 > And we can say that the return period of success is $10^5$ years.
 > If we improve the condition by increasing number of sets every week
+>
 > $$P(\text{winning per year}) \approx 10^{-4} $$
+>
 > The return period becomes 10000 years.
 > And if we increase the number of sets per week to 1000,
+>
 > $$P(\text{winning per year}) \approx 0.1 $$
+>
 > The return period becomes 10 years.
 
 

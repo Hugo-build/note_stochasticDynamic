@@ -5,17 +5,22 @@
 
 
 The PDF for Weibull distribution is given by
+
 $$f_X(x; \alpha,\beta) = \frac{\alpha}{\alpha}(\frac{x}{\alpha})^{\alpha-1} e^{-(x/\alpha)^\beta}$$
+
 The CDF is found as 
+
 $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 
 > [!NOTE]
 > **Question**
 >
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. And 
->the captured wind power can be expressed as $P=\frac{1}{2}\rho_a A \,4a(1-a^2) U^3$. $A$ is the area of the disk, $\rho_a$ is the density of air and $a$ is the axial induction factor for the wind turbine.
+>the captured wind power can be expressed as $P=\frac{1}{2}\rho_a A \thinspace4a(1-a^2) U^3$. $A$ is the area of the disk, $\rho_a$ is the density of air and $a$ is the axial induction factor for the wind turbine.
 >For convenience, we can write $C_p =4a(1-a^2)$ as the power coefficient, and we have:
->$$P=\frac{1}{2}\rho_a A C_p \;U^3$$
+>
+>$$P=\frac{1}{2}\rho_a A C_p \hspace{0.28em}U^3$$
+>
 >Based on  the fact that the mean wind speed $U$ is following a 2-parameter Weibull distribution, how is the CDF or wind power production $P$ expressed?
 
 
@@ -23,14 +28,23 @@ $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 > **Solution**
 >
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. We can note:
+>
 > $$F_U(u) = 1-e^{-(u/\alpha)^\beta}$$
-> For $P=\frac{1}{2}\rho_a A C_p \;U^3 = k U^3$ (we let $k=\frac{1}{2}\rho_a A C_p$, which is a constant for $U$), we have
-> $$ U = (\frac{P}{k})^{\frac{1}{3}}$$ 
+>
+> For $P=\frac{1}{2}\rho_a A C_p \hspace{0.28em}U^3 = k U^3$ (we let $k=\frac{1}{2}\rho_a A C_p$, which is a constant for $U$), we have
+>
+> $$ U = (\frac{P}{k})^{\frac{1}{3}}$$
+>
 > Since  $U = (\frac{P}{k})^{\frac{1}{3}}$ gives positive relationship between U and P, we can write
-> $$ F_{P}(p) = P(P\leq p) = P(U \leq (\frac{p}{k})^{\frac{1}{3}} )$$ 
+>
+> $$ F_{P}(p) = P(P\leq p) = P(U \leq (\frac{p}{k})^{\frac{1}{3}} )$$
+>
 > $$P(U \leq (\frac{p}{k})^{\frac{1}{3}} ) = F_U((\frac{p}{k})^{\frac{1}{3}})$$
+>
 > Then,
-> $$ F_{P}(p) = F_U((\frac{p}{k})^{\frac{1}{3}}) = 1-exp(-((\frac{p}{k})^{\frac{1}{3}}/\alpha)^\beta)$$ 
+>
+> $$ F_{P}(p) = F_U((\frac{p}{k})^{\frac{1}{3}}) = 1-exp(-((\frac{p}{k})^{\frac{1}{3}}/\alpha)^\beta)$$
+>
 > $$F_{P}(p) = 1-exp(-((\frac{p}{\frac{1}{2}\rho_a A C_p})^{\frac{1}{3}}/\alpha)^\beta)$$
 
 
@@ -39,7 +53,9 @@ $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 > **Question**
 >
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. 
+>
 >$$F_U(u) = 1-e^{-(u/\alpha)^\beta}$$
+>
 >We have $\alpha=9.049$ and $\beta=2.029$ for a given site in Li et al. (2013). 
 >And we consider a case:
 >
@@ -54,12 +70,19 @@ What is the production power with $P(P\leq p) = 0.95$?
 > **Solution**
 >
 >The area of the disk can be found as
+>
 >$$A = \frac{\pi}{4} D^2 = 17671.46 [m^2]$$
+>
 >And we have
+>
 >$$P(P\leq p) = F_P(p) = 1-exp(-((\frac{p}{\frac{1}{2}\times 1.2\times 17671.46 \times 0.25})^{\frac{1}{3}}/9.049)^{2.029})$$
+>
 >We solve:
+>
 >$$1-exp(-((\frac{p}{\frac{1}{2}\times 1.2\times 17671.46 \times 0.25})^{\frac{1}{3}}/9.049)^{2.029}) = 0.95$$
+>
 >We obtain:
+>
 >$$p=9.8 [MW]$$
 
 

@@ -6,9 +6,13 @@ The Rosenblatt transformation is a method used in probability theory and statist
 The Rosenblatt transformation can be expressed mathematically as follows:
 
 $$U_1 = F_1(X_1)$$
+
 $$U_2 = F_{2|1}(X_2|X_1)$$
+
 $$U_3 = F_{3|1,2}(X_3|X_1,X_2)$$
+
 $$\vdots$$
+
 $$U_n = F_{n|1,2,\ldots,n-1}(X_n|X_1,X_2,\ldots,X_{n-1})$$
 
 Where:
@@ -26,9 +30,13 @@ In the context of environmental contours, the Rosenblatt transformation is usefu
 The inverse transformation is given by:
 
 $$X_1 = F_1^{-1}(U_1)$$
+
 $$X_2 = F_{2|1}^{-1}(U_2|X_1)$$
+
 $$X_3 = F_{3|1,2}^{-1}(U_3|X_1,X_2)$$
+
 $$\vdots$$
+
 $$X_n = F_{n|1,2,\ldots,n-1}^{-1}(U_n|X_1,X_2,\ldots,X_{n-1})$$
 
 This allows us to map points from the uniform space back to the original environmental variable space, which is crucial for interpreting the results in practical applications.
@@ -60,6 +68,7 @@ You've provided a piecewise distribution for Hs, which is lognormal for Hs ≤ 5
 The Rosenblatt transformation for this bivariate case would be:
 
 $$U_1 = \Phi^{-1}(F_{Hs}(h))$$
+
 $$U_2 = \Phi^{-1}(F_{Tp|Hs}(t|h))$$
 
 Where $\Phi^{-1}$ is the inverse standard normal CDF, $F_{Hs}$ is the CDF of Hs, and $F_{Tp|Hs}$ is the conditional CDF of Tp given Hs.

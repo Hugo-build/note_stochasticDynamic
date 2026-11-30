@@ -93,14 +93,23 @@ And the distribution of a continuous variable looks like
 ### Notations for random variables
 
 We use *Italian capital letters* for random variables
+
 $$X$$
+
 we use *lower case letters* for values within functions
+
 $$ x $$
+
 A cumulative probability function is written as
+
 $$F_X(x) = P[X\leq x]$$
+
 We also use *lower case letters with arrow* for describing possible outcomes of a random variable --> samples
+
 $$\vec x = [x_1, x_2, x_3, ... , x_n]^T$$
+
 This is a notation for vectors, or using bold font:
+
 $$\mathbf x = [x_1, x_2, x_3, ... , x_n]^T$$
 
 
@@ -118,9 +127,12 @@ Frequency is the measured number of the target events out of all the measurement
 $$freq(X=x) = \frac{n_x}{N}$$
 
 When our measurement is sufficient, the frequency of an event tends to converge to a value, that is so-called probability. For a discretized variable $X$,
+
 $$\lim_{N\rightarrow\infty} \frac{n_x}{N} = P[X=x]$$
+
 and for a continuous variable  $X$,
-$$\lim_{N\rightarrow\infty} \frac{n_x}{N} = P[x<X\leq x+\Delta x], \; \Delta x\rightarrow 0$$
+
+$$\lim_{N\rightarrow\infty} \frac{n_x}{N} = P[x<X\leq x+\Delta x], \hspace{0.28em} \Delta x\rightarrow 0$$
 
 Therefore, the probability of an event is the expected frequency of an event that is realized. And the probability is represented as a function. We usually use:
 - probability mass function
@@ -133,11 +145,17 @@ Therefore, the probability of an event is the expected frequency of an event tha
 
 When we got a sufficient measurement for variable $Y$
 The probability density can be be expressed as
-$$ f_Y(y_i) = P[Y=y_i] \approx freq(Y=y_i)\;,(i=1,2,3,...,n)$$
+
+$$ f_Y(y_i) = P[Y=y_i] \approx freq(Y=y_i)\hspace{0.28em},(i=1,2,3,...,n)$$
+
 $$0\leq f_Y(y_i)\leq1$$
+
 $$\sum f_Y(y_i)=1$$
+
 The cumulative probability is 
+
 $$F_Y(y_n) =  P[Y\leq y_n] = \sum_{i=1}^n f_Y(y_i) \Delta y \approx \sum_{i=1}^n freq(Y=y_i)\Delta y$$
+
 when $\Delta y$ is sufficiently small.
 
 
@@ -148,6 +166,7 @@ We use lower case notation to represent the PDF function.
 
 
 $$f_X(x)dx = P[x<X\leq x+dx] = F_X(x+dx)-F_X(x) $$
+
 $$f_Y(y)dy = P[y<Y\leq x+dy] = F_X(y+dy)-F_X(y) $$
 
 
@@ -155,8 +174,10 @@ $$f_Y(y)dy = P[y<Y\leq x+dy] = F_X(y+dy)-F_X(y) $$
 **Cumulative distribution function (CDF)**
 
 We use capital letter represent the CDF function as
-$$F_X(x) = \int_{-\infty}^x f_X(x)\;dx = P[X<=x]$$
-$$F_Y(y) = \int_{-\infty}^y f_Y(y)\;dy = P[Y<=y]$$
+
+$$F_X(x) = \int_{-\infty}^x f_X(x)\hspace{0.28em}dx = P[X<=x]$$
+
+$$F_Y(y) = \int_{-\infty}^y f_Y(y)\hspace{0.28em}dy = P[Y<=y]$$
 
 
 
@@ -170,19 +191,29 @@ $$F_Y(y) = \int_{-\infty}^y f_Y(y)\;dy = P[Y<=y]$$
 **The Moments:**
 
 $n th$ Moment:
+
 $$\mu_X^{(n)} = \int_{-\infty}^{+\infty} x^n f_X(x) dx$$
+
 (i) ==Expected value (Expectancy) (1st order moment)==:
+
 $$\mu_X = \mu_X^{(1)} = E[X] = \int_{-\infty}^{+\infty} x f_X(x) dx$$
+
 Central moment:
+
 $$\bar\mu_X^{(n)} = \int_{-\infty}^{+\infty} (x-\mu_X)^n f_X(x) dx$$
+
 $$\bar\mu_X = \bar\mu_X^{(1)} = \int_{-\infty}^{+\infty} (x-\mu_X) f_X(x) dx = \int_{-\infty}^{+\infty} x f_X(x) dx -\int_{-\infty}^{+\infty}  \mu_X f_X(x) dx = \mu_X - \mu_X = 0$$
 
 (ii) ==Variance (2nd order central moment)==:
+
 $$Var[X] = \sigma_X^2 = \bar\mu_X^{(2)} = \int_{-\infty}^{+\infty} (x-\mu_X)^2 f_X(x) dx = E[X^2]-\mu^2_X$$
 
 ==Standard deviation==:
+
 $$\sigma_X = \sqrt{Var[X]}$$
+
 Coefficient of variation (**CoV**): 
+
 $$\delta_X = \frac{\sigma_X}{\mu_X }$$
 
 
@@ -191,15 +222,20 @@ $$\delta_X = \frac{\sigma_X}{\mu_X }$$
 ![|300](Figs/Example_skewness.png)
 
 $$E[(X-\mu_X)^3] = \int_{-\infty}^{+\infty}(x-\mu_X)^3 f_X(x) dx$$
+
 Coefficient of skewness:
+
 $$\gamma_1 = \frac{E[(X-\mu_X)^3] }{\sigma_X^3} $$
 
 
 
 (iv) Kurtosis (4th central moment):
 ![|160](Figs/Example_kurtosis.png)
+
 $$E[(X-\mu_X)^4] = \int_{-\infty}^{+\infty}(x-\mu_X)^4 f_X(x) dx$$
+
 Coefficient of kurtosis:
+
 $$\gamma_2 = \frac{E[(X-\mu_X)^4] }{\sigma_X^4} $$
 
 **Applications:**
@@ -252,33 +288,51 @@ A reference study is found-able as in <span style="color:rgb(0, 176, 240)">Li et
 A joint distribution describes the simultaneous behaviour of two or more random variables. It specifies the probability distribution for multiple random variables considered together.
 
 The joint probability density function for two variables can be expressed as
+
 $$f_{XY}(x,y) = P[(x < X\leq x+dx)\cap(y<Y\leq y+dy)]$$
 
 The joint cumulative distribution function for two variables is defined as
+
 $$F_{XY}(x,y) = P[(X\leq x)\cap(Y\leq y)]$$
+
 The PDF can be obtained by differentiating in both $x$ and $y$
+
 $$f_{XY}(x,y) = \frac{\partial^2 F_{XY}(x,y)}{\partial x \partial y}$$
+
 If we need to obtain the CDF from PDF, we can integrate over $x$ and $y$
-$$F_{XY}(x,y) = \int_{-\infty}^{y}\int_{-\infty}^{x} f_{XY}(u,v)\,du\,dv$$
+
+$$F_{XY}(x,y) = \int_{-\infty}^{y}\int_{-\infty}^{x} f_{XY}(u,v)\thinspace du\thinspace dv$$
 
 The <span style="color:rgb(0, 176, 80)">joint distribution</span> functions have the following properties:
 
 a) The all-dimension negative infinity of the joint CDF tends to be zero; The positive infinity tends to be one.
+
 $$F_{XY}(-\infty, -\infty) = 0$$
+
 $$F_{XY}(+\infty, +\infty) = 1$$
+
 b)  When at any negative infinity, the joint CDF tends to be zero; When all dimensions except one are at positive infinity, the joint CDF converges to the marginal CDF of that exception. 
-$$F_{XY}(-\infty, y) = 0, \;\;\text{for any y}$$
+
+$$F_{XY}(-\infty, y) = 0, \hspace{0.28em}\hspace{0.28em}\text{for any y}$$
+
 $$F_{XY}(+\infty, y) = F_Y(y)$$
-$$F_{XY}(-\infty, x) = 0, \;\;\text{for any x}$$
+
+$$F_{XY}(-\infty, x) = 0, \hspace{0.28em}\hspace{0.28em}\text{for any x}$$
+
 $$F_{XY}(+\infty, x) = F_X(x)$$
 
 c) Joint CDF is positive and homogeneously increasing over each dimension.
+
 $$F_{XY}(x,y) \geq 0$$
+
 when $\Delta x$  and $\Delta y$,
+
 $$F_{XY}(x+\Delta x,y+\Delta y) \geq F_{XY}(x,y) $$
 
 d) Joint PDF is also positive, and the integration over all dimensions is one.
+
 $$f_{XY}(x,y) \geq 0$$
+
 $$\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}f_{XY}(x,y)dx dy = 1$$
 
 
@@ -288,11 +342,15 @@ $$\int_{-\infty}^{+\infty}\int_{-\infty}^{+\infty}f_{XY}(x,y)dx dy = 1$$
 The marginal PDF and CDF functions are used to describe the distribution of single variables. The relationships with joint PDF and CDF are given as follows. 
 
 *Marginal PDF*
+
 $$f_X(x) = \int_{-\infty}^{+\infty}f_{XY}(x,y)dy$$
+
 $$f_Y(y) = \int_{-\infty}^{+\infty}f_{XY}(x,y)dx$$
 
 *Marginal CDF*
+
 $$F_X(x) = \int_{-\infty}^{x}\int_{-\infty}^{+\infty} f_{XY}(x,y)dydx$$
+
 $$F_Y(y) = \int_{-\infty}^{+\infty}\int_{-\infty}^{y} f_{XY}(x,y)dydx$$
 
 
@@ -305,6 +363,7 @@ Conditional distribution is a fundamental concept in probability theory and stat
 A conditional distribution describes the probability distribution of a random variable, given that another random variable (or several variables) takes on a specific value. It's denoted as  $f_{Y|X}(y,x)$, read as "the probability density of Y given X."
 
 $$f_{X|Y}(x|y) = \frac{f_{XY}(x,y)}{f_Y(y)}$$
+
 $$f_{Y|X}(y|x) = \frac{f_{XY}(x,y)}{f_X(x)}$$
 
 $$f_{XY}(x|y) = f_{Y|X}(y|x) f_X(x) = f_{X|Y}(x|y) f_Y(y)$$
@@ -315,8 +374,10 @@ $$f_{XY}(x|y) = f_{Y|X}(y|x) f_X(x) = f_{X|Y}(x|y) f_Y(y)$$
 
 Statistical independence is often pre-assumed to simplify our questions. When variables, processes (or intervals of a realization) are regarded as independent from each other, we have the conditional distribution collapses to a marginal distribution.
 
-$$f_{XY}(x,y) = f_X(x) \; f_Y(y)$$
+$$f_{XY}(x,y) = f_X(x) \hspace{0.28em} f_Y(y)$$
+
 $$f_{X|Y}(x|y) = f_X(x)$$
+
 $$f_{Y|X}(y|x) = f_Y(y)$$
 
 
@@ -326,21 +387,40 @@ $$f_{Y|X}(y|x) = f_Y(y)$$
 >**Joint, marginal & conditional distributions used in offshore wind turbine design**
 >
 >The given probability model describing the joint distribution of $H_s, T_p$ and $U_w$  can be written as
+>
 >$$f_{U_w,H_s,T_p}(u,h,t) = f_{U_w}(u)  \cdot f_{\left.H_s\right|U_w}(\left.h\right|u)  \cdot f_{\left.T_p\right|H_s}(\left.t\right|h) $$
-This probability model is a simplified model, the conditional distribution of $T_p$ with given $U_w$ and $H_s$ is replaced by the conditional distribution of $T_p$ with given $H_s$. The marginal distribution of mean wind speed $U_w$ follows the two-parameter Weibull distribution.
+>
+>This probability model is a simplified model, the conditional distribution of $T_p$ with given $U_w$ and $H_s$ is replaced by the conditional distribution of $T_p$ with given $H_s$. The marginal distribution of mean wind speed $U_w$ follows the two-parameter Weibull distribution.
+
 $$f_{U_w}(u) = \frac{\alpha_u}{\beta_u}(\frac{u}{\beta_u})^{\alpha_u - 1} \cdot exp[-(\frac{u}{\beta_u})^{\alpha_u}]$$
+
 The $\alpha_u$ and $\beta_u$ are shape and scale parameters respectively, $\alpha_u = 2.209$ and $\beta_u = 9.409$. The conditional PDF of $H_s$ over $U_w$ is given as a two-parameter Weibull distribution.
+
 $$f_{\left.H_s\right|U_w}(\left.h\right|u) = \frac{\alpha_{HC}}{\beta_{HC}}(\frac{h}{\beta_{HC}})^{\alpha_{HC} - 1} \cdot exp[-(\frac{h}{\beta_{HC}})^{\alpha_{HC}}]$$
+
 Here, the $\alpha_{HC}$ and $\beta_{HC}$ are shape and scale parameters respectively, expressed by the form of power functions of mean wind speed.
-The $a_1, a_2, a_3, b_1, b_2$ and $b_3$ are the parameters obtained by fitting the raw hindcast data.$$\begin{aligned}
-\alpha_{HC} = a_1 + a_2 \cdot u^{a_3}\\ \beta_{HC}= b_1 + b_2 \cdot u^{b_3}
-\end{aligned}$$
+The $a_1, a_2, a_3, b_1, b_2$ and $b_3$ are the parameters obtained by fitting the raw hindcast data.
+
+$$
+\begin{aligned}
+\alpha_{HC} = a_1 + a_2 \cdot u^{a_3}\\
+\beta_{HC}= b_1 + b_2 \cdot u^{b_3}
+\end{aligned}
+$$
+
 For conditional distribution of Tp given Hs, the data  follow as lognormal distribution.
+
 $$f_{\left.T_p\right|H_s}(\left.t\right|h) = \frac{1}{\sqrt{2\pi}\sigma_{LCT}t} \cdot exp[-\frac{1}{2}(\frac{ln(t)-\mu_{LCT}}{\sigma_{LCT}})^2]$$
-$\mu_{LCT}$ and $\sigma_{LCT}$ are the mean value and the standard deviation of $ln(t)$. Here, the $\mu_{LCT}$ and $\sigma_{LCT}$ are written as the functions of $H_s$, while the $c_1, c_2, c_3, d_1, d_2$ and $d_3$ are the parameters obtained by smoothing the $H_s$. $$\begin{split}
+
+$\mu_{LCT}$ and $\sigma_{LCT}$ are the mean value and the standard deviation of $ln(t)$. Here, the $\mu_{LCT}$ and $\sigma_{LCT}$ are written as the functions of $H_s$, while the $c_1, c_2, c_3, d_1, d_2$ and $d_3$ are the parameters obtained by smoothing the $H_s$.
+
+$$
+\begin{split}
 \mu_{LTC} = c_1 + c_2 \cdot h^{c_3}\\
 \sigma_{LTC}^2 = d_1 + d_2 \cdot exp(d_3 h)
-\end{split}$$
+\end{split}
+$$
+
 With the joint distribution of environmental condition, the next step is to define the working conditions as the input of time domain simulations
 
 
