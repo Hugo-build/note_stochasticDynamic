@@ -1,5 +1,7 @@
 # Stochastic Dynamics — Course Notes
 
+![](/asset/rig_in_ocean_simple.png)
+
 Lecture notes, worked examples and assignments for a course on stochastic dynamics of offshore and floating structures (Fall 2026). The notes were written in [Obsidian](https://obsidian.md) but render directly on GitHub, equations included.
 
 The course covers:
