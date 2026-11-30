@@ -1,0 +1,15 @@
+.summary {
+  background-color: #e7f2fa;
+  border: 1px solid #6ab0de;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.summary p:first-of-type {
+  margin-top: 0;
+}
+
+.summary p:last-of-type {
+  margin-bottom: 0;
+}

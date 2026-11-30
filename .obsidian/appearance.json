@@ -1,0 +1,14 @@
+{
+  "cssTheme": "",
+  "theme": "moonstone",
+  "enabledCssSnippets": [
+    "Summary_block_red",
+    "Example_block_yellow",
+    "Summary_block_green",
+    "canvas-hid-grid",
+    "chat-callout",
+    "matlab-highlight"
+  ],
+  "accentColor": "#0871d4",
+  "showRibbon": true
+}

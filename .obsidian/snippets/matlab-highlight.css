@@ -1,0 +1,37 @@
+/* Custom MATLAB syntax highlighting based on Octave */
+.theme-dark {
+  --matlab-comment: #7ca668;
+  --matlab-keyword: #569cd6;
+  --matlab-function: #dcdcaa;
+  --matlab-number: #b5cea8;
+  --matlab-string: #ce9178;
+  --matlab-operator: #d4d4d4;
+}
+
+.theme-light {
+  --matlab-comment: #008000;
+  --matlab-keyword: #0000ff;
+  --matlab-function: #795e26;
+  --matlab-number: #098658;
+  --matlab-string: #a31515;
+  --matlab-operator: #000000;
+}
+
+/* Apply styles to MATLAB code blocks */
+pre[class*="language-matlab"] .token.comment,
+code[class*="language-matlab"] .token.comment { color: var(--matlab-comment); }
+
+pre[class*="language-matlab"] .token.keyword,
+code[class*="language-matlab"] .token.keyword { color: var(--matlab-keyword); }
+
+pre[class*="language-matlab"] .token.function,
+code[class*="language-matlab"] .token.function { color: var(--matlab-function); }
+
+pre[class*="language-matlab"] .token.number,
+code[class*="language-matlab"] .token.number { color: var(--matlab-number); }
+
+pre[class*="language-matlab"] .token.string,
+code[class*="language-matlab"] .token.string { color: var(--matlab-string); }
+
+pre[class*="language-matlab"] .token.operator,
+code[class*="language-matlab"] .token.operator { color: var(--matlab-operator); }

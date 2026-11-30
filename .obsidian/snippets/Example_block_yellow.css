@@ -1,0 +1,15 @@
+.example {
+  background-color: #fff9e6;
+  border: 1px solid #e6b800;
+  border-radius: 4px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
+
+.example p:first-of-type {
+  margin-top: 0;
+}
+
+.example p:last-of-type {
+  margin-bottom: 0;
+}
