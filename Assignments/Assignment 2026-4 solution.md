@@ -8,7 +8,9 @@ A sample of a variable X is assumed to follow an exponential distribution:
 $$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \;\; x\geq0$$
 The parameter, $\lambda$, can be estimated by $\bar{x}$, which is the sample mean of a sample with size $N = 20$. The customer has required that the standard deviation of the estimate for $\lambda$ should be less than $2.5\%$ of the mean. 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >For an exponential distribution
 >$$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \;\; x\geq0$$
 > $$E[X] = \lambda$$
@@ -18,11 +20,14 @@ The parameter, $\lambda$, can be estimated by $\bar{x}$, which is the sample mea
 > $$Var[aX+bY] = a^2Var[X] + b^2Var[Y]$$
 
 ###### *A1)*
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Is the actual sample size of 20 large enough to fulfill the customer's requirement? What would you recommend?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The estimate for $\lambda$ 
 >$$\hat{\lambda} = \frac{1}{N}\sum_{i=1}^{N}x_i$$ 
 >The variance of $\lambda$ can be obtained by
@@ -48,11 +53,14 @@ We have collected 20 observations for the annual maximum significant wave height
 {11.9, 8.9, 9.4, 12.2, 11.5, 11.5, 12.8, 10.5, 14.5, 10.7, 11.5, 13, 9.4, 12.1, 9, 9.5, 12.3, 9.9, 9.4, 8.8} [m]
 
 ###### *B1)*
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Select a proper probabilistic model. Indicate adequacy of your choice by plotting data in a proper probability paper. (Hint: choose from Weibull and Gumbel distributions)
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >**Step 1: Find probability paper:**
 >*For the Gumbel distribution, the probability paper can be found as:*
 >The CDF function of a Gumbel distribution is noted as
@@ -94,20 +102,23 @@ The cumulative frequency is calculated as follows.
 | 8.80<br>8.9<br>9<br>9.4<br>9.50<br>9.90<br>10.50<br>10.70<br>11.50<br>11.90<br>12.10<br>12.20<br>12.30<br>12.80<br>13<br>14.50 | 0.0500<br>0.1000<br>0.1500<br>0.3000<br>0.3500<br>0.4000<br>0.4500<br>0.5000<br>0.6500<br>0.7000<br>0.7500<br>0.8000<br>0.8500<br>0.9000<br>0.9500<br>1 |
 
 We can have the plots as follows.
-![[Ex2_B1_probpaper.png|450]]
+![|450](figs/Ex2_B1_probpaper.png)
 
 **In this case, Gumbel distribution looks better for those small values.**
 
 
 *B2)*
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Estimate the parameters of the chosen probabilistic model using method of moments. Show fitted model together with the empirical distribution from the data.
 
 Expected value: $E[X] = \alpha+0.5722 \beta$
 Standard deviation: $STD[X] =1.28255\beta$
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >For the distribution function:
 >$$E[H] = \alpha+0.5722 \beta$$
 >$$\sigma_H = \sqrt{Var[H]} = 1.28255\beta$$
@@ -139,19 +150,25 @@ Suppose that $X(t)$ is a zero-mean stationary stochastic process with autocorrel
 ### (A1) (**optional**)
 
 Can you prove that 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >$$R_{X\dot{X}}(\tau) = \frac{d}{d\tau} R(\tau)$$
 >$$R_{\dot X\dot{X}}(\tau) = -\frac{d^2}{d\tau^2} R(\tau)$$
 >$$R_{X\ddot{X}}(\tau) = \frac{d^2}{d\tau^2} R(\tau)$$
 >$$R_{\dot X \ddot{X}}(\tau) = -\frac{d^3}{d\tau} R(\tau^3)$$
 
->[!Solution] 
+> [!TIP]
+> **Solution**
+>
 >$$\begin{aligned}R_{X\dot{X}}(\tau) = &E[X(t) \dot X(t+\tau)] \\
 =& E[X(t) \frac{dX(t+\tau)}{d \tau}] = \frac{d}{d\tau} E[ X(t) X(t+\tau)]\\
 =& \frac{d}{d\tau} R(\tau) 
 \end{aligned}$$
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >$$\begin{aligned}R_{\dot{X}\dot{X}}(\tau) =& E[\dot X(t)\dot X(t+\tau)] \\
 =& E[\dot X(t) \frac{dX(t+\tau)}{d\tau}] \\
 =& \frac{d}{d\tau}E[\dot X(t)X(t+\tau)]\\
@@ -161,14 +178,18 @@ Can you prove that
 \end{aligned}$$
 >
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >$$\begin{aligned}R_{X \ddot X}(\tau)  =& E[X(t)\ddot X(t+\tau)] \\
 =& E[ X(t) \frac{d^2X(t+\tau)}{d\tau^2}] \\
 =& \frac{d^2}{d\tau^2}E[ X(t)X(t+\tau)]\\
 =& \frac{d^2}{d\tau^2} R(\tau)
 \end{aligned}$$
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >$$\begin{aligned}R_{\dot X \ddot X}(\tau)  =& E[\dot X(t)\ddot X(t+\tau)] \\
 =& E[ \dot X(t) \frac{d^2X(t+\tau)}{d\tau^2}] \\
 =& \frac{d^2}{d\tau^2}E[ \dot X(t)X(t+\tau)]\\
@@ -178,7 +199,8 @@ Can you prove that
 
 
 ### (A2)
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Suppose now $R(\tau)$ is given $R(\tau)=\cos(\omega \tau)$, where $\omega$ is known. 
 
@@ -190,7 +212,8 @@ Please find the correlation coefficients between:
 And please comment on the results.
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
 >
 >$$\sigma_X^2 = R_{XX}(\tau=0) = \cos(0)$$
 >$$\sigma_{\dot X}^2 = R_{\dot X \dot X}(\tau=0) =  -\frac{d^2 R(\tau)}{d\tau^2}|_{\tau=0} = \omega^2$$
@@ -213,11 +236,15 @@ $X(t)$ is a zero-mean stationary stochastic process with spectral density functi
 
 $$S_{XX} = \frac{A}{\Omega} \exp{(-\frac{\omega^2}{4\Omega^2})}$$
 ### (A1) 
->[!Question]
-Determine the spectral density function for $\dot{X}(t)$, $S_{\dot X \dot X}(\omega)$ and  $\ddot{X}(t)$, $S_{\ddot X \ddot X}(\omega)$. 
+> [!NOTE]
+> **Question**
+>
+> Determine the spectral density function for $\dot{X}(t)$, $S_{\dot X \dot X}(\omega)$ and  $\ddot{X}(t)$, $S_{\ddot X \ddot X}(\omega)$. 
 
 
->[!Tip]
+> [!TIP]
+> **Tip**
+>
 >$$S_{XX} = \frac{1}{2\pi}\int_{-\infty}^{\infty} R_{XX}(\tau)e^{-i\omega \tau} d\tau$$
 >$$R_{XX} = \int_{-\infty}^{\infty} S_{XX}(\tau)e^{i\omega \tau} d\tau$$
 >We take the 2nd order derivative of the auto-correlation function $R_{XX}(\tau)$, we shall have:
@@ -259,7 +286,9 @@ And then,
 
 
 According to the tips, we can get the solution.
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >Since
 >$$S_{\dot X\dot X}(\omega) = \omega^2 \;S_{XX}(\omega)$$
 >we get:
@@ -274,14 +303,20 @@ According to the tips, we can get the solution.
 
 
 ### (A2)
->[!Question]
-Determine the auto-correlation function for $𝑋(𝑡)$: $𝑅_{XX}(𝜏)$.
+> [!NOTE]
+> **Question**
+>
+> Determine the auto-correlation function for $𝑋(𝑡)$: $𝑅_{XX}(𝜏)$.
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >$$\int_{0}^{\infty} e^{-at^2} dt = \frac{1}{2}\sqrt{\frac{\pi}{a}} e^{-x^2/a}$$
 
 
->[!Solution] 
+> [!TIP]
+> **Solution**
+>
 >We have $R_{XX}(\tau)$ as the reversed Fourier transformation of $S_{XX}(\omega)$
 >$$R_{XX}(\tau) =\int_{-\infty}^{\infty} S_{XX}(\omega)e^{i\omega \tau} d\omega$$
 >where the $e^{i\omega \tau}$ can be expanded as Eular's equation tells
@@ -322,10 +357,14 @@ It is required that the correlation coefficient between the wave elevation at �
 $$\rho_{X(t)X(t+\Delta t)} > 0.95$$
 This requirement is to ensure a good prediction of the elevation at time 𝑡 + Δ𝑡 from $X(t)$.  
 
->[!Question]
-Based on the information and the results from (A2), determine the critical value of Δ𝑡 when Ω is given to fulfill the requirements.
+> [!NOTE]
+> **Question**
+>
+> Based on the information and the results from (A2), determine the critical value of Δ𝑡 when Ω is given to fulfill the requirements.
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >For a zero-mean process, we have
 >$$\begin{aligned} \rho = &\frac{Cov[X(t)X(t+\Delta t)]}{\sigma_X \sigma_X}\\
 >=& \frac{E[(X(t)-E[X])(X(t+\Delta t)-E[X(t+\Delta t)])]}{\sigma_X \sigma_X} = \frac{E[X(t)X(t+\Delta t)]}{R_{XX}(0)}\\

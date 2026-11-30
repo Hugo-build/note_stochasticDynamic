@@ -5,7 +5,9 @@ Binomial distributions:
 [A Secret Weapon for Predicting Outcomes: The Binomial Distribution (youtube.com)](https://www.youtube.com/watch?v=6YzrVUVO9M0)
 [Binomial distributions | Probabilities of probabilities, part 1 (youtube.com)](https://www.youtube.com/watch?v=8idr1WZ1A7Q)
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >The number of combinations when choosing k numbers from a set of n numbers can be calculated using the combination function:
 > $$^kC_n = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$
 > The number of sets of 7 numbers out of 34 is:
@@ -25,7 +27,9 @@ Binomial distributions:
 Randomness can be found everywhere in our physical world.
 Some examples of randomness you might encounter in everyday life:
 
->[! Example]
+> [!NOTE]
+> **Example**
+>
 >1. **Shuffling a Deck of Cards**: When you shuffle a deck of cards, the order of the cards becomes random. Each shuffle creates a new, unpredictable sequence, making it difficult to predict the exact arrangement of the cards.
 >2. **Rolling Dice**: When you roll a die, the outcome is random. You cannot predict with certainty which number will land face up, making dice rolling a classic example of randomness in games.
 >3. **Flipping a Coin**: Flipping a coin results in either heads or tails, and the outcome is random each time you flip it. While the probabilities are known (50/50), the exact result of each flip is unpredictable.
@@ -40,7 +44,9 @@ Some examples of randomness you might encounter in everyday life:
 These examples show how randomness plays a role in many everyday situations, creating uncertainty and unpredictability in our lives.
 
 Here are some examples of randomness that can impact production safety in real-life industrial or manufacturing settings:
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >1. **Machine Failures**: Machines and equipment can experience random failures due to wear and tear, manufacturing defects, or unexpected stresses. Even with regular maintenance, some breakdowns are unpredictable, posing safety risks if they occur during critical operations.
 >2. **Human Error**: Human errors, such as pressing the wrong button, misreading a gauge, or forgetting a step in a procedure, can happen randomly. These errors can lead to accidents, equipment damage, or production disruptions.
 >3. **Material Defects**: Random defects in raw materials, such as cracks in metal or impurities in chemicals, can lead to safety issues during production. These defects may not be detected until they cause a problem, such as a structural failure or a hazardous reaction.
@@ -62,7 +68,9 @@ A return period, also known as a recurrence interval or repeat interval, is 
 
 The theoretical return period between occurrences is the inverse of the average frequency of occurrence. For example, a 10-year flood has a 1/10 = 0.1 or 10% chance of being [exceeded](https://en.wikipedia.org/wiki/Frequency_of_exceedance) in any one year and a 50-year flood has a 0.02 or 2% chance of being exceeded in any one year
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >We use the example of playing lottory, and we assume an ideal case
 >The number of combinations when choosing k numbers from a set of n numbers can be calculated using the combination function:
 > $$^kC_n = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$
@@ -90,9 +98,11 @@ The theoretical return period between occurrences is the inverse of the average 
 ---
 # Statistical Methods in Offshore Structure Design
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Why do we need statistical methods?
-![[offshore_field.png]]
+![](Figs/offshore_field.png)
  (Source: [Subsea7](https://www.subsea7.com/en/index.html))
  In the design of offshore structures due to the inherent uncertainties and random nature of environmental loads acting on these structures. Offshore structures are subjected to complex loading conditions, such as waves, winds, and currents, which exhibit significant variability in both time and space. Statistical methods are essential for having a good overview to those uncertainties or randomness. 
 

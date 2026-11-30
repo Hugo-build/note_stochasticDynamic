@@ -23,7 +23,9 @@ $$\text{Annual exceeding probabilities for ALS design check}:q=10^{-4}$$
 
 In order to deliver proper estimates for these quantities, we have to add up exceeding probabilities from all possible sea states. We need to establish the *long-term distribution of the responses*. 
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >Exceedance probability: the probability that a certain value will be exceeded;
 >
 >Return period: also known as a recurrence interval, is an average time between events to occur.
@@ -40,13 +42,15 @@ Practical methods for extreme load effects include but does not limit to
 ### <span style="color:rgb(255, 192, 0)">Full Long-term Response Analysis</span>
 Denote the wave load effect as $X(t)$. We assume the wave sequences of **3-hour stationary** conditions, expressed with environmental conditions $Hs$ and $Tp$. 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >How shall we establish long-term distributions of the responses? (We have to add up exceedance probabilities from all possible sea state)
 
 The environmental distribution can be established with a scatter diagram using hindcast data.
  
 Example scatter diagram:
-![[ScatterDiagram.png]]
+![](Figs/ScatterDiagram.png)
 
 The **long-term distribution of the 3-hour maximum** responses for all sea states is given as:
 $$F_{X\;3hr\;max} = \int_h \int_t F_{X\;3hr\;max|Hs,Tp}(x|h,t) \;f_{Hs,Tp}(h,t) \;dtdh$$
@@ -62,7 +66,9 @@ $$F_{X\;3hr\;max, Hs, Tp}(x,h,t) = F_{X\;3hr\;max}(x(h,t)) = \int_h \int_t F_{X\
 
 The long-term extremes can be found by solving
 $$1-F_{X\;3hr\;max}(\hat x_q(h,t)) = \frac{q}{2920}$$
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >Since we need to develop the long-term distribution $F_{X\;3hr\;max}(x(h,t))$
 >1) Short-term (3 hour) statistics for linear waves (linear responses) for given $Hs$ and $Tp$.
 >2) Long-term joint distribution of $Hs$ and $Tp$. 

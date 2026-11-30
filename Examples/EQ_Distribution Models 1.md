@@ -7,11 +7,15 @@ The Poisson distribution denotes the number of event happens within a time inter
 The Poisson distribution can be developed as 
 $$P(X=k; \lambda) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >5 is the annual average number of ship collision accident near a harbor location. What is the probability of exceeding 10 such events per year?
 >
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >5 is the annual average number of ship collision maritime accident  close to a harbor location. And we set the Poisson distribution as
 >
 >$$P(X=k) = \frac{5^k e^{-5}}{k!}$$
@@ -23,10 +27,14 @@ $$P(X=k; \lambda) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >For the maritime accident such as ship collision close to a harbor location, a 100-year returned ship collapse event can be deemed as a very severe asset loss event. (i) What is the probability of no such 100-year returned event ==per year==? (ii) What is the probability of having at least once that kind of 100-year event in a year? (iii) What is the probability of having that kind of 100-year event in 3-hour duration?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >For a 100-year returned event, 0.01 is the  average number ship collapse accident per year. And we set the Poisson distribution as
 >
 >$$P(X_{100y}=k \;\text{per year}) = \frac{0.01^k e^{-0.01}}{k!}$$
@@ -49,7 +57,9 @@ $$P(X=k; \lambda) = \frac{\lambda^k e^{-\lambda}}{k!}$$
 
 
 
->[!Question] (optional)
+> [!NOTE]
+> **Question (optional)**
+>
 >Consider the likelihood of a 10000-year returned event $X_{10000y}$ happened in 3 hours? And for 1-hour duration?
 
 
@@ -66,14 +76,18 @@ For a standard Gaussian distribution $Z=\frac{X-\mu}{\sigma}$
 $$f_Z(z)  = \frac{1}{1\cdot \sqrt{2 \pi}} exp\{-\frac{1}{2}(\frac{z}{1})^2\}$$
 The lookup table for the standard Gaussian distribution can be found as
 
-![[StandardGuassianTable.png]]
+![](../03_Random%20variables%20and%20probability/Figs/StandardGuassianTable.png)
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 > We have the dynamic roll motions for a floating vessel in [deg] under a given sea state follows a Gaussian distribution.
 > The mean of the roll motions is 0.4 [deg] and the standard deviation is 0.5[deg]. Now we need to find out the probability that the roll motion exceeds 5 [deg]. Is the chance of exceeding 5 [deg] larger or smaller than 0.001?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >We are going to find out 
 >$$ P(X>5) = P(\frac{Z-0.4}{0.5} >5)$$
 >if we transform the Normal distribution in $X$ space to the standard Normal distribution in $Z$ space.

@@ -1,5 +1,7 @@
 
->[!Learning objective]
+> [!NOTE]
+> **Learning objective**
+>
 >(i) Write the second-order matrix equation of a linear multi-DoF system, and assemble $\mathbf{M}$, $\mathbf{C}$ and $\mathbf{K}$ from a mass--spring--damper chain.
 >(ii) Find the natural frequencies of an undamped multi-DoF system from the generalized eigenvalue problem.
 >(iii) Derive the transfer-function matrix and use it for frequency-domain response.
@@ -11,7 +13,7 @@ The single-DoF oscillator in [[Modeling single-DoF Linear System]] is the buildi
 
 A marine vessel oscillating in six rigid-body DoFs is shown below.
 
-![[ship6dof.png]]
+![](Figs/ship6dof.png)
 
 The linear assumption is the same as in the single-DoF case: the objective is a linear second-order inhomogeneous system. Such a system has a closed-form frequency-domain solution, which is the basis of RAO analysis and spectral response calculation.
 
@@ -19,7 +21,9 @@ The linear assumption is the same as in the single-DoF case: the objective is a 
 ---
 # **1. From scalars to matrices**
 
->[!Summary]
+> [!IMPORTANT]
+> **Summary**
+>
 >A linear mechanical system with $n$ degrees of freedom is described by
 >$$\mathbf{M}\ddot{\mathbf{x}}(t)+\mathbf{C}\dot{\mathbf{x}}(t)+\mathbf{K}\mathbf{x}(t)=\mathbf{f}(t).$$
 >Superposition still holds: a scaled input produces a likewise scaled output, and the response to a sum of inputs is the sum of the individual responses.
@@ -43,7 +47,7 @@ The remainder of this note shows how these matrices are assembled from a concret
 ### <span style="color:rgb(255, 192, 0)">System description</span>
 
 Consider two masses connected to each other and to fixed walls by linear springs and viscous dampers:
-![[example_2DoF.png]]
+![](Figs/example_2DoF.png)
 
 - Masses $m_1$, $m_2$ move horizontally with displacements $x_1(t)$, $x_2(t)$ measured from the static equilibrium.
 - Spring $k_1$ and damper $c_1$ connect $m_1$ to the left wall.
@@ -108,10 +112,14 @@ $$\mathbf{x}=\begin{bmatrix}x_1\\ x_2\end{bmatrix},\qquad
 \ddot{\mathbf{x}}=\begin{bmatrix}\ddot{x}_1\\ \ddot{x}_2\end{bmatrix},\qquad
 \mathbf{f}=\begin{bmatrix}f_1\\ f_2\end{bmatrix}.$$
 
->[!Note] Why the off-diagonal terms are negative
+> [!NOTE]
+> **Why the off-diagonal terms are negative**
+>
 >A positive displacement of $m_2$ *reduces* the stretch of spring $k_2$, so the force on $m_1$ from $k_2$ is $-k_2(x_1-x_2)$. The same coupling appears in the damping matrix. Action--reaction then forces $\mathbf{K}$ and $\mathbf{C}$ to be symmetric: $K_{12}=K_{21}=-k_2$ and $C_{12}=C_{21}=-c_2$.
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >Typical properties of a well-posed linear oscillator:
 >- $\mathbf{M}$ is symmetric and positive definite (here it is diagonal).
 >- $\mathbf{K}$ is symmetric. If both end springs are present, $\mathbf{K}$ is also positive definite.
@@ -138,10 +146,14 @@ Expanding the determinant gives a quadratic in $\omega_n^2$, with two positive r
 
 In the first mode the two masses typically move in phase; in the second mode they typically move out of phase. A 2-DoF system therefore has **two** natural frequencies, not one.
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >If the right-hand wall spring and damper are removed ($k_3=c_3=0$), is $\mathbf{K}$ still positive definite? What rigid-body motion appears?
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >At $\omega=0$, what does the dual-oscillator equation reduce to? Compare with the linear static problem $\mathbf{K}\mathbf{x}=\mathbf{f}$ in [[Introduction to Static and Dynamic Analysis]].
 
 
@@ -149,7 +161,7 @@ In the first mode the two masses typically move in phase; in the second mode the
 # **3. Three-DoF and $n$-DoF chains**
 
 The same bookkeeping extends immediately. For three masses,
-![[example_3DoF.png]]
+![](Figs/example_3DoF.png)
 Newton's law on each mass yields
 $$
 \begin{aligned}
@@ -219,7 +231,9 @@ An undamped $n$-DoF system has $n$ natural frequencies, obtained from
 $$\det\bigl(\mathbf{K}-\omega_n^2\mathbf{M}\bigr)=0.$$
 There are $n$ mode shapes $\boldsymbol{\phi}^{(1)},\ldots,\boldsymbol{\phi}^{(n)}$.
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >The same assembly idea appears later in the finite-element method: local spring (element) stiffnesses are added into a global matrix, and coupling lives on the off-diagonal entries. See [[Fundamentals for finite element method]] and [[Finite Element Method General]].
 
 <span style="color:rgb(112, 48, 160)">Special cases</span>
@@ -293,7 +307,9 @@ $$|H_{jk}(i\omega)|=\sqrt{\Re\{H_{jk}\}^2+\Im\{H_{jk}\}^2},\qquad
 \phi_{jk}(\omega)=\arg\bigl(H_{jk}(i\omega)\bigr).$$
 Peaks of $|\mathbf{H}(i\omega)|$ occur near the damped natural frequencies. Light damping produces sharp resonant peaks; larger damping lowers and widens them, exactly as the DAF curves do in the single-DoF case.
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >$\mathbf{H}(i\omega)$ is in general a full matrix even when $\mathbf{M}$, $\mathbf{C}$ and $\mathbf{K}$ are sparse. Inverting $\mathbf{Z}$ fills in the coupling: a force applied at one mass produces motion at every mass.
 
 ### <span style="color:rgb(255, 192, 0)">State-space form (optional view)</span>
@@ -360,7 +376,9 @@ and the system matrices are
 - $\mathbf{B}(\omega)\in\mathbb{R}^{N_d\times N_d}$ --- frequency-dependent radiation (potential) damping matrix,
 - $\mathbf{C}\in\mathbb{R}^{N_d\times N_d}$ --- linear restoring matrix (hydrostatics, and linearized mooring if included).
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >$\mathbf{A}(\omega)$ and $\mathbf{B}(\omega)$ are **real** matrices that depend on the *real* frequency $\omega$. They are not written $\mathbf{A}(i\omega)$ or $\mathbf{B}(i\omega)$. The motion $\boldsymbol{\eta}(i\omega)$ and the load $\mathbf{f}_{\mathrm{exc}}(i\omega)$ are complex because they carry amplitude and phase. Compared with the mechanical oscillator, the effective mass $\mathbf{M}_{rb}+\mathbf{A}(\omega)$ and the damping $\mathbf{B}(\omega)$ change with $\omega$; that is the hydrodynamic memory effect.
 
 Radiation loads from linear potential theory are exactly
@@ -404,7 +422,9 @@ $$
 \mathbf{A}(\omega)=\mathbf{A}_{\infty}-\frac{1}{\omega}\int_{0}^{\infty}\mathbf{k}(t)\sin(\omega t)\,dt.
 $$
 
->[!Extension]
+> [!NOTE]
+> **Extension**
+>
 >The convolution $\int\mathbf{k}(t-\tau)\dot{\boldsymbol{\eta}}(\tau)\,d\tau$ is the reason a constant-coefficient ODE is not strictly valid for radiation. For time-domain simulation the kernel is often approximated by a linear state-space model (additional fluid-memory states). Frequency-domain RAO analysis avoids this by keeping $\mathbf{A}(\omega)$ and $\mathbf{B}(\omega)$ explicitly.
 
 ### <span style="color:rgb(255, 192, 0)">RAO in the frequency domain</span>
@@ -445,13 +465,19 @@ $$
 =\frac{|\eta_j(i\omega)|}{|\zeta(i\omega)|}.
 $$
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >In the single-DoF mechanical problem, $H(i\omega)$ maps force to displacement. In marine dynamics the name RAO is reserved for the map from **wave elevation** to **motion**. The two are related by $\mathbf{H}(i\omega)=\mathbf{H}_{f}(i\omega)\mathbf{G}(\omega)$. Never invert only the dynamic stiffness and call that matrix the RAO.
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >For which DoFs would you expect a hydrostatic restoring term in $\mathbf{C}$? For which DoFs must mooring (or DP) supply the restoring if a unique static equilibrium is required?
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Why can heave and pitch RAOs show two resonant peaks even though each is “one” motion? (Hint: look at the off-diagonal entries of $\mathbf{A}$, $\mathbf{B}$ and $\mathbf{C}$.)
 
 
@@ -499,7 +525,9 @@ S_{\eta_j\eta_k}(\omega)=H_j(i\omega)\,H_k^{*}(i\omega)\,S_{\zeta\zeta}(\omega)
 $$
 are the **cross-spectra** between DoFs $j$ and $k$. They are needed if a derived quantity (relative motion, bending moment, mooring tension) is a linear combination of several DoFs.
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >For a **scalar** (single-DoF) transfer function one writes
 >$$S_{\eta\eta}(\omega)=|H(i\omega)|^2 S_{\zeta\zeta}(\omega).$$
 >For a **vector** of DoFs the same rule applies *component-wise* to each RAO, or in one stroke as the outer product $\mathbf{H}S_{\zeta\zeta}\mathbf{H}^{H}$. Do not replace $\mathbf{H}$ by a matrix 2-norm and collapse six motions into one spectrum.

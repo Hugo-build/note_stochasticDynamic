@@ -43,7 +43,9 @@ S_{\eta_j\eta_k}(\omega)=H_j(i\omega)\,H_k^{*}(i\omega)\,S_{\zeta\zeta}(\omega)
 $$
 are the **cross-spectra** between DoFs $j$ and $k$. They are needed if a derived quantity (relative motion, bending moment, mooring tension) is a linear combination of several DoFs.
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >For a **scalar** (single-DoF) transfer function one writes
 >$$S_{\eta\eta}(\omega)=|H(i\omega)|^2 S_{\zeta\zeta}(\omega).$$
 >For a **vector** of DoFs the same rule applies *component-wise* to each RAO, or in one stroke as the outer product $\mathbf{H}S_{\zeta\zeta}\mathbf{H}^{H}$. Do not replace $\mathbf{H}$ by a matrix 2-norm and collapse six motions into one spectrum.

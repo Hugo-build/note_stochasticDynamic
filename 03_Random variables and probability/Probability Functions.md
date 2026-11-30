@@ -87,7 +87,9 @@ $$
 
 For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > All cumulants of a Poisson variable are equal to $\lambda$. The first four moment summaries are therefore
 >
 > $$E[X] = \lambda, \qquad \operatorname{Var}[X] = \lambda$$
@@ -98,7 +100,9 @@ For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 >
 > The probability generating function is $E[t^X] = \exp(\lambda(t-1))$.
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 > On a particular river, overflow floods occur once every 100 years on average. Calculate the probability of $k = 0, 1, 2, 3, 4, 5$ or $6$ overflow floods in a 100-year interval, assuming the Poisson model is appropriate.
 >
 > The interval is 100 years, and one overflow flood per 100 years on average means $\lambda = 1$.
@@ -113,7 +117,9 @@ For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 >
 > Most 100-year intervals contain no flood or one flood. The probability of three or more is about $0.080$.
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 > $H_{1y}$ represents the wave height that occurs once every year on average.
 > $$P(0 \;\textrm{events of}\; H_{1y} \;\textrm{in 1 year}) = e^{-1} \approx 0.3679; \;\; (\lambda = 1,\; k=0)$$
 >
@@ -125,7 +131,9 @@ For a rare event, $\lambda$ is small and $1 - e^{-\lambda} \approx \lambda$.
 > $$P(0 \;\textrm{events of}\; H_{100y} \;\textrm{in 1 year}) = e^{-0.01} \approx 0.9900; \;\; \left(\lambda = \frac{1}{100},\; k=0\right)$$
 > $$P(\textrm{at least one } H_{100y} \textrm{ in 1 year}) = 1 - e^{-0.01} \approx 0.00995 \approx 0.01$$
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >- The annual probability of the 1-year wave is $1 - e^{-1} \approx 0.63$.
 >- The annual probability of the 10-year wave is $1 - e^{-0.1} \approx 0.095$, often rounded to $0.1$ in design checks.
 >- The annual probability of the 100-year wave is $1 - e^{-0.01} \approx 0.01$.
@@ -152,13 +160,17 @@ with $b > a$. The two parameters are the endpoints. Their average fixes the mean
 
 This model is the distribution of a probability $U = F_X(X)$ when $F_X$ is the true cumulative distribution function of a continuous variable. Drawing $U$ from $\mathrm{Uniform}(0,1)$ and setting $X = F_X^{-1}(U)$ is the basic step of the Monte Carlo method used later in the course.
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 > Derive the following quantities before reading the properties box.
 > - Cumulative distribution function $F_X(x)$
 > - Expected value $E[X]$
 > - Variance $\operatorname{Var}[X]$
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > Integrating the density from the left endpoint gives
 > $$
 > F_X(x) =
@@ -208,7 +220,9 @@ $$
 
 The time already waited gives no information about the remaining wait.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > The raw moments are
 > $$E[X^n] = n!\,\lambda^n, \qquad n = 1, 2, 3, \ldots$$
 >
@@ -230,8 +244,8 @@ The normal distribution, also called the Gaussian distribution, is the reference
 
 Examples of the density and the cumulative distribution function:
 
-![[PDFex_Gaussian.png]]
-![[CDFex_gaussian.png]]
+![](Figs/PDFex_Gaussian.png)
+![](Figs/CDFex_gaussian.png)
 
 The density on $-\infty < x < \infty$ is
 
@@ -250,7 +264,9 @@ $$
 
 Numerical values of $\Phi$ are read from a standard normal table or from a software function.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > For $X \sim N(\mu, \sigma^2)$,
 > $$E[X] = \mu, \qquad \operatorname{Var}[X] = \sigma^2$$
 > $$\gamma_1 = 0, \qquad \gamma_2 = 3$$
@@ -306,7 +322,9 @@ $$
 E[Y] = \exp\left(\mu_Z + \tfrac{1}{2}\sigma_Z^2\right)
 $$
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > The raw moments have the closed form
 > $$E[Y^n] = \exp\left(n\mu_Z + \tfrac{1}{2} n^2 \sigma_Z^2\right)$$
 >
@@ -333,7 +351,9 @@ $$
 = \ln\left(1 + \delta_Y^2\right)
 $$
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 > In the joint environmental model of [[Random Variables#Two independent distribution]], $T_p$ given $H_s$ is lognormal, with $\mu_Z$ and $\sigma_Z$ written as functions of $H_s$. The marginal distribution of the mean wind speed $U_w$ in that same model is a two-parameter Weibull distribution, treated below.
 
 
@@ -364,7 +384,9 @@ $$
 
 The two parameterizations describe the same family. Matching the exponents gives $s = \sigma_Z\sqrt{2}$.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > With the crest parameterization,
 > $$E[C] = \sigma_Z \sqrt{\frac{\pi}{2}} \approx 1.253\,\sigma_Z$$
 > $$\operatorname{Var}[C] = \sigma_Z^2 \frac{4-\pi}{2} \approx 0.429\,\sigma_Z^2$$
@@ -380,7 +402,9 @@ The two parameterizations describe the same family. Matching the exponents gives
 > The coefficient of variation is $\sqrt{(4-\pi)/\pi} \approx 0.523$. The quantile of crest height at non-exceedance probability $p$ is
 > $$c_p = \sigma_Z \sqrt{-2\ln(1-p)}$$
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 > The Rayleigh distribution is the two-parameter Weibull distribution with shape $k = 2$ and scale $\lambda = s = \sigma_Z\sqrt{2}$. Its raw moments can therefore be computed from the Weibull formula $E[C^n] = (\sigma_Z\sqrt{2})^n \Gamma(1 + n/2)$.
 
 
@@ -391,9 +415,9 @@ The two parameterizations describe the same family. Matching the exponents gives
 
 The Gumbel distribution is the distribution of the largest value in a large sample, when the parent distribution has a light, unbounded upper tail of exponential type. Annual maxima of $H_s$, and the largest crest in a 3-hour sea state, are often fitted by a Gumbel model. It is the member $\xi = 0$ of the generalized extreme value distribution introduced later.
 
-![[PDFex_Gumbel.png]]
+![](Figs/PDFex_Gumbel.png)
 
-![[CDFex_Gumbel.png]]
+![](Figs/CDFex_Gumbel.png)
 
 For the maximum, the cumulative distribution function and the density on $-\infty < x < \infty$ are
 
@@ -417,7 +441,9 @@ $$
 
 For an annual-maximum model, the $T$-year return level is this quantile at $p = 1 - 1/T$. The 1-year level of an annual-maximum distribution corresponds to $p = 1 - e^{-1} \approx 0.632$, which is the same $0.63$ obtained from the Poisson argument above, and at that level $x_{0.632} = \mu$.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > Let $\gamma_E \approx 0.57721566$ be the Euler–Mascheroni constant, and let $\zeta(3) \approx 1.2020569$ be the Riemann zeta value at $3$. Then
 >
 > $$E[X] = \mu + \gamma_E\,\beta \approx \mu + 0.57722\,\beta$$
@@ -441,7 +467,9 @@ $$
 
 The variance and the kurtosis are unchanged. The mean becomes $\mu - \gamma_E\beta$, and the skewness changes sign to $\gamma_1 \approx -1.13955$. The transformation exercises in the assignments ask for the relation between the maximum form and the minimum form.
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 > The Gumbel model is appropriate for maxima of a variable whose upper tail is of exponential type, such as a normal, a lognormal or an exponential parent. If the parent tail is heavier or lighter, the shape parameter of the GEV distribution below is the quantity that records that difference. The two-parameter and three-parameter Weibull models describe the long-term distribution of $H_s$ or of wind speed. The Gumbel and GEV models describe the maximum of a sample.
 
 
@@ -462,9 +490,9 @@ $$
 F_X(x;\, k, \lambda) = 1 - \exp\left\{-\left(\frac{x}{\lambda}\right)^k\right\}
 $$
 
-![[PDFex_weibull2.png]]
+![](Figs/PDFex_weibull2.png)
 
-![[CDFex_weibull2.png]]
+![](Figs/CDFex_weibull2.png)
 
 $k > 0$ is the shape parameter and $\lambda > 0$ is the scale parameter. The scale $\lambda$ is the $1 - e^{-1} \approx 0.632$ quantile: $F_X(\lambda) = 1 - e^{-1}$. The shape controls the skewness and the weight of the right tail.
 
@@ -480,7 +508,9 @@ $$
 x_p = \lambda \left[-\ln(1-p)\right]^{1/k}
 $$
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > The raw moments are
 > $$E[X^n] = \lambda^n \,\Gamma\!\left(1 + \frac{n}{k}\right), \qquad n > -k$$
 >
@@ -495,7 +525,9 @@ $$
 >
 > Method of moments uses this fact in two steps. The sample coefficient of variation determines $k$, because $\delta_X$ is a function of $k$ alone. The sample mean then determines the scale through $\lambda = E[X] / \Gamma(1 + 1/k)$.
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 > The inference notes and the assignments write the same cumulative distribution function as
 > $$F_X(x) = 1 - \exp\left\{-\left(\frac{x}{\alpha}\right)^{\beta}\right\}, \qquad x \ge 0$$
 > with scale $\alpha$ and shape $\beta$. That is this model with $\lambda = \alpha$ and $k = \beta$. The moment equations used to fit $H_s$,
@@ -505,7 +537,9 @@ $$
 >
 > In the joint wind–wave model, the symbols are swapped relative to that writing: $\alpha_u$ is the shape and $\beta_u$ is the scale of $U_w$. Read the exponent to see which symbol is the shape. The shape is the power on $(x/\mathrm{scale})$.
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 > A two-parameter Weibull fit of sector $H_s$ with scale $\alpha = 3.23\,\mathrm{m}$ and shape $\beta = 1.75$ has
 > $$\Gamma(1 + 1/1.75) = \Gamma(1.5714) \approx 0.8906$$
 > $$E[H_s] = 3.23 \times 0.8906 \approx 2.88\,\mathrm{m}$$
@@ -537,7 +571,9 @@ $$
 x_p = \varepsilon + \lambda\left[-\ln(1-p)\right]^{1/k}
 $$
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > $X - \varepsilon$ is a two-parameter Weibull variable with the same $k$ and $\lambda$. The raw moments about the threshold are therefore
 > $$E[(X-\varepsilon)^n] = \lambda^n \,\Gamma\!\left(1 + \frac{n}{k}\right)$$
 >
@@ -552,7 +588,9 @@ $$
 > 3. Match the sample mean and solve for the location,
 > $$\varepsilon = E[X] - \lambda\,\Gamma\!\left(1+\frac{1}{k}\right)$$
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 > The fitted location has to lie at or below every observation used in the fit. An observation smaller than $\varepsilon$ has probability zero under the fitted model, so that fit has to be rejected or the location has to be constrained to the smallest observation.
 >
 > For $H_s$ and wind speed the solved $\varepsilon$ is sometimes negative. The formula still defines a valid distribution on $[\varepsilon, \infty)$. Before the model is used for a physical variable, compute $F_X(0)$. A negligible probability below zero means the negative part of the support does not affect design values. The upper quantiles, which control the extreme $H_s$, are sensitive to $k$ and $\lambda$ and move when $\varepsilon$ is freed. Comparing the two-parameter and three-parameter quantiles at the same return period is the check asked for when both models are fitted to the same $H_s$ sample.
@@ -617,7 +655,9 @@ $$
 
 As $\xi \to 0$, the power form converges to the Gumbel form. A $T$-year return level from an annual-maximum fit is $x_p$ at $p = 1 - 1/T$.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > Write $g_k = \Gamma(1 - k\xi)$. The mean exists for $\xi < 1$, the variance for $\xi < 1/2$, the skewness for $\xi < 1/3$ and the kurtosis for $\xi < 1/4$. For $\xi \ne 0$,
 >
 > $$E[X] = \mu + \beta\,\frac{g_1 - 1}{\xi}$$
@@ -698,7 +738,9 @@ Two classical distributions are exact members.
 
 A symmetric GLD with $\lambda_3 = \lambda_4 \approx 0.1349$ is very close to a normal distribution. Other choices of $(\lambda_3, \lambda_4)$ approximate exponential, lognormal, Weibull and Gumbel shapes closely enough for fitting, which is the practical use of the family.
 
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 > The moment of order $r$ is finite when $\lambda_3 > -1/r$ and $\lambda_4 > -1/r$. In particular the mean requires both shape parameters to exceed $-1$, the variance requires them to exceed $-1/2$, the skewness requires them to exceed $-1/3$, and the kurtosis requires them to exceed $-1/4$. A tail can be heavy enough that the variance is finite and the kurtosis is infinite. Four-moment fitting is then unavailable, and that itself is information about the tail.
 >
 > For $\lambda_3 > -1$, $\lambda_4 > -1$ and both shapes nonzero,
@@ -721,7 +763,9 @@ A symmetric GLD with $\lambda_3 = \lambda_4 \approx 0.1349$ is very close to a n
 >
 > The third and fourth central moments are finite combinations of beta functions of the same kind. They depend on $(\lambda_3, \lambda_4)$ only. Location and scale are then recovered from the mean and the variance, exactly as $\varepsilon$ and $\lambda$ are recovered for the three-parameter Weibull distribution after the shape has been fixed. The explicit third- and fourth-moment formulas are long; in calculation they are evaluated by expanding $E[(Q(U) - E[X])^n]$ with $U$ uniform on $(0,1)$.
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 > The GLD is an empirical model. The parameters $\lambda_3$ and $\lambda_4$ describe the measured shape; they are not derived from an event-counting argument or from a narrow-banded Gaussian sea. A fit is useful when the sample skewness and kurtosis fall outside the curves that Weibull, lognormal or Gumbel can reach, and when the support type (one bounded end, two bounded ends, or neither) is part of what the data require.
 >
 > Matching the first four moments produces a nonlinear system in $(\lambda_3, \lambda_4)$. Solutions are found numerically. Some moment combinations correspond to more than one parameter pair, and some moment combinations correspond to none, because the region of $(\gamma_1, \gamma_2)$ that the GLD can reach is bounded. A fitted pair has to be checked against the moment-existence limits above and against the intended support.

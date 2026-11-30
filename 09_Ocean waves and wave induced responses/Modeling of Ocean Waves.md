@@ -4,14 +4,16 @@
 1) Learn about the physics behind the modeling of waves.
 2) Lean about modeling wave from a given spectrum.
 
-![[Example_irregWave.jpeg|500]]
+![|500](Figs/Example_irregWave.jpeg)
 
 ---
 # **1. Introduction to linear wave theory**
 
 ### Linear potential flow theory
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >We use bold highlighting to denote variable as a vector, such as $\mathbf{V}$, or alternatively we can use a  "$\;\vec{}\;$"  mark to decorate a letter to note a vector, such as $\vec{V}$
 >
 >The Laplace operator $\nabla$, which is in a vector form. In a 3 dimensional vector space  $\mathbb{R}^3$(with an $Oxyz$ cardinal coordinate). 
@@ -57,7 +59,7 @@ And the pressure field follows a ==Bernoulli's equation== with the assumption of
 $$\frac{\partial \phi}{\partial t} + \frac{P}{\rho} + gz = 0$$
 
 
-![[potentialWave.png|600]]
+![|600](Figs/potentialWave.png)
 
 We have the **boundary conditions** with linear assumptions as:
 
@@ -78,17 +80,19 @@ $$\lim_{r \to \infty} \begin{pmatrix} u \\ v \\ w \end{pmatrix} = \begin{pmatrix
 
 ### Wave modeling
 
->[!Quote]
+> [!NOTE]
+> **Quote**
+>
 >Can also check https://en.wikipedia.org/wiki/Dispersion_(water_waves)
 
 With an $Oxyz$ cardinal coordinate, a linear surface wave function in 1D can be noted as
 $$\zeta(x,t) = \zeta_a sin(\omega t -kx+\epsilon)$$
 This is the production after solving Laplace's equation analytically.
 An illustration of such a sine wave is 
-![[SinWaveDraw.png|400]]
+![|400](Figs/SinWaveDraw.png)
 
 The wave propagate in the positive $x$ direction. 
-![[wavePropgate.png|250]]
+![|250](Figs/wavePropgate.png)
 
 In the equation, 
 
@@ -119,7 +123,7 @@ $$\omega^2 = ghk^2$$
 We monitor at a fixed position, which is defined as $(0,0,0)$ in  an $Oxyz$ cardinal coordinate.
 
 1. A regular wave can be represented as $$\zeta(t) = \zeta_0 sin(\omega t +\epsilon)$$
-![[Ex_lregWave2IrregWave.png]]
+![](Figs/Ex_lregWave2IrregWave.png)
 
 .
 2. An irregular wave is a ==sum of multiple== regular waves: 
@@ -127,10 +131,12 @@ $$\zeta(t) = \sum_{i=1}^{\infty} \zeta_{ai} \;sin(\omega_i t +\epsilon_i)$$
 
 Each regular wave component can be found from the wave spectrum. And We superpose them linearly to produce the irregular waves. 
 
-![[spectrum2real.png|600]]
+![|600](Figs/spectrum2real.png)
 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >The wave spectrum is a power spectrum, describing the energy distribution against corresponding frequencies. 
 >
 >Under linear assumptions, regular waves of different frequencies are superposed to form the irregular wave field. 
@@ -161,7 +167,9 @@ This means that each frequency-corresponded component  in the spectrum equals to
 $$d\sigma_X^2  = \frac{1}{2}d \zeta_a^2$$
 $$2S_{XX}(\omega) d\omega = d \zeta_a^2$$
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Since we need a spectrum to get the numerical wave field, how is a wave spectrum defined? What kinds of spectrum do we have?
 
 
@@ -169,12 +177,14 @@ $$2S_{XX}(\omega) d\omega = d \zeta_a^2$$
 # **3. Wave spectrum**
 
 
->[!Important]
-An example spectrum
-![[exSpec.png|300]]
-**Significant wave height:**
-$H_s$ or $H_{1/3}$ [m] 
-(defined as mean of the 1/3 highest waves), $H_s = 4\sqrt{m_{Z,0}}$	
+> [!IMPORTANT]
+> **Important**
+>
+> An example spectrum
+> ![|300](Figs/exSpec.png)
+> **Significant wave height:**
+> $H_s$ or $H_{1/3}$ [m] 
+> (defined as mean of the 1/3 highest waves), $H_s = 4\sqrt{m_{Z,0}}$	
 >
 **Spectral peak period:** 
 $T_p$  [s]	
@@ -234,8 +244,8 @@ S = alpha*Hs^2*Tp^(-4)*f.^(-5).*exp(-5/4*(f*Tp).^(-4)).*gamma.^A;
 
 | Wave type                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
 | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| An example of typical wind seas<br><br>![[WindWaveEx.jpg\|300]]<br><br><br>(is a [surface wave](https://en.wikipedia.org/wiki/Surface_wave "Surface wave") that occurs on the [free surface](https://en.wikipedia.org/wiki/Free_surface "Free surface") of [bodies of water](https://en.wikipedia.org/wiki/Body_of_water "Body of water") as a result of the [wind](https://en.wikipedia.org/wiki/Wind "Wind") blowing over the water's surface.<br><br>Wind waves have a certain amount of [randomness](https://en.wikipedia.org/wiki/Randomness "Randomness"): subsequent waves differ in height, duration, and shape with limited predictability. They can be described as a [stochastic process](https://en.wikipedia.org/wiki/Stochastic_process "Stochastic process"), in combination with the physics governing their generation, growth, propagation, and decay – as well as governing the interdependence between flow quantities such as the [water surface](https://en.wikipedia.org/wiki/Free_surface "Free surface") movements, [flow velocities](https://en.wikipedia.org/wiki/Flow_velocity "Flow velocity"), and water [pressure](https://en.wikipedia.org/wiki/Pressure "Pressure"). The key [statistics](https://en.wikipedia.org/wiki/Statistic "Statistic") of wind waves (both seas and swells) in evolving [sea states](https://en.wikipedia.org/wiki/Sea_state "Sea state") can be predicted with [wind wave models](https://en.wikipedia.org/wiki/Wind_wave_model "Wind wave model").) |
-| <br>A example of typical swell seas<br><br>![[SwellWaveEx.jpg\|300]]<br><br><br>(is a series of [mechanical waves](https://en.wikipedia.org/wiki/Mechanical_waves "Mechanical waves") that propagate along the interface between water and air under the predominating influence of gravity, and thus are often referred to as [surface gravity waves](https://en.wikipedia.org/wiki/Gravity_wave "Gravity wave"))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| An example of typical wind seas<br><br>![\|300](Figs/WindWaveEx.jpg)<br><br><br>(is a [surface wave](https://en.wikipedia.org/wiki/Surface_wave "Surface wave") that occurs on the [free surface](https://en.wikipedia.org/wiki/Free_surface "Free surface") of [bodies of water](https://en.wikipedia.org/wiki/Body_of_water "Body of water") as a result of the [wind](https://en.wikipedia.org/wiki/Wind "Wind") blowing over the water's surface.<br><br>Wind waves have a certain amount of [randomness](https://en.wikipedia.org/wiki/Randomness "Randomness"): subsequent waves differ in height, duration, and shape with limited predictability. They can be described as a [stochastic process](https://en.wikipedia.org/wiki/Stochastic_process "Stochastic process"), in combination with the physics governing their generation, growth, propagation, and decay – as well as governing the interdependence between flow quantities such as the [water surface](https://en.wikipedia.org/wiki/Free_surface "Free surface") movements, [flow velocities](https://en.wikipedia.org/wiki/Flow_velocity "Flow velocity"), and water [pressure](https://en.wikipedia.org/wiki/Pressure "Pressure"). The key [statistics](https://en.wikipedia.org/wiki/Statistic "Statistic") of wind waves (both seas and swells) in evolving [sea states](https://en.wikipedia.org/wiki/Sea_state "Sea state") can be predicted with [wind wave models](https://en.wikipedia.org/wiki/Wind_wave_model "Wind wave model").) |
+| <br>A example of typical swell seas<br><br>![\|300](Figs/SwellWaveEx.jpg)<br><br><br>(is a series of [mechanical waves](https://en.wikipedia.org/wiki/Mechanical_waves "Mechanical waves") that propagate along the interface between water and air under the predominating influence of gravity, and thus are often referred to as [surface gravity waves](https://en.wikipedia.org/wiki/Gravity_wave "Gravity wave"))                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
 
 
 In oceanography, a wave spectrum is a mathematical representation of the distribution of energy among various frequencies or wavelengths in an ocean surface. Different types of waves have distinct spectral characteristics.
@@ -249,7 +259,9 @@ In oceanography, a wave spectrum is a mathematical representation of the distrib
 ### <span style="color:rgb(112, 48, 160)">Common Ocean Wave Spectrum Formulas</span>
 
 
->[!Important] Notes on Usage
+> [!IMPORTANT]
+> **Notes on Usage**
+>
 >- All spectra are typically expressed in terms of $m^2/Hz$ or $m^2/rad$
 >- Choice of spectrum depends on:
 >	- Sea state (developing/fully developed)
@@ -358,7 +370,9 @@ $$T_s = T_f\left(1.2 + 0.2\sqrt{T_p/T_f}\right)$$
 
 The spectral parameters ($A_i, B_i, γ_i, σ_i$) are determined through empirical relationships based on the significant wave height $H_s$ and peak period $T_p$.
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >Additional Note on Torsethaugen Spectrum:
 >- Particularly suitable for Norwegian waters and similar environments
 >- Effective for describing mixed sea states with both wind-sea and swell
@@ -387,7 +401,7 @@ And we have the wave amplitude $\vec{\zeta_a}\in \mathbb{R}^{1\times N}$.
 $$\vec{\zeta_a} = \sqrt{2\vec{S(\omega)}d\omega}$$
 
 
-![[divide_spectrum.png|600]]
+![|600](Figs/divide_spectrum.png)
 
 we can form the wave elevation of the irregular wave as a superposition of regular waves in different frequencies.
 
@@ -490,4 +504,4 @@ end
 
 The following graph demonstrates how the surface wave evolves against time, within a window of observation $[0m,100 m]$. 
 
-![[Example_waveEvolving.png]]
+![](Figs/Example_waveEvolving.png)

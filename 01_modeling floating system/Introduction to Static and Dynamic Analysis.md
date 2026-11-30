@@ -1,5 +1,7 @@
 
->[!Learning objective]
+> [!NOTE]
+> **Learning objective**
+>
 >(i) Knowing the differences between static and dynamic analysis;
 >(ii) Awared of the differences between linear and nonlinear problem.
 
@@ -87,17 +89,19 @@ $$\mathbf{x}(\omega_j) = \Re\{\mathbf{x}_{a,j} e^{i(\omega_j t + \phi_{j} + \the
 where $\phi_{j}$ is the phase angle difference, $x_a$ is the amplitude of the displacement.
 Then, after using Fourier transform, we get the frequency-domain representation as
 $$\left[ -\omega^2 \mathbf{M}_g + i\omega \mathbf{C}_g + \mathbf{K}_g \right] \mathbf{x}(\omega) = \mathbf{f}_{\mathrm{ext}}(\omega).$$
->[!Extension]
-Upon this equation, the equations of motion for offshore floating systems should incorporate the hydrodynamic load effects. In conventional linear potential-flow-based marine dynamics, the structural inertia is supplemented by frequency-dependent hydrodynamic added mass, and the linear damping contributions are formulated with frequency-dependent potential damping.
-$$\mathbf{f}_{\text{rad}}(i\omega) = -\mathbf{A}(\omega)\ddot{\mathbf{x}}(i\omega) - \mathbf{B}(\omega)\dot{\mathbf{x}}(i\omega) \in \mathbb{C}^{N_d \times 1}$$
-The frequency-domain equation is therefore often written as
-$$\left[ -\omega^2\bigl(\mathbf{M}+\mathbf{A}_{p}(\omega)\bigr) + i\omega \mathbf{B}_{p}(\omega) + \mathbf{C} \right] \mathbf{x}(\omega) = \mathbf{f}_{\mathrm{ext}}(\omega),$$
-where $\mathbf{M}$ is the structural mass matrix, $\mathbf{A}_{p}(\omega)$ is the frequency-dependent added mass matrix, $\mathbf{B}_{p}(\omega)$ is the frequency-dependent potential damping matrix, and $\mathbf{C}_l$ is the linear restoring matrix, typically including hydrostatic and other linearized stiffness contributions.
-And we can further have the frequency-domain solution as
-$$\mathbf{x}(\omega) = \left[ -\omega^2\bigl(\mathbf{M}+\mathbf{A}_{p}(\omega)\bigr) + i\omega \mathbf{B}_{p}(\omega) + \mathbf{C}_l \right]^{-1} \mathbf{f}_{\mathrm{ext}}(\omega),$$
-Here, before the introduction of the non-linearity, the time-domain form of this linear dynamic system should be mentioned. The equation can be denoted as
-$$\bigl(\mathbf{M}+\mathbf{A}_{p,\infty}\bigr) \ddot{\mathbf{x}} + \mathbf{B}_{p,\infty} \dot{\mathbf{x}} + \mathbf{C}_l \mathbf{x} = \mathbf{f}_{\mathrm{ext}}( \mathbf{q}, t)-\int_{0}^{t}\mathbf{k}(t-\tau)\dot{\mathbf{x}}(\tau)d\tau$$
-where $\mathbf{k}(t-\tau)$ is the retardation kernel function of the system, which is produced, when taking the inverse Fourier transform, at the term of the frequency-domain kernel function $\mathbf{k}(\omega) = \mathbf{A}_{p}(\omega) + i\omega \mathbf{B}_{p}(\omega)$. In addition to the retardation kernel function, the inverse Fourier transform also produces the added mass kernel function at infinite frequency as $\mathbf{A}_{p,\infty}$ and $\mathbf{B}_{p,\infty}$ respectively.
+> [!NOTE]
+> **Extension**
+>
+> Upon this equation, the equations of motion for offshore floating systems should incorporate the hydrodynamic load effects. In conventional linear potential-flow-based marine dynamics, the structural inertia is supplemented by frequency-dependent hydrodynamic added mass, and the linear damping contributions are formulated with frequency-dependent potential damping.
+> $$\mathbf{f}_{\text{rad}}(i\omega) = -\mathbf{A}(\omega)\ddot{\mathbf{x}}(i\omega) - \mathbf{B}(\omega)\dot{\mathbf{x}}(i\omega) \in \mathbb{C}^{N_d \times 1}$$
+> The frequency-domain equation is therefore often written as
+> $$\left[ -\omega^2\bigl(\mathbf{M}+\mathbf{A}_{p}(\omega)\bigr) + i\omega \mathbf{B}_{p}(\omega) + \mathbf{C} \right] \mathbf{x}(\omega) = \mathbf{f}_{\mathrm{ext}}(\omega),$$
+> where $\mathbf{M}$ is the structural mass matrix, $\mathbf{A}_{p}(\omega)$ is the frequency-dependent added mass matrix, $\mathbf{B}_{p}(\omega)$ is the frequency-dependent potential damping matrix, and $\mathbf{C}_l$ is the linear restoring matrix, typically including hydrostatic and other linearized stiffness contributions.
+> And we can further have the frequency-domain solution as
+> $$\mathbf{x}(\omega) = \left[ -\omega^2\bigl(\mathbf{M}+\mathbf{A}_{p}(\omega)\bigr) + i\omega \mathbf{B}_{p}(\omega) + \mathbf{C}_l \right]^{-1} \mathbf{f}_{\mathrm{ext}}(\omega),$$
+> Here, before the introduction of the non-linearity, the time-domain form of this linear dynamic system should be mentioned. The equation can be denoted as
+> $$\bigl(\mathbf{M}+\mathbf{A}_{p,\infty}\bigr) \ddot{\mathbf{x}} + \mathbf{B}_{p,\infty} \dot{\mathbf{x}} + \mathbf{C}_l \mathbf{x} = \mathbf{f}_{\mathrm{ext}}( \mathbf{q}, t)-\int_{0}^{t}\mathbf{k}(t-\tau)\dot{\mathbf{x}}(\tau)d\tau$$
+> where $\mathbf{k}(t-\tau)$ is the retardation kernel function of the system, which is produced, when taking the inverse Fourier transform, at the term of the frequency-domain kernel function $\mathbf{k}(\omega) = \mathbf{A}_{p}(\omega) + i\omega \mathbf{B}_{p}(\omega)$. In addition to the retardation kernel function, the inverse Fourier transform also produces the added mass kernel function at infinite frequency as $\mathbf{A}_{p,\infty}$ and $\mathbf{B}_{p,\infty}$ respectively.
 
 ### <span style="color:rgb(255, 192, 0)">Non-linear ODE-based dynamics</span>
 
@@ -112,14 +116,18 @@ for $\mathbf{z} = [\mathbf{x}, \dot{\mathbf{x}}]^T$, we have the second-order fo
 $$\mathbf{M}_g \ddot{\mathbf{x}} + \mathbf{C}_g \dot{\mathbf{x}} + \mathbf{K}_g \mathbf{x} = \mathbf{g}\bigl(\mathbf{x},\dot{\mathbf{x}}, \ddot{\mathbf{x}}, \mathbf{q}, t\bigr)$$
 where $\mathbf{g}(\mathbf{x}, \dot{\mathbf{x}}, \ddot{\mathbf{x}}, \mathbf{q}, t)$ represents the general non-linear internal force vector, which may include non-linear damping, stiffness, geometric effects, fluid--structure interaction, contact, or other non-linear contributions. In this term, $\ddot{\mathbf{x}}$ is usually the unknown value of physical meaning--acceleration. It is often not directly involved in other calulation, but it is the key to the solution of the equation. Therefore, the $\mathbf{g}(\mathbf{x}, \dot{\mathbf{x}}, \ddot{\mathbf{x}}, \mathbf{q}, t)$ is often written as $\mathbf{g}(\mathbf{x}, \dot{\mathbf{x}}, \mathbf{q}, t)$.
 
->[!Extension]
-Furthermore, considering extending the dynamic equations of a marine system, we can have the non-linear equation as
-$$\bigl(\mathbf{M}+\mathbf{A}_{p,\infty}\bigr) \ddot{\mathbf{x}} + \mathbf{B}_{p,\infty} \dot{\mathbf{x}} + \mathbf{C}_l \mathbf{x} = \mathbf{f}_{\mathrm{ext}}( \mathbf{q}, t)-\int_{0}^{t}\mathbf{k}(t-\tau)\dot{\mathbf{x}}(\tau)d\tau + \mathbf{g'}(\mathbf{x}, \dot{\mathbf{x}}, \mathbf{q}, t)$$
-This is general form of the equations of motions in the context of marine dynamics. The linear part is governed by the 1st order potential theory, but the non-linear part may recursively include the unknown state values $\ddot{\mathbf{x}}$ and $\dot{\mathbf{x}}$. The term $\mathbf{g'}(\mathbf{x}, \dot{\mathbf{x}}, \mathbf{q}, t)$ is the non-linear part of the equation, which may involve higher order effects such as $\dot{\mathbf{x}}^2$, ${\mathbf{x}}^3$, or recursively hybriding with exogenous input $\mathbf{q}(t)$ such as $|\mathbf{v} - \dot{\mathbf{x}}|(\mathbf{v} - \dot{\mathbf{x}}), \mathbf{v} \in \mathbf{q}$. The non-linear term often brings the complexity to the numerical integration, requiring more simulation time and resources.
+> [!NOTE]
+> **Extension**
+>
+> Furthermore, considering extending the dynamic equations of a marine system, we can have the non-linear equation as
+> $$\bigl(\mathbf{M}+\mathbf{A}_{p,\infty}\bigr) \ddot{\mathbf{x}} + \mathbf{B}_{p,\infty} \dot{\mathbf{x}} + \mathbf{C}_l \mathbf{x} = \mathbf{f}_{\mathrm{ext}}( \mathbf{q}, t)-\int_{0}^{t}\mathbf{k}(t-\tau)\dot{\mathbf{x}}(\tau)d\tau + \mathbf{g'}(\mathbf{x}, \dot{\mathbf{x}}, \mathbf{q}, t)$$
+> This is general form of the equations of motions in the context of marine dynamics. The linear part is governed by the 1st order potential theory, but the non-linear part may recursively include the unknown state values $\ddot{\mathbf{x}}$ and $\dot{\mathbf{x}}$. The term $\mathbf{g'}(\mathbf{x}, \dot{\mathbf{x}}, \mathbf{q}, t)$ is the non-linear part of the equation, which may involve higher order effects such as $\dot{\mathbf{x}}^2$, ${\mathbf{x}}^3$, or recursively hybriding with exogenous input $\mathbf{q}(t)$ such as $|\mathbf{v} - \dot{\mathbf{x}}|(\mathbf{v} - \dot{\mathbf{x}}), \mathbf{v} \in \mathbf{q}$. The non-linear term often brings the complexity to the numerical integration, requiring more simulation time and resources.
 
 
 ---
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >(1) A dynamic system can be described by 
 >$$\frac{d\mathbf{z}}{dt}=\dot{\mathbf{z}} = f(\mathbf{z}, \mathbf{q(t)}, t)$$
 >If the objective is to find the equilibrium when $\mathbf{q(t)} = \mathbf{q}_0$, neglecting the dynamic oscillations, we have:

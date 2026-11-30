@@ -1,6 +1,6 @@
 
 
-![[mechanical_number_genrator.png|600]]
+![|600](Figs/mechanical_number_genrator.png)
 
 **Monte Carlo simulations** or called **Monte Carlo experiments**, refers to work by running a large number of randomized scenarios to approximate the likelihood of various outcomes. The detailed introduction can be found in [Monte Carlo method - Wikipedia](https://en.wikipedia.org/wiki/Monte_Carlo_method) . 
 
@@ -11,7 +11,7 @@
 
 We use an example of using Monte Carlo simulations to estimate $\pi$ value. We randomly throw points in the square shape. And we count for the points inside the circle line. The $\pi$ is estimated using the number of points inside the circle divided by total number of points. 
 
-![[monte_carlo_pi_lastFrame.png|400]]
+![|400](Figs/monte_carlo_pi_lastFrame.png)
 
 The code for this simulation goes as
 ```matlab
@@ -152,7 +152,9 @@ $$x_{n+1} = (ax_n + c)\mod m$$
 where $0\leq x_n \leq m$, m is the modulus, a is a multiplier, c is increment.  These are integers.
 This requires choices of $a, c$ and $m$ must be done with respect to special consideration
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >*MATLAB:*
 >    "rand" function: Uniformly distributed random numbers between [0, 1]
 >    "randi" function: random integers from the uniform distribution.
@@ -271,12 +273,14 @@ disp(r3);
 ---
 # **3. Random number generator for non-uniform distributions** 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >If we have a known distribution function, how can we generate a realization of a random variable with known distribution function?
 
 We take an arbitrary CDF function as $F_X(x)$.  
 
-![[example_CDF2generator.png]]
+![](Figs/example_CDF2generator.png)
 Since we know the $F_X(x)$ expression, which means that we know the parameters inside, but we would like to re-build the physics using this. Since in real world, the observation of $X$ has probability distribution, we randomly generate a probability as $u_i$ and that probability will be looked up to a value $x_i$. 
 
 For short, the procedure should include:
@@ -284,7 +288,9 @@ For short, the procedure should include:
 - Calculate corresponding values $x_i$ using the inverse of $CDF$ function. 
 - Repeating the previous steps N times results in a sample of size N for given distribution.
 
->[!Importat]
+> [!IMPORTANT]
+> **Important**
+>
 >We treat the $F_X(x)$  as uniformly distributed between 0 and 1!
 
 
@@ -295,11 +301,13 @@ For short, the procedure should include:
 # **Monte Carlo simulation in statistical inference**
 
 
-![[example_PPGumbel.png|400]]
+![|400](Figs/example_PPGumbel.png)
 
 In the chapter of [[Statistical Inference]], we learned about using sample data to estimate the probability functions.  The procedure for short can be
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >*Procedure:*
 >1) Selecting probabilistic models
 >2) Fitting the selected model with available data ( estimation of parameters)
@@ -309,7 +317,9 @@ In the chapter of [[Statistical Inference]], we learned about using sample data 
 
 However, some challenges exist in establishing a comprehensive probability model. 
 
->[!Caution]
+> [!CAUTION]
+> **Caution**
+>
 >*Challenges:*
 >- Availability of data is very important for establishing a probabilistic model.
 >- The data sample in most cases is of limited size.
@@ -317,8 +327,10 @@ However, some challenges exist in establishing a comprehensive probability model
 
 It is important to quantify the statistical uncertainties. For this purpose, Monte Carlo simulation is very useful.
 
->[!Important]
-*Steps:*
+> [!IMPORTANT]
+> **Important**
+>
+> *Steps:*
 >1) Apply statistical inference, fit the original sample (size N) and estimate parameters for the chosen distribution.
 >2) Assume the fitted model is a correct model
 >3) Use Monte Carlos simulation to generate a new sample of the same size N.
@@ -326,7 +338,7 @@ It is important to quantify the statistical uncertainties. For this purpose, Mon
 >5) Repeat steps (3-4) M times (e.g, M=100) to assess the uncertainties of the fitted model. (calculate the confidence intervals)
 
 
-![[example_improveUsingMC.png]]
+![](Figs/example_improveUsingMC.png)
 
 If we had done 1000 samples and fitted a Gumbel model to each of the samples, we would have 1000 observations of the Gumbel parameters. If we take the average and it is close to the previously known value, we can say that for sample size 20 estimator is unbiased.
 

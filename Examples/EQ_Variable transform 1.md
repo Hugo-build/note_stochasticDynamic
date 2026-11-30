@@ -9,7 +9,9 @@ $$f_X(x; \alpha,\beta) = \frac{\alpha}{\alpha}(\frac{x}{\alpha})^{\alpha-1} e^{-
 The CDF is found as 
 $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. And 
 >the captured wind power can be expressed as $P=\frac{1}{2}\rho_a A \,4a(1-a^2) U^3$. $A$ is the area of the disk, $\rho_a$ is the density of air and $a$ is the axial induction factor for the wind turbine.
 >For convenience, we can write $C_p =4a(1-a^2)$ as the power coefficient, and we have:
@@ -17,7 +19,9 @@ $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 >Based on  the fact that the mean wind speed $U$ is following a 2-parameter Weibull distribution, how is the CDF or wind power production $P$ expressed?
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. We can note:
 > $$F_U(u) = 1-e^{-(u/\alpha)^\beta}$$
 > For $P=\frac{1}{2}\rho_a A C_p \;U^3 = k U^3$ (we let $k=\frac{1}{2}\rho_a A C_p$, which is a constant for $U$), we have
@@ -31,7 +35,9 @@ $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 
 
 
->[!question]
+> [!NOTE]
+> **Question**
+>
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. 
 >$$F_U(u) = 1-e^{-(u/\alpha)^\beta}$$
 >We have $\alpha=9.049$ and $\beta=2.029$ for a given site in Li et al. (2013). 
@@ -44,7 +50,9 @@ $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
 | Power coefficient (assumed to be constant)     | 0.25   |
 What is the production power with $P(P\leq p) = 0.95$?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The area of the disk can be found as
 >$$A = \frac{\pi}{4} D^2 = 17671.46 [m^2]$$
 >And we have
@@ -55,17 +63,23 @@ What is the production power with $P(P\leq p) = 0.95$?
 >$$p=9.8 [MW]$$
 
 
->[!question]
+> [!NOTE]
+> **Question**
+>
 >The 95% probability yields wind speed about 18 [m/s], which is at rated wind speed range. Indeed, for the rated wind speeds, the power for this turbine is approximately 5.6 [MW]. What is the reason that we get a larger estimation here? How to improve the estimation?
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The $C_p$ coefficient is not estimated well. Since the controller will manipulate the induction factor as wind speed changes. The exact $C_p$ is lower than the value we assumed. The reduction of induction factor is implemented either by change the pitch angle of the blades or change the tip-speed ratio.
 >
 >To improve the estimation, there should be a lookup table to map between the wind speeds with the corresponding induction factors. 
 
 
->[!cite]
+> [!NOTE]
+> **Cite**
+>
 >Li, L, Gao, Z, & Moan, T. "Joint Environmental Data at Five European Offshore Sites for Design of Combined Wind and Wave Energy Devices." _Proceedings of the ASME 2013 32nd International Conference on Ocean, Offshore and Arctic Engineering_. _Volume 8: Ocean Renewable Energy_. Nantes, France. June 9–14, 2013. V008T09A006. ASME. [https://doi.org/10.1115/OMAE2013-10156](https://doi.org/10.1115/OMAE2013-10156)
 
 

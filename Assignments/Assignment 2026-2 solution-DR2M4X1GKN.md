@@ -11,7 +11,7 @@
 4.     Write down the expression for the element stiffness matrix, ke, with Young’s modulus, E, length, le, and cross-sectional area, A = 0.02x + 0.01. (Note: non-uniform cross-sectional area.) _(optional)_
 
 5.     Work out the displacements of the truss structure shown in Figure 4.9. All the truss members are of the same material (E = 69.0GPa) and with the same cross-sectional area of 0.01 m2. _(optional)_
-![[FEM_EQ1_yihan.png|300]]
+![|300](figs/FEM_EQ1_yihan.png)
 
 
 
@@ -20,8 +20,8 @@
 ---
 # 2. **Beam members**
 
-![[FEM_EQ2-1_yihan.png|300]]
-![[FEM-EQ2-2_yihan.png|350]]
+![|300](figs/FEM_EQ2-1_yihan.png)
+![|350](figs/FEM-EQ2-2_yihan.png)
 
 1.     How would you formulate a beam element that also carries axial forces? _(optional)_
 
@@ -34,7 +34,7 @@
 ---
 # 3.**Frame members**
 
-![[FEM_EQ3_yihan.png|300]]
+![|300](figs/FEM_EQ3_yihan.png)
 
 1.     Explain why the superposition technique can be used to formulate the frame elements simply using the formulations of the truss and beam elements. On what conditions will this superimposition technique fail? **(mandatory)**
 

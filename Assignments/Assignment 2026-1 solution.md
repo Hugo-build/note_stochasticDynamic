@@ -2,7 +2,7 @@
 ---
 # **Problem 1: Solving the linear static equilibrium**
 
-![[vessel_roll.png]]
+![](figs/vessel_roll.png)
 
 A floating vessel has displacement weight as
 $$ \Delta = 5.0\times 10^6\ \text{kg}$$
@@ -23,11 +23,14 @@ For a small heel angle $\phi$, approximate the vessel's hydrostatic restoring mo
 
 $$ M_R=\Delta g\,GM\sin\phi \approx \Delta g\,GM\,\phi. $$
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 > The challenge is about finding out the static equilibrium heel angle of the vessel under the wind load. Also please assess whether the small-angle approximation is reasonable for the resulting equilibrium. ( **Minimum required $GM$** to keep the heel below, say, $5^\circ$)
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
 
 **Step (1) Wind force**
 The transverse wind force is
@@ -116,16 +119,19 @@ $2.3^\circ$ is less than the requirement $5^\circ$, it can be concluded that the
 # **Problem 2: Dynamics of linear one DoF system**
 
 ### *A)*
-Figure 1 below shows the simple dynamic system with one degree of freedom. The system is exposed to sinusoidal excitation external force: $$x(t) = x_0 sin(\omega t)$$![[massSpring1.png]]
+Figure 1 below shows the simple dynamic system with one degree of freedom. The system is exposed to sinusoidal excitation external force: $$x(t) = x_0 sin(\omega t)$$![](../01_modeling%20floating%20system/Figs/massSpring1.png)
 The particular solution of the response has the form: .
 $$y_p = y_0 sin(\omega t-\phi)$$
 
 *1)*
->[!Question] 
+> [!NOTE]
+> **Question**
+>
 >Please use direct method to derive the formulation for DAF (dynamic amplification factor) and the phase angle between the response and the force.
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
 
 >A linear dynamic system is noted as
 >$$m\ddot y(t) + c \dot y(t) + k y(t) = x(t)$$
@@ -141,15 +147,21 @@ $$y_0 = \frac{x_0}{\sqrt{(k-m \omega^2)^2 + c^2\omega^2}}$$
 
 
 *2)*
->[!Question] 
+> [!NOTE]
+> **Question**
+>
 >What is the difference among the transfer function, the amplitude of the transfer function and the DAF?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 > $||H(\omega)||$ is real, the transfer function $H(\omega)$ is complex. $DAF = k||H(\omega)||$, it is also real quantity. 
 
 
 3)
->[!Question] 
+> [!NOTE]
+> **Question**
+>
 >Three independent single-DoF linear dynamic equilibriums were found from a floating offshore wind system about different important responses:
 >$$\begin{aligned}
 >& \ddot{x}_1 +  0.8\dot{x}_1 + 0.0025x_1 = f_1 \\
@@ -158,7 +170,8 @@ $$y_0 = \frac{x_0}{\sqrt{(k-m \omega^2)^2 + c^2\omega^2}}$$
 >\end{aligned}$$
 >The excitation $f_1, f_2, f_3$ are all harmonic loads with periods within $8-12 s$. Please find out which equation reveals a dynamic process close to resonance?
 
->[!Solution]
+> [!TIP]
+> **Solution**
 
 The system has damping, the damped natural period can be solved as $2\pi/(\sqrt{(1-\zeta^2)k/m}$ for $\zeta < 1$
 
@@ -214,14 +227,17 @@ $$ 900x_3\approx f_3. $$
 ---
 # Problem 3: Dynamics of Multi DoF system
 
-![[example_2DoF.png]]
+![](../01_modeling%20floating%20system/Figs/example_2DoF.png)
 
->[!Question]
-**1)**
-Please set up the equations for dynamic equilibrium of this dual-mass-spring-damper system, and write the equations in the linear-algebra manner. 
+> [!NOTE]
+> **Question**
+>
+> **1)**
+> Please set up the equations for dynamic equilibrium of this dual-mass-spring-damper system, and write the equations in the linear-algebra manner. 
 
 
->[!solution]
+> [!TIP]
+> **Solution**
 
 The dynamic equilibrium can be obtained as
 $$
@@ -268,10 +284,13 @@ $$
 
 
 
->[!Question]
-**2)** If the right-hand-side's connection to the wall is removed, how would if affect the matrix of $\mathbf{C}$ and $\mathbf{K}$?
+> [!NOTE]
+> **Question**
+>
+> **2)** If the right-hand-side's connection to the wall is removed, how would if affect the matrix of $\mathbf{C}$ and $\mathbf{K}$?
 
->[!solution]
+> [!TIP]
+> **Solution**
 
 The dynamic equilibrium can be re-established as
 $$
@@ -318,10 +337,13 @@ $$
 
 
 
->[!Question]
-**3)** If both the left and right-hand-side's connection to the wall are removed, how would if affect the matrix of $\mathbf{C}$ and $\mathbf{K}$? If assume the system can be simplified to quasi-static, please (i) provide the linear-algebra equations for that, (ii) tell if the equation is solvable, (iii) and tell about what it means for the system (the possible behavior of the coupled system).
+> [!NOTE]
+> **Question**
+>
+> **3)** If both the left and right-hand-side's connection to the wall are removed, how would if affect the matrix of $\mathbf{C}$ and $\mathbf{K}$? If assume the system can be simplified to quasi-static, please (i) provide the linear-algebra equations for that, (ii) tell if the equation is solvable, (iii) and tell about what it means for the system (the possible behavior of the coupled system).
 
->[!solution]
+> [!TIP]
+> **Solution**
 
 i) If left wall and connections are removed also, the dynamic equilibrium will not include terms with
 $k_1$ and $c_1$. It becomes

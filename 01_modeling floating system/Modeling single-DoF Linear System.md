@@ -1,6 +1,8 @@
 
 
->[!Learning objective]
+> [!NOTE]
+> **Learning objective**
+>
 >(i) Aware of how to write the dynamic equilibrium of floating vessels.
 >(ii) Deriving the transfer functions and DAFs, knowing the meaning of each term.
 >(iii) Understanding the terms such as natural frequency, damping ratio, magnitude and phase of transfer function, etc..
@@ -15,7 +17,7 @@ Complicated systems are normally non-linear, but some systems can be considered 
 
 A floating vessel with 6 degrees of freedom (DoFs) is shown as bellow
 
-![[ship6dof.png]]
+![](Figs/ship6dof.png)
 
 
 A marine vessel or other types of floating structures may oscillate in these DoFs when they are under environmental loads. We need to model this in our design and monitoring. 
@@ -79,16 +81,18 @@ $c_{cr} = 2\sqrt{mk}$ is so-called critical damping.
 ---
 # **1. Single DoF  Linear System**
 
->[! Summary]
-A Linear System can be described by an operator $H$, which maps the input $x$ as a function to the output $y$.
-A Linear System can map a scaled input "$a\;x$" to an output"$a\;y$" likewise scaled by the same factor $a$. 
-For linear dynamic systems, the principle of linear superposition is valid. 
+> [!IMPORTANT]
+> **Summary**
+>
+> A Linear System can be described by an operator $H$, which maps the input $x$ as a function to the output $y$.
+> A Linear System can map a scaled input "$a\;x$" to an output"$a\;y$" likewise scaled by the same factor $a$. 
+> For linear dynamic systems, the principle of linear superposition is valid. 
 
 
 ### <span style="color:rgb(255, 192, 0)">Linear Mass-Spring-Damper System Analysis</span>
 
 
-![[massSpring1.png]]
+![](Figs/massSpring1.png)
 
 
 
@@ -172,14 +176,16 @@ where:
 $$\omega_n = \sqrt{\frac{k}{m}}$$
 $$\zeta = \frac{c}{2\sqrt{mk}} = \frac{c}{2m\omega_n}$$
 
->[!Note] Underdamped Case ($\zeta < 1$)
-When $\zeta < 1$, the roots are complex conjugates:
-$$s_{1,2} = -\zeta\omega_n \pm i\omega_n\sqrt{1-\zeta^2}$$
-The general solution is:
-$$x(t) = e^{-\zeta\omega_n t}(A\cos(\omega_d t) + B\sin(\omega_d t))$$
-or alternatively:
-$$x(t) = Ce^{-\zeta\omega_n t}\cos(\omega_d t - \phi)$$
-where:
+> [!NOTE]
+> **Underdamped Case ($\zeta < 1$)**
+>
+> When $\zeta < 1$, the roots are complex conjugates:
+> $$s_{1,2} = -\zeta\omega_n \pm i\omega_n\sqrt{1-\zeta^2}$$
+> The general solution is:
+> $$x(t) = e^{-\zeta\omega_n t}(A\cos(\omega_d t) + B\sin(\omega_d t))$$
+> or alternatively:
+> $$x(t) = Ce^{-\zeta\omega_n t}\cos(\omega_d t - \phi)$$
+> where:
 >- $\omega_d = \omega_n\sqrt{1-\zeta^2}$ is the damped natural frequency
 >- $C = \sqrt{A^2 + B^2}$ is the amplitude
 >- $\phi = \tan^{-1}(B/A)$ is the phase angle
@@ -193,25 +199,29 @@ $$A = x_0$$
 $$B = \frac{v_0 + \zeta\omega_n x_0}{\omega_d}$$
 
 
->[!Note] Critically Damped Case ($\zeta$ = 1)
-When $\zeta = 1$, there is a repeated root:
-$$s_1 = s_2 = -\omega_n$$
-The general solution is:
-$$x(t) = (A + Bt)e^{-\omega_n t}$$
-where A and B are determined from initial conditions.
-$$A = x_0$$
-$$B = v_0 + \omega_n x_0$$
+> [!NOTE]
+> **Critically Damped Case ($\zeta$ = 1)**
+>
+> When $\zeta = 1$, there is a repeated root:
+> $$s_1 = s_2 = -\omega_n$$
+> The general solution is:
+> $$x(t) = (A + Bt)e^{-\omega_n t}$$
+> where A and B are determined from initial conditions.
+> $$A = x_0$$
+> $$B = v_0 + \omega_n x_0$$
 
 
->[!Note] Overdamped Case ($\zeta$> 1)
-When $\zeta > 1$, there are two distinct real roots:
-$$s_1 = -\omega_n(\zeta + \sqrt{\zeta^2-1})$$
-$$s_2 = -\omega_n(\zeta - \sqrt{\zeta^2-1})$$
-The general solution is:
-$$x(t) = A_1e^{s_1t} + A_2e^{s_2t}$$
-Where
-$$A_1 = \frac{v_0 - x_0s_2}{s_1 - s_2}$$
-$$A_2 = \frac{v_0 - x_0s_1}{s_2 - s_1}$$
+> [!NOTE]
+> **Overdamped Case ($\zeta$> 1)**
+>
+> When $\zeta > 1$, there are two distinct real roots:
+> $$s_1 = -\omega_n(\zeta + \sqrt{\zeta^2-1})$$
+> $$s_2 = -\omega_n(\zeta - \sqrt{\zeta^2-1})$$
+> The general solution is:
+> $$x(t) = A_1e^{s_1t} + A_2e^{s_2t}$$
+> Where
+> $$A_1 = \frac{v_0 - x_0s_2}{s_1 - s_2}$$
+> $$A_2 = \frac{v_0 - x_0s_1}{s_2 - s_1}$$
 
 
 
@@ -357,19 +367,25 @@ $$DAF = \frac{1}{\sqrt{(1-\beta^2)^2 + (2\zeta \beta)^2}}$$
 
 How the DAF changes with different damping ratios and frequency ratios are shown in the following graph. 
 
-![[amp_daf.png|300]]
+![|300](Figs/amp_daf.png)
 
 The phase shift of the harmonic solution can be noted as
 $$\phi = \arctan{\frac{2\zeta\beta}{1-\beta^2}}$$
 
-![[phase_daf.png|350]]
+![|350](Figs/phase_daf.png)
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >At $\beta =0$, why the DAF is one?
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >If $\beta <<1$, what does it mean for the dynamic system?
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >If $\beta >>1$, what does it mean for the dynamic system?
 

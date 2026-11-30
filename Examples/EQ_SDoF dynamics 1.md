@@ -1,7 +1,7 @@
 
 # 
 
-![[FOWT_image.png]]
+![](../01_modeling%20floating%20system/Figs/FOWT_image.png)
 
 #### (a) transfer function
 If the exogenous term is $x(t) =x_0 e^{i\omega t}$ given, how is the particular solution of $y(t)$ formulated? 

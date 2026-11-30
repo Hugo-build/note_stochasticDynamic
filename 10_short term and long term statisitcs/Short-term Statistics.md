@@ -59,10 +59,12 @@ $$\begin{aligned}F_{C_N}(c) &= P[C_N\leq c] = P[\text{All of the}\; N \; C_G\leq
 \end{aligned}$$
 
 
->[!example]
+> [!NOTE]
+> **Example**
+>
 >For a wave of Jonswap spectrum ($Hs=6.0m$, $Hs=6.0m$, duration=$3h$), the three distributions mentioned above can be found as:
 >
->![[distri3.png]]
+>![](Figs/distri3.png)
 >
 >It can be observed that the Rayleigh distribution for global maxima peaks towards the upper tail of the Gaussian distribution. And the distribution of the largest N maxima peaks at the very far upper tail of the Gaussian distribution. 
 >When you scope at the largest values of a process, the distribution is no longer the same as the distribution of the process. It resamples only among the large values of the process.

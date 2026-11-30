@@ -13,7 +13,9 @@ We can have
 $$P(B|A) = \frac{ P(B)P(A|B)}{P(A)} = \frac{P(A)-P(A|\neg B)P(\neg B)}{P(A)}$$
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >The scenario is about covid test for a town.
 >A town uses a rapid covid test:
 >- The probability of having tested result as positive for those real infected people as $P(T+|D)=0.7$. $T+$ means the tested result to be positive, $D$ means the people really get infected.
@@ -21,7 +23,9 @@ $$P(B|A) = \frac{ P(B)P(A|B)}{P(A)} = \frac{P(A)-P(A|\neg B)P(\neg B)}{P(A)}$$
 >- The tested infection rate is $P(T+)=0.05$
 >What is the estimated infection rate $P(D)$?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The tested positive results include both the cases:
 >1. The people get infected and the test is successful.
 >2. The people get not truly infected, but the test result shows positive.

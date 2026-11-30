@@ -36,7 +36,9 @@ The model is “linear” because it is linear in the unknown coefficients $\bol
 
 ## 2. OLS, ridge, and lasso
 
->[!note]
+> [!NOTE]
+> **Note**
+>
 > OLS, ridge and lasso all work around linear regression.
 
 ### Ordinary least squares (OLS)

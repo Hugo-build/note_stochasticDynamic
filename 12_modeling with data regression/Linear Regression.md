@@ -1,7 +1,9 @@
 
 # Motivation
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Why do we need regression?
 >1) We need to develop relationship between dependent variables
 >2)  The relationship between variables are distinct but not deterministic
@@ -9,7 +11,7 @@
 >4) We can use such quantified model to predict the new output with new input values.
 
 
-![[Example_linearReg.png]]
+![](../06_Covariance%20and%20correlation/Figs/Example_linearReg.png)
 
 
 
@@ -18,8 +20,10 @@
 - Linear regression model 
 - Non-linear regression model
 
->[!Important]
-The linear regression model can be used also, when the variables after transformation are found to have a semi-linear relationship.
+> [!IMPORTANT]
+> **Important**
+>
+> The linear regression model can be used also, when the variables after transformation are found to have a semi-linear relationship.
 
 
 
@@ -60,7 +64,9 @@ $$ e_i=  y_i- \hat y_i$$
 We use $SSE$ to note the sum of squares of errors, and we prefer a linear regression with minimum $SSE$.
 
 $$SSE = \sum_{i=1}^n e^2_i = \sum_{i=1}^n (y_i- \hat y_i)^2 = \sum_{i=1}^n (y_i- b_0 + b_1 x_i)^2$$
->[! Question]
+> [!NOTE]
+> **Question**
+>
 >In the equation -> $$SSE = \sum_{i=1}^n e^2_i = \sum_{i=1}^n (y_i- \hat y_i)^2 = \sum_{i=1}^n (y_i- b_0 + b_1 x_i)^2$$
 >1) Which terms are the unknown parameters? How many of them do we have ?
 >2) How can we found these parameters to make the error smallest?
@@ -111,7 +117,9 @@ n & \sum_{i=1}^n x_i\\
 
 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >For an arbitrary matrix $A \in \mathbb{R}^{2x2}$ 
 >$$A = \left[\begin{matrix} 
 a_{11} & a_{12}\\a_{21}& a_{22}
@@ -129,7 +137,9 @@ $$|A| = a_{11}a_{22}-a_{12}a_{21} \neq 0 $$
 
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >we have a group of data which is with respect to the tensions at a mooring rope's fairlead
 >$$X = [1000, 500, 340, 170, 10] \;(kN)$$
 >And we have another group of data, which is the measured offset of a floating vessel from original position.

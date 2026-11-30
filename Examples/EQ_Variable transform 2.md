@@ -11,10 +11,14 @@ If the wave is propagating in the $x$ direction, the wave particle velocity in $
 $$U = \omega Z$$
 If do not consider the body motion of a column shape body, the drag load can be noted as
 $$F_D = \frac{1}{2}\rho C_D\;A_x \left|U\right|U $$
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Can you find out the distribution of  $F_D$?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >We first find $f_U(u)$
 >$$f_U(u) = f_Z(g^{-1}(u))\cdot|\frac{dz}{du}|$$
 >$$g^{-1}(u) = \frac{u}{\omega}$$

@@ -2,7 +2,9 @@
 # **Monte Carlo wind power**
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 > wind speed $U$ is following a 2-parameter Weibull distribution. And 
 >the captured wind power can be expressed as $P=\frac{1}{2}\rho_a A \,4a(1-a^2) U^3$. $A$ is the area of the disk, $\rho_a$ is the density of air and $a$ is the axial induction factor for the wind turbine.
 >For convenience, we can write $C_p =4a(1-a^2)$ as the power coefficient, and we have:
@@ -11,7 +13,9 @@
 
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The mean wind speed $U$ is following a 2-parameter Weibull distribution. We can note:
 > $$F_U(u) = 1-e^{-(u/\alpha)^\beta}$$
 > For $P=\frac{1}{2}\rho_a A C_p \;U^3 = k U^3$ (we let $k=\frac{1}{2}\rho_a A C_p$, which is a constant for $U$), we have

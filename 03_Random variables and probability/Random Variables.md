@@ -1,6 +1,6 @@
 
 Good tutorial to the Fundamentals can also be found in [Random variables (video) | Khan Academy](https://www.khanacademy.org/math/statistics-probability/random-variables-stats-library/random-variables-discrete/v/random-variables) , [Random Variable: Definition, Types, How Its Used, and Example (investopedia.com)](https://www.investopedia.com/terms/r/random-variable.asp)
-![[dices_BlackAndWhite.png|400]]
+![|400](Figs/dices_BlackAndWhite.png)
 
 ---
 # **1. Random variables and uncertainties**
@@ -23,15 +23,17 @@ It is a constant under certain circumstances, when we can assume it not changing
 Such variable is with non-negligible uncertainties at a given circumstance. It may change against either time or space. For example, 
 
 - The rainfall is an important variable when we decide on what to wear and where to go on weekends.
-	![[A_vivid_image_where_there_is_heavy_rain_and_wind_blowing_the_umbrella_of_people.png|300]]
+	![|300](Figs/A_vivid_image_where_there_is_heavy_rain_and_wind_blowing_the_umbrella_of_people.png)
 
 
 - We concern about the wind load to a building, bridge or an offshore platform. The wind speed has its variety.  We need to consider such variety in the design and measurement.
 
-	![[Strong_storm_over_an_oil_and_gas_platform.png|300]]
+	![|300](Figs/Strong_storm_over_an_oil_and_gas_platform.png)
 
 
->[! Attention]
+> [!WARNING]
+> **Attention**
+>
 >- a deterministic quantity can be random when we lack of knowledge or we do not limit the scope.
 >- We can change some random variables to deterministic ones, if we can assure that value is constant at certain circumstance. 
 
@@ -42,7 +44,7 @@ Such variable is with non-negligible uncertainties at a given circumstance. It m
 *Inherent randomness* #Inherent_randomness
 This is also called <span style="color:rgb(192, 0, 0)">aleatory uncertainty</span>. It is associated with the inherent random nature. It refers to events that are changing all the time, such as the weather. We cannot find very clear pattern from everyday's weather. It is the same for the sea state. The storm at the ocean is quite <span style="color:rgb(0, 176, 80)">random</span>. 
 
-![[example_extremeWave.gif|600]]
+![|600](Figs/example_extremeWave.gif)
 
 
 *Epistemic randomness* #Epistemic_randomness
@@ -50,11 +52,13 @@ This type of uncertainty is relevant to our <span style="color:rgb(192, 0, 0)">m
 
 An example of the noise from the measurement using sensors is give as follows. The varying curve denotes the signal with sensor noise. In our real world measurements, such noises can be reduced but cannot be fully eliminated. 
 
-![[sensor_noise.png|500]]
+![|500](Figs/sensor_noise.png)
 (Source: [2. Noise Processes and Measurement Sensitivity - Open Quantum Sensing and Measurement Notes (tudelft.nl)](https://qsm.quantumtinkerer.tudelft.nl/2_noise_types/))
 
 
->[!Attention] 
+> [!WARNING]
+> **Attention**
+>
 >These two types of uncertainty usually comes together. We observe the natural events with their inherent uncertainties, and those epistemic uncertainty comes along with our observations. Our observations may be biased with limited observation time and accuracy. 
 
 
@@ -63,22 +67,26 @@ An example of the noise from the measurement using sensors is give as follows. T
 
 We have both *discrete variables* and *continuous variables* used in describing a stochastic process. 
 
-![[Example_variable.png]]
+![](Figs/Example_variable.png)
 
 The number of red balls is a discretized value, and the waiting time for getting served is a continuous variable. 
 
->[!Attention] 
+> [!WARNING]
+> **Attention**
+>
 > In our applications of offshore system design, most of variables used are in a continuous form. We describe the wave, wind, ocean current and etc. using continuous form. 
 However, in the measurement, what we obtained are discretized data. The data is processed/fitted to get a continuous distribution.
 
 The distribution of a discretized variable looks like
-![[example_discretize_form.png]]
+![](Figs/example_discretize_form.png)
 
 And the distribution of a continuous variable looks like
-![[example_continous_form.png]]
+![](Figs/example_continous_form.png)
 
 
->[!Question] 
+> [!NOTE]
+> **Question**
+>
 >what is the benefit of a continuous form?
 
 
@@ -180,7 +188,7 @@ $$\delta_X = \frac{\sigma_X}{\mu_X }$$
 
 
 (iii) Skewness (3rd central moment):
-![[Example_skewness.png|300]]
+![|300](Figs/Example_skewness.png)
 
 $$E[(X-\mu_X)^3] = \int_{-\infty}^{+\infty}(x-\mu_X)^3 f_X(x) dx$$
 Coefficient of skewness:
@@ -189,7 +197,7 @@ $$\gamma_1 = \frac{E[(X-\mu_X)^3] }{\sigma_X^3} $$
 
 
 (iv) Kurtosis (4th central moment):
-![[Example_kurtosis.png|160]]
+![|160](Figs/Example_kurtosis.png)
 $$E[(X-\mu_X)^4] = \int_{-\infty}^{+\infty}(x-\mu_X)^4 f_X(x) dx$$
 Coefficient of kurtosis:
 $$\gamma_2 = \frac{E[(X-\mu_X)^4] }{\sigma_X^4} $$
@@ -207,37 +215,39 @@ The modern applications often involve:
 ---
 # **4. Joint probability distribution**
 
-![[a_statistician.png|230]]
+![|230](Figs/a_statistician.png)
 
 This section explores on fundamentals on [[#Joint distribution of two variables]], on [[#Marginal distribution]], [[#Conditional distribution]] as well as [[#Two independent distribution]]. 
 
 The principal application of these knowledge is about developing environmental scatter diagrams used for experiment or simulation assisted designs. 
 
 For a floating offshore wind turbine,
-![[rigid_floater.png|300]]
+![|300](Figs/rigid_floater.png)
 
 
 Example of fatigue design check workflow:
 
-![[code_flow_ri.png|650]]
+![|650](Figs/code_flow_ri.png)
 (source: [NTNU Open: Novel Modeling and Fatigue Analysis for Early-phase Design of a 15-MW FOWT](https://ntnuopen.ntnu.no/ntnu-xmlui/handle/11250/3016401))
 
 The highlighted block in the figure is what we do in this lecture, we estimate on a sea state probabilistic model and produce the scatter diagram to instruct our design checks. 
 
 An example of the scatter diagram:
-![[SD_Uw12.png|650]]
+![|650](Figs/SD_Uw12.png)
 The highlighted values in this diagram is the probability that corresponding sea state occurs in long term. ($Hs$ denotes "<span style="color:rgb(0, 176, 80)">Significant Wave Hight</span>", and $Tp$ denotes "<span style="color:rgb(0, 176, 80)">peak wave period</span>" ).
 
 A reference study is found-able as in <span style="color:rgb(0, 176, 240)">Li et al. (2013)</span>
 
->[!cite]
+> [!NOTE]
+> **Cite**
+>
 >Ma, Yu. "Novel modeling and fatigue analysis for early-phase design of a 15-mw fowt." Master's thesis, NTNU, 2022.
 >
 >Li, L, Gao, Z, & Moan, T. "Joint Environmental Data at Five European Offshore Sites for Design of Combined Wind and Wave Energy Devices." _Proceedings of the ASME 2013 32nd International Conference on Ocean, Offshore and Arctic Engineering_. _Volume 8: Ocean Renewable Energy_. Nantes, France. June 9–14, 2013. V008T09A006. ASME. [https://doi.org/10.1115/OMAE2013-10156](https://doi.org/10.1115/OMAE2013-10156)
 
 
 ### Joint distribution of two variables
-![[example_jointProb.png|500]]
+![|500](Figs/example_jointProb.png)
 
 A joint distribution describes the simultaneous behaviour of two or more random variables. It specifies the probability distribution for multiple random variables considered together.
 
@@ -310,7 +320,9 @@ $$f_{X|Y}(x|y) = f_X(x)$$
 $$f_{Y|X}(y|x) = f_Y(y)$$
 
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >**Joint, marginal & conditional distributions used in offshore wind turbine design**
 >
 >The given probability model describing the joint distribution of $H_s, T_p$ and $U_w$  can be written as
@@ -333,7 +345,7 @@ With the joint distribution of environmental condition, the next step is to defi
 
 
 The slices from the joint distribution can be found as follows.
-![[example_JointDistribution.png]]
+![](Figs/example_JointDistribution.png)
 
 
 

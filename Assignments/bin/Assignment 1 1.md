@@ -1,5 +1,7 @@
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >- Submission date: 12th September.
 >- Submit on canvas.
 >- It is encouraged to consult our LLM-based TA: 🤖  [OFF585 TA](https://poe.com/OFF585_trial_TA), or any other AI tools.
@@ -10,13 +12,15 @@
 ### A)
 We recorded a wave time series at the north sea, as shown in the following figure, with the significant wave height of $4[m]$, and we assume it is a Gaussian process of zero mean.
 
-![[Example_waveTimeSeries.png|500]]
+![|500](../../03_Random%20variables%20and%20probability/Figs/Example_waveTimeSeries.png)
 
 Please calculate the probability that the wave elevation exceeds $3[m]. You can use the standard Gaussian table:
 
-![[StandardGuassianTable.png]]
+![](../../03_Random%20variables%20and%20probability/Figs/StandardGuassianTable.png)
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >Standard deviation of wave elevation can be found as
 >$$\sigma = \frac{1}{4}H_s$$
 
@@ -29,8 +33,10 @@ When we have this distribution fitted for the estimated extreme wave heights, bo
 
 *B1)* This distribution is a Gumbel distribution, which is widely used for describing the distribution of maximums. Could you explain about how can we find the parameters based on a very sufficient batch or data.
 
->[!Hint]
-Refer to the properties of the distribution
+> [!TIP]
+> **Hint**
+>
+> Refer to the properties of the distribution
 
 
 *B2)* Could you tell what is the difference between aleatory uncertainty and epistemic uncertainty? 
@@ -43,13 +49,15 @@ Refer to the properties of the distribution
 ### C) 
 The figure below shows a road intersection. Cars driving to the north can only turn left when the light is green. The expected number of cars turning left is 2 per minute. The duration of red light for left turn is 60s. The waiting lane has a capacity of three cars. The fourth car will block the main north-going lane.
 
-![[Example_road.png]]
+![](../../03_Random%20variables%20and%20probability/Figs/Example_road.png)
 *C1)* Select a probabilistic model for the number of cars in the waiting lane. Specify the assumptions you make in this connection.
 
 *C2)* What is the probability for blocking the main lane?
 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >Think about this problem as a "number of time interval" problem.
 
 
@@ -75,7 +83,8 @@ Now, we need to develop the joint distribution of the sea state.
 
 *2)* I got the answer from our TA, and you can try on conversation with the TA. Please also check the following answers, you can justify where you agree or do not agree. And you can start conversation to develop a solution.
 
->[!Quote]
+> [!NOTE]
+> **Quote**
 >
 > #### 🤖  Answer from TA: [OFF585 TA](https://poe.com/OFF585_trial_TA)
 > 
@@ -110,7 +119,9 @@ Before you know the value of an observation, i.e. the observation is a random va
 $$U = 1-exp\{-\frac{X}{\lambda}\}; \; X\geq 0$$
 
 Determine the distribution function of U.
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >Hint: use transformation of variables, $U=g(X)$ as shown in the equation above. the distribution of X is known as exponential distribution.
 
 
@@ -120,7 +131,7 @@ The over-turning moment $M on a jacket platform can be approximated as:
 $$M = \alpha H^{\beta}$$
 $H$ is the wave height, $\alpha$ and $\beta$ are known constraints.
 
-![[Example_jacket_fortransform.png]]
+![](../../03_Random%20variables%20and%20probability/Figs/Example_jacket_fortransform.png)
 
 It is also known that the wave height H follows the Rayleigh distribution as below:
 
@@ -139,8 +150,10 @@ $$F_X(x) = 1-\exp\{ -\exp\{\frac{x+\mu}{\beta} \}\}$$
 
 Now denote, $Y$ is the maximum of the sample and it follows Gumbel distribution for the maximum. Use transformation of variables, derive the CDF function of $Y$.
 
->[!Hint]
-(hint: to model the maximum value, use the negative of the original values, i.e., $Y=-X$)
+> [!TIP]
+> **Hint**
+>
+> (hint: to model the maximum value, use the negative of the original values, i.e., $Y=-X$)
 
 
 

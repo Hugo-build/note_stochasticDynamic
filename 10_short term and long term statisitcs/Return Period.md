@@ -3,7 +3,9 @@ Binomial distributions:
 [A Secret Weapon for Predicting Outcomes: The Binomial Distribution (youtube.com)](https://www.youtube.com/watch?v=6YzrVUVO9M0)
 [Binomial distributions | Probabilities of probabilities, part 1 (youtube.com)](https://www.youtube.com/watch?v=8idr1WZ1A7Q)
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >The number of combinations when choosing k numbers from a set of n numbers can be calculated using the combination function:
 > $$^kC_n = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$
 > The number of sets of 7 numbers out of 34 is:
@@ -14,7 +16,9 @@ A return period, also known as a recurrence interval or repeat interval, is 
 
 The theoretical return period between occurrences is the inverse of the average frequency of occurrence. For example, a 10-year flood has a 1/10 = 0.1 or 10% chance of being [exceeded](https://en.wikipedia.org/wiki/Frequency_of_exceedance) in any one year and a 50-year flood has a 0.02 or 2% chance of being exceeded in any one year
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >We use the example of playing lottory, and we assume an ideal case
 >The number of combinations when choosing k numbers from a set of n numbers can be calculated using the combination function:
 > $$^kC_n = \binom{n}{k} = \frac{n!}{k!(n-k)!}$$

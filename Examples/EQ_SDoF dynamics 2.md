@@ -2,7 +2,7 @@
 
 
 
-![[FOWT_image.png]]
+![](../01_modeling%20floating%20system/Figs/FOWT_image.png)
 
 #### (a) natural periods 
 
@@ -14,8 +14,10 @@ The unit of horizontal restoring force H is [kN].
 
 We found the FOWT has its surge motions at a steady position of y=10 m. Calculate the undamped natural frequency and natural period of the system.
 
->[!Hint]
-We can use the local slope to calculate the stiffness as $k = \frac{d H(y)}{ d y}$!
+> [!TIP]
+> **Hint**
+>
+> We can use the local slope to calculate the stiffness as $k = \frac{d H(y)}{ d y}$!
 
 
 

@@ -1,6 +1,6 @@
 
 
-![[correlation-plot-r.png|550]]
+![|550](Figs/correlation-plot-r.png)
 
 (Source: [Correlation Plot in R] (r-coder.com)](https://r-coder.com/correlation-plot-r/))
 
@@ -75,14 +75,18 @@ We can further have
 $$\sigma_{XY} = COV[X,Y] = \int_{-\infty}^{\infty}\int_{-\infty}^{\infty} (x-\mu_X)  (y-\mu_Y) \;f_{XY}(x,y)\; dxdy = E[XY] - \mu_X \mu_Y$$
 Or we note:
 $$\sigma_{XY} = COV[X,Y] = E[XY] - \mu_X \mu_Y = E[XY] - E[X]E[Y]$$
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >Marginal distribution:
 >$$\int_{-\infty}^{\infty}\;f_{XY}(x,y) dx = f_{Y}(y)$$
 >$$\int_{-\infty}^{\infty}\;f_{XY}(x,y) dy = f_{X}(x)$$
 >Integration over all variables:
 >$$\int_{-\infty}^{\infty}\int_{-\infty}^{\infty}\;f_{XY}(x,y)dxdy = 1$$
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >Circumstance when $COV[X,Y] = 0$
 >In the expression of $COV[X,Y]$, if
 >$$COV[X,Y] = E[XY] - E[X]E[Y] = 0$$
@@ -101,23 +105,27 @@ $$\sigma_{XY} = COV[X,Y] = E[XY] - \mu_X \mu_Y = E[XY] - E[X]E[Y]$$
 >
 
 
->[!Question]
-Why do we need such a definition?
-We need to be able to measure the relationship between variables. And covariance is the measure tool.
-$COV[X,Y]>0$ is telling that there is a "positive relationship" between $X$ and $Y$ 
-(*e.g.* height $\&$ shoe size of a person).
-$COV[X,Y]<0$ is telling that there is a "negative relationship" between $X$ and $Y$ 
-(*e.g.* age of care $\&$ value of a car). 
-$COV[X,Y] = 0$, means that $X$ and $Y$ are independent from each other. (*e.g.* shoe size of a person $\&$ value of a car **(! maybe there is but seems to be no relationship)**). 
+> [!NOTE]
+> **Question**
+>
+> Why do we need such a definition?
+> We need to be able to measure the relationship between variables. And covariance is the measure tool.
+> $COV[X,Y]>0$ is telling that there is a "positive relationship" between $X$ and $Y$ 
+> (*e.g.* height $\&$ shoe size of a person).
+> $COV[X,Y]<0$ is telling that there is a "negative relationship" between $X$ and $Y$ 
+> (*e.g.* age of care $\&$ value of a car). 
+> $COV[X,Y] = 0$, means that $X$ and $Y$ are independent from each other. (*e.g.* shoe size of a person $\&$ value of a car **(! maybe there is but seems to be no relationship)**). 
 
->[!Notes]
-Some rules go as
-Expectancy of a constant is itself
-$$E[c] = c$$
-Expectancy of a linear equation equals to the Expectancy of a variable multiplied by a constant plus a constant
-$$E[cX] = cE[X]$$
-$$E[a+bX] = a+bE[X]$$
-$$E[g_1(X) + g_2(X)] = E[g_1(X)] + E[g_2(X)]$$
+> [!NOTE]
+> **Note**
+>
+> Some rules go as
+> Expectancy of a constant is itself
+> $$E[c] = c$$
+> Expectancy of a linear equation equals to the Expectancy of a variable multiplied by a constant plus a constant
+> $$E[cX] = cE[X]$$
+> $$E[a+bX] = a+bE[X]$$
+> $$E[g_1(X) + g_2(X)] = E[g_1(X)] + E[g_2(X)]$$
 
 
 
@@ -140,7 +148,9 @@ $$Var[a+bX]=b^2Var[X]$$
 We further have:
 $$Var[aX_1+bX_2] = a^2Var[X_1] + b^2Var[X_2] + 2ab\;cov(X_1, X_2)$$
 
->[!prove]
+> [!TIP]
+> **Prove**
+>
 >$$\begin{aligned}Var[aX_1+bX_2] =& E[(aX_1+bX_2)^2] - E[(aX_1+bX_2)]^2\\
 >=&E[(aX_1)^2+(bX_2)^2 + 2abX_1X_2] - E[(aX_1+bX_2)]^2\\
 >=&E[(aX_1)^2]+E[(bX_2)^2] + E[2abX_1X_2] - (E[aX_1]+E[bX_2])^2\\
@@ -195,12 +205,12 @@ $$r = \frac{S_{XY}}{\sqrt{s_X^2 s_Y^2}} = \frac{\frac{1}{n-1}\sum_{i=1}^{n}(x_i-
 
 ##### Example (1)
 
-![[Example_CorrelationSample.png]]
+![](Figs/Example_CorrelationSample.png)
 
 
 The example of how samples are distributed under different *correlation coefficients* are shown as follows.
 
-![[Example_CorrelationSample2.png|400]]
+![|400](Figs/Example_CorrelationSample2.png)
 
 
 
@@ -210,11 +220,11 @@ Source: (Xing, 2021, A Conceptual Large Autonomous Subsea Freight-Glider for Liq
 
 A design of the subsea glider is shown below.
 
-![[Example_subseaGlider.png]]
+![](Figs/Example_subseaGlider.png)
 
 
 Design parameters include:
 
-![[Screenshot 2024-09-16 at 11.26.53.png]]
+![](Figs/Screenshot%202024-09-16%20at%2011.26.53.png)
  
  Some of them shows distinct correlations. 

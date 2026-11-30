@@ -53,7 +53,7 @@ Shell
 
 ### Truss members
 
-![[demo_trussMember.png|450]]
+![|450](Figs/demo_trussMember.png)
 
 
 The strain can be noted as

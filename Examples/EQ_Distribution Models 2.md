@@ -10,19 +10,25 @@ Then, the PDF for variable $Y=e^Z$ can be found as
 $$f_Y(y) = \frac{1}{y\sigma_y\sqrt{2 \pi}} exp\{-\frac{1}{2}(\frac{\ln y-\mu_z}{\sigma_z})^2\},\; y\geq0$$
 This is the PDF of a lognormal distribution.
 For the lognormal distribution, we have the properties as
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 >$$\mu_Z = \ln \left[ \frac{\mu_Y^2}{\sqrt{\sigma_Y^2 + \mu_Y^2}} \right]$$
 >$$\sigma_Z^2 = \ln \left[ \frac{\sigma_Y^2 + \mu_Y^2}{\mu_Y^2} \right]$$
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Lognormal distribution is one common statistical model for extreme events or large values. For example, we can model the significant wave height $H_s$ as a lognormal distribution. If we have a lognormal distribution, where $\mu=1.8$ and $\sigma=1$, what is the probability that the  $H_s$ exceeds 8[m]?
 >$$f_{Hs}(h) = \frac{1}{h\sigma\sqrt{2 \pi}} exp\{-\frac{1}{2}(\frac{\ln h-\mu}{\sigma})^2\},\; h\geq0$$
 
-![[StandardGuassianTable.png]]
+![](../03_Random%20variables%20and%20probability/Figs/StandardGuassianTable.png)
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >Since $H_s$ follows a lognormal distribution, the term $Z=\ln{H_s}$ follows a normal distribution. If we are going to find out $P(H_s > 8)$, it is equivalent to
 >find out $P(Z > ln(8))$.
 >$$P(Z > ln(8)) = 1-(Z \leq ln(8)) = 1 - F_Z(z)$$
@@ -31,10 +37,14 @@ For the lognormal distribution, we have the properties as
 >
 
 
->[!Question] (use the same parameters as above)
+> [!NOTE]
+> **Question (use the same parameters as above)**
+>
 >What is the probability that the  $H_s$ exceeding 16[m]?
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >Since $H_s$ follows a lognormal distribution, the term $Z=\ln{H_s}$ follows a normal distribution. If we are going to find out $P(H_s > 16)$, it is equivalent to
 >find out $P(Z > ln(16))$.
 >$$P(Z > ln(16)) = 1-(Z \leq ln(16)) = 1 - F_Z(z)$$
@@ -49,20 +59,26 @@ For the lognormal distribution, we have the properties as
 
 The Gumbel distribution is commonly applied in modeling the distribution of  maximum values. The CDF of a Gumbel distribution is as follows
 $$F_X(x) = \exp\{ -\exp\{-\frac{x-\alpha}{\beta} \}\}$$
->[!Properties]
+> [!NOTE]
+> **Properties**
+>
 >Expected value: 
 >$$E[X] = \alpha + 0.57722\beta$$
 >Standard deviation: 
 >$$STD[X] = 1.28255\beta$$
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >For the calculating maximum normal stress at the cross-section of a tower base of a turbine, many-rounds of simulation tests are conducted, under a given load case. For each round of simulation-based test, there exits a maximum value. And if we record the maximum values for every round of test, we can use a Gumbel distribution to describe the statistics. We already estimate that  $E[X_{max}] = 12 [MPa]$ and the standard deviation $STD[X_{max}] = 4 [MPa]$. 
 >
 >What is the probability of having the stress exceeding 20 $[MPa]$?
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >We are going to find out:
 >$$P[X_{max}>20] = 1- P[X_{max}\leq20] = 1-F_{X_{max}}(x)$$
 >$F_{X_{max}}(x)$ is known to follow a Gumbel distribution form, and $E[X_{max}] = 12 [MPa]$, the standard deviation $STD[X_{max}] = 4 [MPa]$. We can estimate the parameters of the Gumbel distribution with:
@@ -86,10 +102,14 @@ $$F_X(x) = \exp\{ -\exp\{-\frac{x-\alpha}{\beta} \}\}$$
 >
 
 
->[!Question] (use the same parameters as above)
+> [!NOTE]
+> **Question (use the same parameters as above)**
+>
 >If each $X_{max}$ is the max of each 3-hour measurement, how can we find the 100-year returned value of $X_{max}$? (The 100-year returned period corresponds to the ULS design check)
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 >The 100-year returned $X_{max}$ corresponds to the probability:
 > $$P(X_{max} > x_{100y}) = 1-F_{X_{max}}(x_{100y}) = \frac{1}{100*2920}$$
 > $\frac{1}{100*2920}$ denotes the probability of an 100-year event happens in a 3-hour duration.
@@ -111,11 +131,15 @@ The PDF for Weibull distribution is given by
 $$f_X(x; \alpha,\beta) = \frac{\alpha}{\alpha}(\frac{x}{\alpha})^{\alpha-1} e^{-(x/\alpha)^\beta}$$
 The CDF is found as 
 $$F_X(x) = 1-e^{-(x/\alpha)^\beta}$$
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >The length of life $X$, in years, of a brace component of a pontoon follows a Weibull distribution, with $\alpha = 0.01$, $\beta = 2$. What is the probability that it does not fail for 8 years of functioning?
 
 
->[!Solution]
+> [!TIP]
+> **Solution**
+>
 > The probability that it does not fail before 8 years of functioning  can be represented by
 > $$P(X> 8) = 1- P(X\leq 8)$$
 > And we correlates the cumulative distribution function of Weibull form

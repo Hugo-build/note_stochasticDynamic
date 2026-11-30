@@ -5,7 +5,9 @@
 An important task within probability theory is to determine the probability density for functions of stochastic variables.
 
 We have a general format of such a question:
-> [!example]
+> [!NOTE]
+> **Example**
+>
 > *Known*: 
 > $X$ is a random variable with known distribution, $F_X(x)$. Another variable, $Y$, is related to $X$ and can be expressed a function of $X$, 
 > $$Y=g(X)$$
@@ -14,7 +16,9 @@ We have a general format of such a question:
 > 
 
 
->[!Tip]
+> [!TIP]
+> **Tip**
+>
 >For a probability function $F_X(x)$, we use Capital letters (eg. $X$) to represent the variable as a convention. And it is put at the footnote of the function $F_X()$. We use lower-case letters (eg. $x$) to represent the value input to the function. 
 >
 >For a function that connects variables (eg. $X \& Y$), we use Capital letters as a convention.
@@ -49,12 +53,14 @@ Now, we need to consider our ==first case==, a function where $Y$ is homogeneous
 
 The hand note is provided as a practice for drawing the map about finding $F_Y(y)$
 *Hand Note:*
-![[IncreadingCDF.png]]
+![](Figs/IncreadingCDF.png)
 
 
 We use an example to understand this better.
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >*Example Question 1:*
 >	A Example is that
 >	 We have a function $g(x)$
@@ -65,24 +71,26 @@ We use an example to understand this better.
 >	 And how about PDF function $f_Y(y)$
 
 *Hand Note Solution:*
-![[Example_increasingCDF.png]]
+![](Figs/Example_increasingCDF.png)
 
 
 
 ### Case 2: Decreasing function for CDF
 
 
-![[DecreasingCDF.png]]
+![](Figs/DecreasingCDF.png)
 
 
 
 ### Case 3: Increasing function for PDF
 
 
-![[IncreasingPDF.png]]
+![](Figs/IncreasingPDF.png)
 
 We still look at the Example Question 1:
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >*Example Question 1:*
 >	An Example is that
 >	 We have a function $g(x)$
@@ -96,7 +104,7 @@ For this time, it is recommended to think about using the relationship between P
 
 
 *Hand Note Solution:*
-![[Example_increasingPDF.png|600]]
+![|600](Figs/Example_increasingPDF.png)
 
 
 
@@ -104,11 +112,13 @@ For this time, it is recommended to think about using the relationship between P
 
 ### Case 4: Decreasing function for PDF
 
-![[DecreasingPDF.png]]
+![](Figs/DecreasingPDF.png)
 
 
 
->[!Tips]
+> [!TIP]
+> **Tip**
+>
 >The tip for not getting mixed in the positive and negative marks is to use an absolute form.
 >$$f_Y(y) = f_X(g^{-1}(y))\cdot|\frac{dx}{dy}|$$
 >We can further clarify on this. If $\frac{dx}{dy}>0$,
@@ -123,11 +133,13 @@ For this time, it is recommended to think about using the relationship between P
 
 
 
-![[Non1to1CDF.png]]
+![](Figs/Non1to1CDF.png)
 
 
 
-> [!summary]
+> [!IMPORTANT]
+> **Summary**
+>
 > 1) Increasing function for CDF: $$F_Y(y) = F_X(g^{-1}(y))$$
 > 2) Decreasing function for CDF: $$F_Y(y) = 1-F_X(g^{-1}(y))$$
 > 3) Increasing function for PDF: $$f_Y(y) = f_X(g^{-1}(y))\cdot\frac{dx}{dy}$$
@@ -143,7 +155,7 @@ For this time, it is recommended to think about using the relationship between P
 # **3. Functions of several variables**
 
 
-![[dualVarPDF.png]]
+![](Figs/dualVarPDF.png)
 ### Background
 
 For a single variable, if we have a random variable X with PDF $f_X(x)$, and we define a new random variable $Y = g(X)$, we can find the PDF of Y using the transformation formula:
@@ -185,7 +197,9 @@ $$J = \left[\frac{\partial x_i}{\partial y_j}\right]$$
 where $\frac{\partial x_i}{\partial y_j}$ is the partial derivative of $x_i$ with respect to $y_j$.
 
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >Let's consider a simple 2D example. Suppose we have random variables X and Y with joint PDF $f_{X,Y}(x,y)$, and we want to transform to polar coordinates:
 >$$\begin{align*}
 R &= \sqrt{X^2 + Y^2} \\
@@ -209,9 +223,10 @@ R &= \sqrt{X^2 + Y^2} \\
 
 ### Proof of PDF Transformation Formula (2D case)
 
->[!Hint]
+> [!TIP]
+> **Hint**
 >
-![[Jacobian_rectangularArea.jpg]]
+![](Figs/Jacobian_rectangularArea.jpg)
 
 
 Let $(X, Y)$ be a pair of random variables with joint PDF $f_{X,Y}(x,y)$.
@@ -293,11 +308,13 @@ The n-dimensional version of the formula is thus a natural generalisation of the
 
 In the Chapter of [[Random Variables]], we have introduced the moments in statistics.
 
->[!Review]
-We have the $n th$ Moment:
-$$E[X^n] = \mu_X^{(n)} = \int_{-\infty}^{+\infty} x^n f_X(x) dx$$
-One example is the expected value (Expectancy) (1st order moment):
-$$E[X] =\mu_X = \mu_X^{(1)} =  \int_{-\infty}^{+\infty} x f_X(x) dx$$
+> [!IMPORTANT]
+> **Review**
+>
+> We have the $n th$ Moment:
+> $$E[X^n] = \mu_X^{(n)} = \int_{-\infty}^{+\infty} x^n f_X(x) dx$$
+> One example is the expected value (Expectancy) (1st order moment):
+> $$E[X] =\mu_X = \mu_X^{(1)} =  \int_{-\infty}^{+\infty} x f_X(x) dx$$
 
 Now we have a variable $Y$, which is expressed a s a function of another variable $X$ as $Y=g(X)$. The expected value of $Y$ is given as:
 $$E[Y] = E[g(X)] = \int_{-\infty}^{+\infty}g(x)f_X(x)dx$$

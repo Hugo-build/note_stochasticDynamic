@@ -1,6 +1,6 @@
 
 
-![[example_sample_population.jpeg|600]]
+![|600](Figs/example_sample_population.jpeg)
 
 (Source:[Why is Sampling Important? (linkedin.com)](https://www.linkedin.com/pulse/why-sampling-important-vithika-agrawal))
 
@@ -25,7 +25,9 @@ In the previous chapter of [[Random Variables]], we have learned about stochasti
 $$\{x_1^*\leq x_2^*\leq x_3^*\leq ...\leq x_n^*\}$$
 
 For the sample, important statistical properties are found as
->[!Caution]
+> [!CAUTION]
+> **Caution**
+>
 >The following statistical properties are about the ==sample==. These are different from those about the ==variables==. However, later on, we would elaborate on the connections with respect to the properties of samples vs. variables. 
 
 Mean value:
@@ -40,11 +42,15 @@ $$g_2 = \frac{\frac{1}{n} \sum_{i=1}^{n} (x_i-\bar{x})^4}{[\frac{1}{n-1} \sum_{i
 Sample distribution function:
 $$\hat{F}_X(x_k) = \frac{k}{n+1}$$
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 > - The mean value we use "$n$" samples, but why do we use "$n-1$" in the calculation of variance?
 > - The sample distribution function uses "$n+1$" instead of "$n$", why is that?
 
->[!Answer]
+> [!TIP]
+> **Answer**
+>
 >(1)
 > The use of $n-1$ instead of n in calculating variance is related to the concept of degrees of freedom and sample versus population variance.
 > - *Bessel's correction:* Using $n-1$ is known as Bessel's correction. It helps to correct the bias in the estimation of population variance when using a sample 
@@ -88,7 +94,9 @@ $$\hat{F}_X(x_k) = \frac{k}{n+1}$$
 
 
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >2-parameter Weibull distribution -> probability paper
 > The CDF function of a 2-parameter Weibull distribution is noted as
 > $$F_X(x) = 1-exp\{ -(\frac{x}{\alpha})^\beta \} \; ; x\geq 0$$
@@ -101,7 +109,9 @@ $$\hat{F}_X(x_k) = \frac{k}{n+1}$$
 > $$\beta ln(x) - \beta ln(\alpha) = ln(-ln(1-F_X(x))) $$
 
 
->[!question]
+> [!NOTE]
+> **Question**
+>
 >Gumbel distribution -> probability paper
 >The CDF function of a Gumbel distribution is noted as
 >$$F_X(x) = exp\{-exp\{-(\frac{x-\alpha}{\beta})\}\}$$
@@ -163,7 +173,9 @@ The $ith$ moment of the probability model is found as
 $$\mu_X^{(i)}(\theta_1,\theta_2,...,\theta_m) = \int x^{i}f_X(x; \theta_1,\theta_2,...,\theta_m)$$
 If we have a sample of $X$ as $\{x_1, x_2, ..., x_n\}$, we can calculate the moment for the samples
 $$M_x^{(i)} = \frac{1}{n}\sum_{j=1} x_j^i$$
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >The principle behind:
 >The moments of the model are assumed to be equal to the moments of the sample, if the sample is sufficient. 
 >$$\mu_X^{(i)}(\theta_1,\theta_2,...,\theta_m) =M_x^{(i)}; \;\;(i=1,2,...,m)$$
@@ -175,7 +187,9 @@ $$M_x^{(i)} = \frac{1}{n}\sum_{j=1} x_j^i$$
 | $$\sigma_X^2 = Var[X] =\int_{-\infty}^{\infty}(x-\mu_X)^2f_X(x)dx$$ | $$s_X^2 = \frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar{x})^2$$                                                        |
 | $$\gamma_1 = \frac{E[(X-\mu_X)^3] }{\sigma_X^3} $$                  | $$g_1 = \frac{\frac{1}{n}\sum_{i=1}^{n}(x_i-\bar{x})^3}{[\frac{1}{n-1}\sum_{i=1}^{n}(x_i-\bar{x})^2]^{3/2}}$$ |
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >We have a sampled annual maximum $Hs$ in order:
 >$$\mathbf{x} = [9.9, 10.2, 10.5, 10.6, 11.2, 12, 12.6, 13.5, 14.6]^T$$
 >And we use the Gumbel distribution to estimate the cumulative density function (CDF). The general form of Gumbel CDF is noted as 
@@ -186,7 +200,9 @@ $$M_x^{(i)} = \frac{1}{n}\sum_{j=1} x_j^i$$
 
 
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >we use the Weibull distribution to estimate the cumulative density function (CDF). The general form of Weibull CDF is noted as
 >$$F_X(x) = 1-exp\{-(x/\alpha)^\beta\}; \;\; x\geq 0$$
 >
@@ -213,7 +229,9 @@ We got a mathematical form similar to the joint distribution, but the function i
 
 The so-called maximum likelihood estimator is aimed at estimating the parameters $\vec{\theta} = [\theta_1,\theta_2,...,\theta_m]$ while maximizing the likelihood function $L(\theta)$. Before that, we need to clarify the basic assumptions.
 
->[!Assumption]
+> [!NOTE]
+> **Assumption**
+>
 >$\frac{\partial L}{\partial \theta_j}$ and  $\frac{\partial^2 L}{\partial \theta_j^2}$ exits for all possible $\theta_j$
 >The sample space for $X$ does not depend on the parameters $\vec{\theta}$
 
@@ -223,10 +241,14 @@ $$\frac{\partial L}{\partial \theta_j}|_{\hat{\theta_j}} = 0 ;\;\; (j=1,2,...,m)
 $$\frac{\partial^2 L}{\partial \theta_j^2}|_{\hat{\theta_j}}<0 ;\;\; (j=1,2,...,m)$$
 This means that at the estimate of $\theta$, noted as $\hat{\theta}$ , if we find the first order partial derivative of $L$ to be zero, and second order partial derivative is negative, ideally, we are finding the maximum of the likelihood function $L$. 
 
->[!Caution]
+> [!CAUTION]
+> **Caution**
+>
 >When we are searching for the maximum, we aim at finding the global maximum instead of the local maximum. 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >Quite often, it is convenient to work with natural logarithm  of $L(\vec \theta)$, we note
 >$$l(\theta) = \ln L(\theta)$$
 >in order to find the maximum likelihood.
@@ -257,7 +279,9 @@ This means that at the estimate of $\theta$, noted as $\hat{\theta}$ , if we fin
 | **Use case**       | When data are grouped into bins   | When testing raw ordered data              |
 
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Some statistical counts are performed to get the counts of values between an interval. For example, below -2.50, there is only 1 case; between -2.50 and -2.00, there is 0 cases and etc..
 >The data is assumed to follow a Gaussian distribution/Normal distribution, and how would u justify this in both Chi square test?
 >
@@ -285,13 +309,15 @@ This means that at the estimate of $\theta$, noted as $\hat{\theta}$ , if we fin
 | 2.25      | 2      |
 
 
->[!solution]
+> [!TIP]
+> **Solution**
+>
 > The frequencies of each interval can be plotted in a histogram as the columns in the figure.
 >  For a Gaussian distribution, we can infer the parameters through moment estimation.
 >  
 >  $$\mu = \bar{x} = \sum_i^n\frac{1}{2}(x_{i-1} +x_i) \frac{f_i}{\sum_i^n f_i}\Delta x = -0.04$$
 >  $$\sigma = s_X = \sum_i^n (\frac{1}{2}(x_{i-1} +x_i)-\bar{x})^2 \frac{f_i}{\sum_i^n f_i}\Delta x = 0.93$$
-![[hitsogram.png|600]]
+![|600](Figs/hitsogram.png)
 > The data is estimated to follow a Gaussian distribution $g_E(x)\sim\mathbf{N}(-0.04, 0.93)$
 > For the Chi-square test, we let each $O$ be the frequency we have from raw data, each $f_i$. And we have estimated frequencies as $E_i = \sum_i^n f_i\cdot g_E(\frac{1}{2}(x_{i-1} +x_i))$
 > $$\chi_{obs}^2 = \sum_{i=1}^{n} \frac{(O_i-E_i)^2}{E_i} = 23.8$$
@@ -357,13 +383,17 @@ writematrix([["Bin Edges", "Counts"]; num2cell(histData)], ...
 # **6. Confidence interval**
 
 
->[!Problem]
+> [!NOTE]
+> **Problem**
+>
 >Assume that we have a random sample for the variable $X$ as $\{x_1, x_2, ..., x_n\}$. We use an estimator $\hat\Theta$ to find out suitable estimate $\hat\theta$ of the parameters that exist in the PDF function for variable $X$. 
 >
 >However, even the most efficient unbiased estimator is unlikely to estimate the population parameter exactly. 
 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >If is recommended to determine an interval within which we can expect to find the value of the parameter. Such an interval is called an interval estimate.
 >
 >A confidence interval is an interval $[\hat\theta_L, \hat\theta_U]$, within which high probability will come to contain the value of the unknown parameter $\theta$.
@@ -373,17 +403,21 @@ writematrix([["Bin Edges", "Counts"]; num2cell(histData)], ...
 The confidence interval $[\hat\theta_L, \hat\theta_U]$ is a so-called $(1-\alpha)100\%$ confidence interval for $\theta$ if: $$P(\hat\Theta_L<\theta< \hat\Theta_U) = 1-\alpha$$
 Here, $\alpha \in (0,1)$, and we have a probability of $1-\alpha$ of selecting a random sample that will produce an interval containing $\theta$. 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >$1-\alpha$ is the confidence coefficient or the degree of confidence; $\hat{\theta_L}$ and $\hat{\theta_U}$ are the lower and upper confidence limits. 
 
 
 As we mentioned, the confidence interval $[\hat\theta_L, \hat\theta_U]$ is a  $(1-\alpha)100\%$ confidence interval for $\theta$, the confidence level looks like:
-![[confInterval.png]]
+![](Figs/confInterval.png)
 
 If we have $90\%$ confidence for $\theta$, $\alpha = 10\%$, and we found at the two ends we have $5\%$ confidence for $\theta$ gets out of $[\hat\theta_L, \hat\theta_U]$. 
 
 
->[!important]
+> [!IMPORTANT]
+> **Important**
+>
 >There are often cases that it is difficult to compute a confidence intervals from theory.
   An alternative method is to use resampling technique (Monte Carlo Simulations) to find the confidence intervals (bootstrap confidence intervals).
   Such method allows to set confidence intervals without having to make unreasonable assumptions. This will be introduced in the [[Monte Carlo Simulations]] lecture.

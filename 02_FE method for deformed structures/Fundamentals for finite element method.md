@@ -1,9 +1,10 @@
 
 
-![[FEM_truss_demo_preface.png|200]]
+![|200](Figs/FEM_truss_demo_preface.png)
 
 
->[! Note]
+> [!NOTE]
+> **Note**
 >
 > Finite Element Method (FEM) is one widely accepted approach to make PDEs (partial differential equations) solvable with modern binary computers. The ==general FEM== can be used for solving a wide range of applications in terms of solid mechanics, fluid mechanics, heat transfer and others. In a ==narrower scope==, FEM is often referred to solving unknown displacements of solid structures. 
 > 
@@ -25,10 +26,12 @@ An admissible displacement must satisfy the following conditions:
 - (b) the essential or kinematic boundary conditions
 - (c) the conditions at initial time ($t_1$) and final time ($t_2$)
 
->[!Important]
-Condition (a) --> ensures that the displacements are continuous in the problem domain.
-Condition (b) --> ensures that the displacement constraints are satisfied.
-Condition (c) --> requires that the displacement history to satisfy the constraints at the initial and final times.
+> [!IMPORTANT]
+> **Important**
+>
+> Condition (a) --> ensures that the displacements are continuous in the problem domain.
+> Condition (b) --> ensures that the displacement constraints are satisfied.
+> Condition (c) --> requires that the displacement history to satisfy the constraints at the initial and final times.
 
 Mathematically, the Hamilton's principle can be found as
 $$\delta \int_{t_1}^{t_2} L \; dt = 0$$
@@ -82,7 +85,7 @@ A weak form is often an integral form and it requires a weaker continuity on the
 
 **Finite element method (FEM)**
 
-![[FEM_proceedure_simple.png]]
+![](Figs/FEM_proceedure_simple.png)
 
 
 
@@ -92,9 +95,10 @@ A weak form is often an integral form and it requires a weaker continuity on the
 
 #### A) Domain discretization 
 
->[!example] 
+> [!NOTE]
+> **Example**
 
-![[example1_nodeConnect.png]]
+![](Figs/example1_nodeConnect.png)
 
 Numbering of nodes and  elements:
 
@@ -113,9 +117,10 @@ Clarifying the connectivity:
 | 5       |    5     |    6     |
 | 6       |    6     |    7     |
 
->[!example] 
+> [!NOTE]
+> **Example**
 
-![[example2_nodeConnect.png]]
+![](Figs/example2_nodeConnect.png)
 
 Numbering of nodes and  elements:
 
@@ -137,14 +142,14 @@ Clarifying the connectivity:
 #### B) Displacement integration
 The integration process is a process to ensemble the integrated equations that are established in ==local coordinations== to the ==global coordinate== system.
 
-![[localAndGlobalCoord.png]]
+![](Figs/localAndGlobalCoord.png)
 In the above figure, there is one global coordinate system, and for three elements, there
 are three local coordinates.
 For elements (members) in FEM, the weak form integrals are formulated in the local coordinate systems. The convenience is obtained due to same mathematical descriptions can be given to each element likewise. 
 
 **Example of bar with two nodes**
 Considering an element with only axial DoF at each node, it has two element-wise DoFs, as shown in the figure below.
-![[example_1dBarShape.png]]
+![](../01_modeling%20floating%20system/Figs/example_1dBarShape.png)
 
 
 In the weak-form sense, we construct an algebraic expression to link between the nodal displacements $\mathbf{d_e} =[u_1, u_2]^T$ and the deformation over the continuous bar element $u(x)$.
@@ -156,7 +161,9 @@ $\mathbf{N}(x)$ is known as the shape function, at given $x$, $\mathbf{N}(x) \in
 For this bar element, the shape function can be established as
 $$\mathbf{N}(x) = [1-\frac{x}{l_e}, \frac{x}{l_e}]$$
 $$u(x) = \mathbf{N}(x) \;\mathbf{d_e}  = [1-\frac{x}{l_e},\; \frac{x}{l_e}] [u_1, u_2]^T$$
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >How is $\mathbf{N}(x) = [1-\frac{x}{l_e}, \frac{x}{l_e}]$ obtained?
 
 In the weak-form context, we use a set of assumed displacements to satisfy the Hamilton's principle. With two nodes at a bar element, the linear approximation makes sense, since two points can confirm a straight line. We can try to write
@@ -282,7 +289,7 @@ The $\mathbf{k_e}$ matrices can be unified as long as same types of elements are
 #### E) Assembly in global coordinate system
 
 The example problem can be found as follows:
-![[example1_assembly.png]]
+![](Figs/example1_assembly.png)
 There are 2 bar (truss) elements connected at three nodes. 
 There are 2 DoFs per element, and in total 3 DoFs for the structure. 
 
@@ -387,8 +394,10 @@ Each mode represents individual and independent vibration mode. Each mode can be
 $$\ddot{q}_j + 2\zeta_i\omega_j \dot{q}_j + \omega_j^2 q_j = \frac{\boldsymbol{\phi}_j \mathbf{F}(t)}{\boldsymbol{\phi}^T_j \mathbf{M} \boldsymbol{\phi}_j}$$
 Each $q_j$ is a harmonic function $q_j = sin(\omega_j t + \theta_j)$, if $\mathbf{F}(t)$ is a vector of harmonic load functions.
 
->[!Important]
-Such an ODE is in similar form to the equations in [[Modeling single-DoF Linear System]]. The eigen frequency (natural frequency) is the frequency about the vibrational mode. The DAF or amplitude of transfer function for such linear ODE finds its peak at natural frequency. For structures such as a tower for wind turbine, the exact damping is not certain. Resonance can be an issue for low damping scenarios.
+> [!IMPORTANT]
+> **Important**
+>
+> Such an ODE is in similar form to the equations in [[Modeling single-DoF Linear System]]. The eigen frequency (natural frequency) is the frequency about the vibrational mode. The DAF or amplitude of transfer function for such linear ODE finds its peak at natural frequency. For structures such as a tower for wind turbine, the exact damping is not certain. Resonance can be an issue for low damping scenarios.
 
 
 

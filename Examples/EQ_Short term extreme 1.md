@@ -2,8 +2,10 @@
 
 If we have already obtained the power spectrum of response $Y$ as $S_{YY}(\omega) = |H(\omega)|^2 S_{XX}(\omega)$, with given pair of $H_s, T_p$, each sea state yields a known $S_{XX}(\omega)$, and we get the corresponding $S_{YY}(\omega)$ for that sea state. We can create many time series under given $H_s, T_p$. Each time series is 3-hour length, typically.
 
->[!Hint]
-![[Screenshot 2025-10-29 at 12.58.35.png]]
+> [!TIP]
+> **Hint**
+>
+> ![](../10_short%20term%20and%20long%20term%20statisitcs/Figs/Screenshot%202025-10-29%20at%2012.58.35.png)
 
 
 #### (a)

@@ -8,7 +8,9 @@ A sample of a variable X is assumed to follow an exponential distribution:
 $$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \;\; x\geq0$$
 The parameter, $\lambda$, can be estimated by $\bar{x}$, which is the sample mean of a sample with size $N = 20$. The customer has required that the standard deviation of the estimate for $\lambda$ should be less than $2.5\%$ of the mean. 
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >For an exponential distribution
 >$$F_X(x) = 1-exp\{-\frac{x}{\lambda}\}; \;\; x\geq0$$
 > $$E[X] = \lambda$$
@@ -18,7 +20,8 @@ The parameter, $\lambda$, can be estimated by $\bar{x}$, which is the sample mea
 > $$Var[aX+bY] = a^2Var[X] + b^2Var[Y]$$
 
 ###### *A1)*
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Is the actual sample size of 20 large enough to fulfill the customer's requirement? What would you recommend?
 
@@ -28,12 +31,14 @@ We have collected 20 observations for the annual maximum significant wave height
 {11.9, 8.9, 9.4, 12.2, 11.5, 11.5, 12.8, 10.5, 14.5, 10.7, 11.5, 13, 9.4, 12.1, 9, 9.5, 12.3, 9.9, 9.4, 8.8} [m]
 
 ###### *B1)*
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Select a proper probabilistic model. Indicate adequacy of your choice by plotting data in a proper probability paper. (Hint: choose from Weibull and Gumbel distributions)
 
 *B2)*
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Estimate the parameters of the chosen probabilistic model using method of moments. Show fitted model together with the empirical distribution from the data.
 
@@ -49,7 +54,9 @@ Suppose that $X(t)$ is a zero-mean stationary stochastic process with autocorrel
 ### (A1) (**optional**)
 
 Can you prove that 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >$$R_{X\dot{X}}(\tau) = \frac{d}{d\tau} R(\tau)$$
 >$$R_{\dot X\dot{X}}(\tau) = -\frac{d^2}{d\tau^2} R(\tau)$$
 >$$R_{X\ddot{X}}(\tau) = \frac{d^2}{d\tau^2} R(\tau)$$
@@ -57,7 +64,8 @@ Can you prove that
 
 
 ### (A2)
->[!Question]
+> [!NOTE]
+> **Question**
 >
 Suppose now $R(\tau)$ is given $R(\tau)=\cos(\omega \tau)$, where $\omega$ is known. 
 
@@ -78,11 +86,15 @@ $X(t)$ is a zero-mean stationary stochastic process with spectral density functi
 
 $$S_{XX} = \frac{A}{\Omega} \exp{(-\frac{\omega^2}{4\Omega^2})}$$
 ### (A1) 
->[!Question]
-Determine the spectral density function for $\dot{X}(t)$, $S_{\dot X \dot X}(\omega)$ and  $\ddot{X}(t)$, $S_{\ddot X \ddot X}(\omega)$. 
+> [!NOTE]
+> **Question**
+>
+> Determine the spectral density function for $\dot{X}(t)$, $S_{\dot X \dot X}(\omega)$ and  $\ddot{X}(t)$, $S_{\ddot X \ddot X}(\omega)$. 
 
 
->[!Tip]
+> [!TIP]
+> **Tip**
+>
 >$$S_{XX} = \frac{1}{2\pi}\int_{-\infty}^{\infty} R_{XX}(\tau)e^{-i\omega \tau} d\tau$$
 >$$R_{XX} = \int_{-\infty}^{\infty} S_{XX}(\tau)e^{i\omega \tau} d\tau$$
 >We take the 2nd order derivative of the auto-correlation function $R_{XX}(\tau)$, we shall have:
@@ -126,10 +138,14 @@ And then,
 
 
 ### (A2)
->[!Question]
-Determine the auto-correlation function for $𝑋(𝑡)$: $𝑅_{XX}(𝜏)$.
+> [!NOTE]
+> **Question**
+>
+> Determine the auto-correlation function for $𝑋(𝑡)$: $𝑅_{XX}(𝜏)$.
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >$$\int_{0}^{\infty} e^{-at^2} dt = \frac{1}{2}\sqrt{\frac{\pi}{a}} e^{-x^2/a}$$
 
 
@@ -140,6 +156,8 @@ It is required that the correlation coefficient between the wave elevation at �
 $$\rho_{X(t)X(t+\Delta t)} > 0.95$$
 This requirement is to ensure a good prediction of the elevation at time 𝑡 + Δ𝑡 from $X(t)$.  
 
->[!Question]
-Based on the information and the results from (A2), determine the critical value of Δ𝑡 when Ω is given to fulfill the requirements.
+> [!NOTE]
+> **Question**
+>
+> Based on the information and the results from (A2), determine the critical value of Δ𝑡 when Ω is given to fulfill the requirements.
 

@@ -1,5 +1,5 @@
  
-![[Illustration_realizations.png]]
+![](Figs/Illustration_realizations.png)
 
 ---
 # Review on co-variance
@@ -16,7 +16,9 @@ The Cauchy-Schwarz inequality is a powerful tool for finding the boundary of inn
 In statistical analysis, Cauchy-Schwarz inequality can be used for finding the boundaries of coupled moments (a type of inner product). The very commonly applied inequality can be expressed as 
 $$E[XY]^2 \leq E[X^2]E[Y^2] $$
 The prove goes as follows: 
->[!Prove]
+> [!TIP]
+> **Prove**
+>
 >First, let's consider a function $g(t)$ defined as: $g(t) = E[(X + tY)²]$ Where $t$ is a real number, and $X$ and $Y$ are random variables.
 >Since $g(t)$ is the expectation of a squared term, it must be non-negative for all real $t$, for all $t \in \mathbb{R}$.
 >We can expand $f(t)$
@@ -91,7 +93,9 @@ $X(t):$ similar to the notation used in [[Random Variables]] , we use capital le
 
 $x(t),\;\; x_j(t)\;\;(j=1,2,...,m)$ : We use lower-case letters to denote the realizations of the stochastic process  $X(t)$.
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >For example, we can have
 >- $x_1(t)$ as a realization of $X(t)$ at any time or time step.
 >- $x_2(t)$ as a realization of $X(t)$ at any time or time step.
@@ -100,9 +104,11 @@ $x(t),\;\; x_j(t)\;\;(j=1,2,...,m)$ : We use lower-case letters to denote the re
 >This is shown in the figure below.
 
 
-![[Example_realizations.png]]
+![](Figs/Example_realizations.png)
 
->[!Caution]
+> [!CAUTION]
+> **Caution**
+>
 >Along the axis of time, each realization varies against the time. 
 >If we look at each realization at the same time, different values may appear.
 
@@ -146,7 +152,9 @@ $$
 
 ### Stationary process
 
->[!Hint]
+> [!TIP]
+> **Hint**
+>
 >- We focus on the stochastic process varying against time in this context.
 >- **''Stationary"** refers to the probability distributions, not the samples. 
 
@@ -154,13 +162,15 @@ $$
 
 For a stochastic process, if the probability distributions obtained for the ensemble does not depend on absolute time, this stochastic process is called a **stationary process**.
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >How to define *'does not depend on absolute time'* ?
 
 Firstly, if the probability distribution does not depend on time for any ensemble, the 1st order probability density function should be equal for any ensemble.
 $$f_{\{X\}}(x^{(1)}; t_1) = f_{\{X\}}(x^{(2)}; t_2) = ... f_{\{X\}}(x^{(n)}; t_n)$$
 
-![[Example_1stPDF.png|500]]
+![|500](Figs/Example_1stPDF.png)
 
 
 And then, for any time interval, which can be defined as $\tau = t_j- t_i$ for any $i,j \in n$ and $j>i$ , the joint probability density function should be equal.
@@ -174,7 +184,7 @@ $$\begin{aligned}
 \end{aligned}$$
 
 
-![[Example_2ndPDF.png]]
+![](Figs/Example_2ndPDF.png)
 
 
 
@@ -190,10 +200,12 @@ Based on these annotations, we classify the stationary process into strong stati
 - **Strong stationarity:** If $nth$ order PDF can be obtained, and we found  $1st,2nd,...nth$ PDFs are independent of time. The process can be called as strong stationary process. Or we say, the stochastic process is of strong stationarity.
 - **Weak stationarity:** If $nth$ order PDF can be obtained, and we found  $1st,2nd$  PDFs are independent of time. The process can be called as strong stationary process. Or we say, the stochastic process is of strong stationarity.
 
-![[Example_wayneGraph.png|560]]
+![|560](Figs/Example_wayneGraph.png)
 
 
->[!Note]
+> [!NOTE]
+> **Note**
+>
 >Usually, if the condition for weak stationarity is satisfied by a stochastic process, we just call it a stationary process, since the condition for strong stationarity is over strict sometimes.
 >
 >Definition can be further checked in [Stationary process - Wikipedia](https://en.wikipedia.org/wiki/Stationary_process)
@@ -244,7 +256,9 @@ Another important concept is the **correlation coefficient**, this is defined as
 $$\rho_{XX} = \frac{Cov[X(t), X(t+\tau)] }{\sigma_X^2} = \frac{E[\{x(t)-\mu_X\}\{x(t+\tau)-\mu_X\}]}{\sigma_X^2} = \frac{R_{XX}(\tau)-\mu_X^2}{\sigma_X^2}$$
 
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >1. $R_{XX} (\tau) =E[X(t)X(t+\tau)]$ is an even function of $\tau$
 > $$\begin{aligned}R_{XX} (\tau) = &E[X(t)X(t+\tau)] \\
 > \\
@@ -272,7 +286,9 @@ $$\rho_{XX} = \frac{Cov[X(t), X(t+\tau)] }{\sigma_X^2} = \frac{E[\{x(t)-\mu_X\}\
 >$$R_{XX}(0) \geq 0$$
 
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >4. $R_{XX}(\tau) \leq R_{XX}(0)$
 >[Cauchy–Schwarz inequality - Wikipedia](https://en.wikipedia.org/wiki/Cauchy%E2%80%93Schwarz_inequality)
 >We have the prove for $-\sigma_X \sigma_Y \leq Cov[X,Y] \leq \sigma_X \sigma_Y$. And we can get
@@ -287,7 +303,9 @@ $$\rho_{XX} = \frac{Cov[X(t), X(t+\tau)] }{\sigma_X^2} = \frac{E[\{x(t)-\mu_X\}\
 
 
 
->[!Example]
+> [!NOTE]
+> **Example**
+>
 >Given a sine wave function, 
 >$$\zeta = \zeta_a sin(\omega t + \epsilon)$$
 >We can set 
@@ -299,7 +317,7 @@ $$\rho_{XX} = \frac{Cov[X(t), X(t+\tau)] }{\sigma_X^2} = \frac{E[\{x(t)-\mu_X\}\
 
 The conversion from a sine wave time series to its auto-correlation can be demonstrated as follows
 
-![[Example_autoCorre_sineWave.png]]
+![](Figs/Example_autoCorre_sineWave.png)
 
 
 
@@ -310,7 +328,9 @@ The cross-correlation function between two different stationary stochastic proce
 $$\begin{aligned}R_{XY}(\tau) = E[X(t)Y(t+\tau)]\\
 R_{YX}(\tau) = E[Y(t)X(t+\tau)]\end{aligned}$$
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >Is $R_{XY}(\tau) = R_{YX}(\tau)$ true?
 
 Prove:
@@ -326,7 +346,9 @@ R_{XY}(-\tau) &= E[X(t')Y(t'-\tau)]\\
 R_{YX}(\tau) &= R_{XY}(-\tau)
 \end{aligned}$$
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >1. $R_{YX}(\tau) = R_{XY}(-\tau)$
 >2. $-\sigma_X\sigma_Y + \mu_X\mu_Y  \leq R_{XY}(\tau) \leq \sigma_X\sigma_Y + \mu_X\mu_Y$
 >3. $R_{XY}(\tau\rightarrow \infty) \rightarrow \mu_X\mu_Y, R_{YX}(\tau\rightarrow \infty) \rightarrow \mu_Y\mu_X$

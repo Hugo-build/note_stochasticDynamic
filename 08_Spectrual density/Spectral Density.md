@@ -1,13 +1,15 @@
 
 
-![[Example_fourierAnalysis.jpeg]]
+![](Figs/Example_fourierAnalysis.jpeg)
 
 
 
 
 Please take the following questions before starting on this lesson.
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 >- Why is frequency important?
 >- Why do we need spectrum in frequencies?
 >- How is the spectrum in frequencies obtained?
@@ -17,7 +19,7 @@ Please take the following questions before starting on this lesson.
 ---
 # **1. Stochastic   - from time domain to frequency domain**
 
-![[Example_fourier.gif]]
+![](Figs/Example_fourier.gif)
 (Source: [The Fourier Transform and its Application in Machine Learning](https://medium.com/the-modern-scientist/the-fourier-transform-and-its-application-in-machine-learning-edecfac4133c))
 
 
@@ -59,7 +61,9 @@ $$R_{XX}(\tau=0) = \int_{-\infty}^{\infty} S_{XX}(\omega)d\omega$$
 $$E[X^2] = \int^{\infty}_{-\infty} S_{XX}(\omega)d\omega$$
 2. For a zero mean stochastic process, $S_{XX}(\omega)$ is the cosine transform of $R_{XX}$. $S_{XX}(\omega)$ is an even function of $\omega$. Consequently, $S_{XX}(\omega)$ is  a real quantity. 
 
->[!Prove]
+> [!TIP]
+> **Prove**
+>
 >$$S_{XX}(\omega) = \frac{1}{2\pi} \int_{-\infty}^{\infty} R_{XX}(\tau)e^{-i\omega \tau} d\tau$$
 >According to Eular's equation,
 >$$e^{iA} = \cos A + i\sin A$$
@@ -101,13 +105,13 @@ S_{XX}(\omega)=&\frac{1}{2\pi} \int_{-\infty}^{\infty} R_{XX}(\tau)\cos \omega \
 A narrow band process is one whose spectral occupies only a narrow band of
 frequencies.
 
-![[Example_narrowband.png]]
+![](Figs/Example_narrowband.png)
 
 
 
 A broad band process is one whose spectral occupies a broad band of frequencies.
 
-![[Example_wideBand.png]]
+![](Figs/Example_wideBand.png)
 
 
 
@@ -117,7 +121,9 @@ A broad band process is one whose spectral occupies a broad band of frequencies.
 ----
 # **4. Differentiation of Stochastic Process**
 
->[! Question]
+> [!NOTE]
+> **Question**
+>
 >If we have the displacement of a moving object (floating structure, flexible structure), noted as $\eta(t)$. And we have the auto-correlation as $R_{\eta\eta}(\tau)$, as well as its power spectrum as $S_{\eta\eta}(\tau)$. 
 > 
 > We further investigate into the statistical properties of the velocity $\dot{\eta}$ (or noted as $\frac{d\eta}{dt}$) and acceleration $\ddot{\eta}$ (or noted as $\frac{d^2\eta}{dt^2}$) . 
@@ -170,7 +176,9 @@ $$\begin{aligned}R_{X\dot{X}}(\tau) = &E[X(t) \dot X(t+\tau)] \\
 
 
 
->[!Done]
+> [!TIP]
+> **Done**
+>
 >$$R_{X\dot{X}}(\tau) = \dot R_{XX}(\tau) = \frac{d}{d\tau} R_{XX}(\tau)$$
 >$$R_{\dot{X}X}(\tau) = -\dot R_{XX}(\tau) = -\frac{d}{d\tau} R_{XX}(\tau)$$
 
@@ -196,7 +204,9 @@ $$\begin{aligned}R_{\dot{X}\dot{X}}(\tau) =& E[\dot X(t)\dot X(t+\tau)] \\
 =& -\frac{d^2}{d\tau^2} R_{XX}(\tau)\\
 =& -\ddot R_{XX}(\tau)
 \end{aligned}$$
->[!Done]
+> [!TIP]
+> **Done**
+>
 > $$R_{\dot{X}\dot{X}}(\tau) = -\frac{d^2}{d\tau^2} R_{XX}(\tau) = -\ddot R_{XX}(\tau)$$
 
 
@@ -218,7 +228,9 @@ $$\frac{d}{d\tau} R_{XX}(0) = \dot R_{XX}(0) = 0$$
 $$\frac{d^2}{d\tau^2}R_{XX}(0)  =\ddot R_{XX}(0)  <0$$
 Then, we shall have
 
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >1. $R_{XX}(\tau)$ is an even function of $\tau$.
 >2. If the mean of $X(t)$ is $\mu_X$, and the variance is $\sigma_X^2$, we have
 >$$R_{XX}(0) = \mu_X^2 + \sigma_X^2 = E[X(t)^2]$$
@@ -238,7 +250,9 @@ $$\begin{aligned}R_{X \ddot X}(\tau)  =& E[X(t)\ddot X(t+\tau)] \\
 =& \ddot R_{XX}(\tau)
 \end{aligned}$$
 
->[!Done]
+> [!TIP]
+> **Done**
+>
 > $$R_{X \ddot X}  = \frac{d^2}{d\tau^2} R_{XX}(\tau)$$
 
 
@@ -267,7 +281,9 @@ $$\begin{aligned}R_{\ddot X X}(\tau)
 
 \end{aligned}$$
 
->[!Done]
+> [!TIP]
+> **Done**
+>
 > $$R_{\ddot X X }  = \frac{d^2}{d\tau^2} R_{XX}(\tau) = R_{X \ddot X }$$
 
 
@@ -282,7 +298,9 @@ $$\begin{aligned}R_{\ddot{X}\ddot{X}}(\tau) =& E[\ddot X(t)\ddot X(t+\tau)] \\
 =& \frac{d^2}{d\tau^2} (\frac{d^2}{d\tau^{2}}R_{XX}(\tau))\\
 =& \frac{d^4}{d\tau^4} R_{XX}(\tau)\\
 \end{aligned}$$
->[!Done]
+> [!TIP]
+> **Done**
+>
 > $$R_{\ddot{X}\ddot{X}}(\tau) = \frac{d^4}{d\tau^4} R_{XX}(\tau)$$
 
 
@@ -296,7 +314,9 @@ $$\begin{aligned}R_{\ddot{X}\ddot{X}}(\tau) =& E[\ddot X(t)\ddot X(t+\tau)] \\
 
 We still assume $X(t)$ as a stationary process ( stationary stochastic process ).
 
->[!Question]
+> [!NOTE]
+> **Question**
+>
 > If the Spectral density $S_{XX}(\omega)$ is known, how do you find the spectral density function $S_{\dot X \dot X}$ as well as $S_{\ddot X \ddot X}$ ?
 
 
@@ -322,8 +342,10 @@ Based on the two equilibriums above, we can have:
 $$\int_{-\infty}^{\infty} i\omega \;S_{XX}(\omega)  e^{i\omega \tau} d\omega = \int_{-\infty}^{\infty} S_{X\dot X}(\omega)e^{i\omega \tau}d\omega$$
 
 And we have
->[!Done]
-$$ S_{X\dot X}(\omega) = i\omega \;S_{XX}(\omega) $$
+> [!TIP]
+> **Done**
+>
+> $$ S_{X\dot X}(\omega) = i\omega \;S_{XX}(\omega) $$
 
 Since 
 $$\begin{aligned}\frac{d}{d\tau}R_{XX}(\tau) 
@@ -334,8 +356,10 @@ $$\begin{aligned}\frac{d}{d\tau}R_{XX}(\tau)
 And we can get 
 $$\int_{-\infty}^{\infty} -S_{\dot X X}(\omega)e^{i\omega \tau}d\omega = \int_{-\infty}^{\infty} i\omega \;S_{XX}(\omega)  e^{i\omega \tau} d\omega $$
 
->[!Done]
-$$S_{\dot X X}(\omega)= - i\omega \;S_{XX}(\omega)  $$
+> [!TIP]
+> **Done**
+>
+> $$S_{\dot X X}(\omega)= - i\omega \;S_{XX}(\omega)  $$
 
 
 
@@ -363,7 +387,9 @@ $$-\int_{-\infty}^{\infty} \omega^2 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega  
 And then, 
 $$\omega^2 \;S_{XX}(\omega) = S_{\dot X\dot X}(\omega)$$
 
->[!Done]
+> [!TIP]
+> **Done**
+>
 >$$S_{\dot X\dot X}(\omega) = \omega^2 \;S_{XX}(\omega)$$
 
 
@@ -393,7 +419,9 @@ $$\int_{-\infty}^{\infty} \omega^4 \;S_{XX}(\omega)  e^{i\omega \tau} d\omega  =
 And then, 
 $$\omega^4 \;S_{XX}(\omega) = S_{\ddot X\ddot X}(\omega)$$
 
->[!Done]
+> [!TIP]
+> **Done**
+>
 >$$S_{\ddot X\ddot X}(\omega) = \omega^4 \;S_{XX}(\omega)$$
 
 
@@ -409,7 +437,9 @@ $$\mu_X^{(n)} = \int_{-\infty}^{\infty} x^n f_X(x) dx$$
 we can establish moments for the spectral density function as
 
 $$m_{XX}^{(n)} = \int_{-\infty}^{\infty} \omega^n S_{XX}(\omega) d\omega$$
->[!Important]
+> [!IMPORTANT]
+> **Important**
+>
 >we can have:
 >1) For the zero order spectral moment,
 >$$\begin{aligned}m_{XX}^{(0)} =& \int_{-\infty}^{\infty} \omega^0 S_{XX}(\omega)d\omega \\
