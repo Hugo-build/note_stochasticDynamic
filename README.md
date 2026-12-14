@@ -49,7 +49,7 @@ Also in the repository:
 
 - [`Examples/`](Examples) — worked exam-style questions
 - [`Assignments/`](Assignments) — assignments and solutions
-- [Course summary](Course%20Summary%20585-%202026%20FALL.md) — checklist of what to know for each topic
+- [Course summary](Course%20Summary%202026.md) — checklist of what to know for each topic
 
 ## Reading the notes in Obsidian
 
